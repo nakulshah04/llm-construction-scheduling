@@ -35,3 +35,14 @@ artifacts/*
 
 # Scratch work
 tmp/
+
+# Collected input bundle (large; lives under data/raw, rebuilt upstream)
+collected-input/
+data/raw/collected-input/
+
+# Model weights, caches and local notebook output
+*.ckpt
+*.safetensors
+*.gguf
+.ipynb_checkpoints/
+OneDrive_*/
