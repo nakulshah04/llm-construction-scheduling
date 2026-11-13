@@ -45,3 +45,14 @@ Within `src/`, the early modules follow the planned system boundaries:
 4. Integrate the components, run the planned ablations, and write up quantitative and qualitative findings.
 
 The proposal and literature review in `docs/` provide the current scope. Model training and full-parameter fine-tuning are outside it.
+
+## Single-LLM starter
+
+See [the starter guide](docs/single-llm-starter.md) for the draft Ghent input/output
+contract, prompt preparation, saved-response replay, and initial evaluation.
+The included examples are synthetic. No live model/provider is configured yet.
+
+```powershell
+python -m unittest discover -s tests -v
+python -m src.generation.baseline --input examples/synthetic_project.json
+```

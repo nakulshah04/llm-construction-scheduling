@@ -1,0 +1,8 @@
+{
+  "project_id": "synthetic-demo-only",
+  "activities": [
+    {"id": "A", "name": "Excavate footing", "wbs": "Foundation"},
+    {"id": "B", "name": "Place footing concrete", "wbs": "Foundation"},
+    {"id": "C", "name": "Cure footing concrete", "wbs": "Foundation"}
+  ]
+}

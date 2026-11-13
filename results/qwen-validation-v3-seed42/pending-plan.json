@@ -1,0 +1,53 @@
+{
+  "status": "paused_at_budget",
+  "total": 23,
+  "attempted": 19,
+  "pending": [
+    {
+      "project_id": "ghent_C2016-41",
+      "activity_count": 100,
+      "input": "validation/inputs/ghent-c2016-41_input.json",
+      "input_sha256": "6d5353985b550e5fd6e40f2699c92cd97ca819fea9a464519261c3cc2743cc61",
+      "reference": "validation/references/ghent-c2016-41_reference.json",
+      "reference_sha256": "84375dba489c3c0e8d43d624715ac34e15cc7cf9519e09a7fb3ae433c48d9b09",
+      "prompt_sha256": "62c6296a85aa23230160d2c08122ab1566d14531c88121558803297b420a4f2a",
+      "max_new_tokens": 16512,
+      "max_seconds": 2812
+    },
+    {
+      "project_id": "ghent_C2015-03",
+      "activity_count": 135,
+      "input": "validation/inputs/ghent-c2015-03_input.json",
+      "input_sha256": "c01a54c1fe14c9dfae6697c80863e1bf277ba482ecfcfdebe0f19e3b5c15e642",
+      "reference": "validation/references/ghent-c2015-03_reference.json",
+      "reference_sha256": "b5f0e9ce7321b9afcc934cd50b39dc9afd7c651aab5b00028b214ff3c30c89bd",
+      "prompt_sha256": "6ec822f5fce794c52b085ab147c845c7c9d6d91564581157352525e53915129e",
+      "max_new_tokens": 22112,
+      "max_seconds": 3746
+    },
+    {
+      "project_id": "ghent_C2025-17",
+      "activity_count": 170,
+      "input": "validation/inputs/ghent-c2025-17_input.json",
+      "input_sha256": "83ba2625997d64181dcd3a8c286bfcc77aa4cfb4c92994bf895df016289c7365",
+      "reference": "validation/references/ghent-c2025-17_reference.json",
+      "reference_sha256": "655ac5bcdcf9d817eaad7b30c7403e1bab5915d268219b28159bedf6b40b2758",
+      "prompt_sha256": "f464932f1ff8221f5c866d6d94f7aa39bd3f2c089635655d5db4033655da0b8c",
+      "max_new_tokens": 27712,
+      "max_seconds": 4679
+    },
+    {
+      "project_id": "ghent_C2015-09",
+      "activity_count": 348,
+      "input": "validation/inputs/ghent-c2015-09_input.json",
+      "input_sha256": "d6b8191234bf3602ab0993e1ffeeb57e2c5c249134d0b90213ef2c49339c3a4d",
+      "reference": "validation/references/ghent-c2015-09_reference.json",
+      "reference_sha256": "6e250241c703c1777d68afb933d5baaea64e3a7d1f9f3c642c65f90a1c053c41",
+      "prompt_sha256": "16ba6c32d81e59a75f2088a74a705f536453fb99a972294c20a828da31526380",
+      "max_new_tokens": 56192,
+      "max_seconds": 9426
+    }
+  ],
+  "total_activities": 1520,
+  "largest_required_session_seconds": 9726
+}
