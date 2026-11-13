@@ -1,0 +1,20 @@
+{
+  "status": "paused_at_budget",
+  "total": 23,
+  "attempted": 22,
+  "pending": [
+    {
+      "project_id": "ghent_C2015-09",
+      "activity_count": 348,
+      "input": "validation/inputs/ghent-c2015-09_input.json",
+      "input_sha256": "d6b8191234bf3602ab0993e1ffeeb57e2c5c249134d0b90213ef2c49339c3a4d",
+      "reference": "validation/references/ghent-c2015-09_reference.json",
+      "reference_sha256": "6e250241c703c1777d68afb933d5baaea64e3a7d1f9f3c642c65f90a1c053c41",
+      "prompt_sha256": "54020a8d3caf4146cd6d230c7e725e408dfaf392587a476b85a884f526cf67f7",
+      "max_new_tokens": 56192,
+      "max_seconds": 9426
+    }
+  ],
+  "total_activities": 1520,
+  "largest_required_session_seconds": 9726
+}

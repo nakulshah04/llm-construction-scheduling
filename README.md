@@ -12,12 +12,13 @@ Start with the [results overview](results/README.md). No setup or model run is n
 |---|---|---|
 | Qwen | [Summary](results/qwen-validation-v3-seed42/summary.json) | [Project results](results/qwen-validation-v3-seed42/project-results.json) |
 | Gemma | [Summary](results/gemma-validation-v3-seed42/summary.json) | [Project results](results/gemma-validation-v3-seed42/project-results.json) |
+| GPT-OSS v4 | [Summary](results/gpt-oss-validation-v4-seed42-low-bf16-chunk512/summary.json) | [Project results](results/gpt-oss-validation-v4-seed42-low-bf16-chunk512/project-results.json) |
 
-Both snapshots are **partial: 22 of 23 validation projects attempted**. Qwen has 19 completed and 3 failed; Gemma has 21 completed and 1 failed. Read completion counts and duration coverage alongside the accuracy metrics.
+All snapshots are **partial: 22 of 23 validation projects attempted**. Qwen has 19 completed and 3 failed; Gemma and GPT-OSS v4 each have 21 completed and 1 failed. Read completion counts and duration coverage alongside the accuracy metrics.
 
-For full saved outputs, open the team's shared Drive project folder, then `runs/qwen-validation-v3-seed42/projects/` or `runs/gemma-validation-v3-seed42/projects/`. Each attempt contains `run.json` (status), `raw_response.txt` (model output), and, when available, `schedule.json` and `metrics.json`. Access to the shared folder is required.
+For full saved outputs, open the team's shared Drive project folder, then `runs/qwen-validation-v3-seed42/projects/` `runs/gemma-validation-v3-seed42/projects/`, or `runs/gpt-oss-validation-v4-seed42-low-bf16-chunk512/projects/`. Each attempt contains `run.json` (status), `raw_response.txt` (model output), and, when available, `schedule.json` and `metrics.json`. Access to the shared folder is required.
 
-Execution notebooks are in [notebooks/](notebooks/); experiment instructions are in [docs/](docs/). GPT-OSS v4 is a separate experiment and is not included in the two-model results above.
+Execution notebooks are in [notebooks/](notebooks/); experiment instructions are in [docs/](docs/). GPT-OSS v4 uses a revised prompt and generation settings; keep it separate from the original v3 model comparison.
 
 ## Research focus
 
