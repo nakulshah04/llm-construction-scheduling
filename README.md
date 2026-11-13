@@ -4,6 +4,22 @@ This project studies whether large language models can generate more reliable co
 
 The project treats a schedule as a structured activity graph rather than free-form text. Activities may include links to BIM elements, durations, resources, precedence relationships, and evidence for the decisions that created them.
 
+## View the results
+
+Start with the [results overview](results/README.md). No setup or model run is needed.
+
+| Model | Overall metrics | Per-project outcomes |
+|---|---|---|
+| Qwen | [Summary](results/qwen-validation-v3-seed42/summary.json) | [Project results](results/qwen-validation-v3-seed42/project-results.json) |
+| Gemma | [Summary](results/gemma-validation-v3-seed42/summary.json) | [Project results](results/gemma-validation-v3-seed42/project-results.json) |
+| GPT-OSS v4 | [Summary](results/gpt-oss-validation-v4-seed42-low-bf16-chunk512/summary.json) | [Project results](results/gpt-oss-validation-v4-seed42-low-bf16-chunk512/project-results.json) |
+
+All snapshots are **partial: 22 of 23 validation projects attempted**. Qwen has 19 completed and 3 failed; Gemma and GPT-OSS v4 each have 21 completed and 1 failed. Read completion counts and duration coverage alongside the accuracy metrics.
+
+For full saved outputs, open the team's shared Drive project folder, then `runs/qwen-validation-v3-seed42/projects/` `runs/gemma-validation-v3-seed42/projects/`, or `runs/gpt-oss-validation-v4-seed42-low-bf16-chunk512/projects/`. Each attempt contains `run.json` (status), `raw_response.txt` (model output), and, when available, `schedule.json` and `metrics.json`. Access to the shared folder is required.
+
+Execution notebooks are in [notebooks/](notebooks/); experiment instructions are in [docs/](docs/). GPT-OSS v4 uses a revised prompt and generation settings; keep it separate from the original v3 model comparison.
+
 ## Research focus
 
 The work compares five configurations:
@@ -45,3 +61,14 @@ Within `src/`, the early modules follow the planned system boundaries:
 4. Integrate the components, run the planned ablations, and write up quantitative and qualitative findings.
 
 The proposal and literature review in `docs/` provide the current scope. Model training and full-parameter fine-tuning are outside it.
+
+## Single-LLM starter
+
+See [the starter guide](docs/single-llm-starter.md) for the draft Ghent input/output
+contract, prompt preparation, saved-response replay, and initial evaluation.
+The included examples are synthetic. Live Colab runners and notebooks are available for Qwen, Gemma and GPT-OSS.
+
+```powershell
+python -m unittest discover -s tests -v
+python -m src.generation.baseline --input examples/synthetic_project.json
+```

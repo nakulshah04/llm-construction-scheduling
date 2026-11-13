@@ -1,0 +1,11 @@
+{
+  "project_id": "synthetic-demo-only",
+  "activities": [
+    {"id": "A", "name": "Excavate footing", "duration_days": 2, "resources": ["excavation crew"]},
+    {"id": "B", "name": "Place footing concrete", "duration_days": 4, "resources": ["concrete crew"]},
+    {"id": "C", "name": "Cure footing concrete", "duration_days": 7, "resources": null}
+  ],
+  "dependencies": [
+    {"predecessor": "A", "successor": "B", "type": "FS", "lag_days": 0}
+  ]
+}
