@@ -4,6 +4,21 @@ This project studies whether large language models can generate more reliable co
 
 The project treats a schedule as a structured activity graph rather than free-form text. Activities may include links to BIM elements, durations, resources, precedence relationships, and evidence for the decisions that created them.
 
+## View the results
+
+Start with the [results overview](results/README.md). No setup or model run is needed.
+
+| Model | Overall metrics | Per-project outcomes |
+|---|---|---|
+| Qwen | [Summary](results/qwen-validation-v3-seed42/summary.json) | [Project results](results/qwen-validation-v3-seed42/project-results.json) |
+| Gemma | [Summary](results/gemma-validation-v3-seed42/summary.json) | [Project results](results/gemma-validation-v3-seed42/project-results.json) |
+
+Both snapshots are **partial: 22 of 23 validation projects attempted**. Qwen has 19 completed and 3 failed; Gemma has 21 completed and 1 failed. Read completion counts and duration coverage alongside the accuracy metrics.
+
+For full saved outputs, open the team's shared Drive project folder, then `runs/qwen-validation-v3-seed42/projects/` or `runs/gemma-validation-v3-seed42/projects/`. Each attempt contains `run.json` (status), `raw_response.txt` (model output), and, when available, `schedule.json` and `metrics.json`. Access to the shared folder is required.
+
+Execution notebooks are in [notebooks/](notebooks/); experiment instructions are in [docs/](docs/). GPT-OSS v4 is a separate experiment and is not included in the two-model results above.
+
 ## Research focus
 
 The work compares five configurations:
@@ -50,7 +65,7 @@ The proposal and literature review in `docs/` provide the current scope. Model t
 
 See [the starter guide](docs/single-llm-starter.md) for the draft Ghent input/output
 contract, prompt preparation, saved-response replay, and initial evaluation.
-The included examples are synthetic. No live model/provider is configured yet.
+The included examples are synthetic. Live Colab runners and notebooks are available for Qwen, Gemma and GPT-OSS.
 
 ```powershell
 python -m unittest discover -s tests -v
