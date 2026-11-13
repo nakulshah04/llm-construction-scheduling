@@ -1,0 +1,17 @@
+# core inference stack (versions pinned as in configs/requirements-colab-*.txt)
+# torch is not pinned: install the build matching the cluster/runtime cuda
+torch
+transformers==5.22.2
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface_hub==1.33.0
+jinja2==3.1.6
+
+# evaluation and plotting
+numpy
+matplotlib
+
+# qwen-only optimized kernels (need a cuda toolchain; see configs/requirements-colab-resume.txt)
+# flash-linear-attention==0.6.0
+# fla-core==0.6.0
+# causal-conv1d==1.7.0
