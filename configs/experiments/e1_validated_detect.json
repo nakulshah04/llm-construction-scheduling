@@ -1,0 +1,21 @@
+{
+ "name": "e1_validated_detect",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "params": {
+  "base_approach": "multiagent_rag",
+  "base": "orchestrator",
+  "mode": "detect",
+  "max_rounds": 0,
+  "isolated_threshold": 0.5,
+  "min_activities_for_graph_check": 3
+ },
+ "description": "Config (e): multi-agent orchestrator + RAG, constraints checked and recorded, no repair (detection-only ablation).",
+ "retrieval": {
+  "manual_k": 3,
+  "history_k": 1,
+  "fewshot_n": 2,
+  "max_evidence_chars": 8000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ }
+}

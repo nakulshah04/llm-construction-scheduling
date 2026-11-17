@@ -10,6 +10,9 @@ jinja2==3.1.6
 # multi-agent graphs (configs c, d, e); pinned release older than two weeks
 langgraph==1.2.19
 
+# constraint validation (config e): optional CP-SAT resource-constrained makespan (cpsat.py); pinned, older than two weeks
+ortools==9.14.6206
+
 # evaluation and plotting
 numpy
 matplotlib

@@ -1,0 +1,11 @@
+{
+ "name": "e4_single_validated_repair",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "params": {
+  "base_approach": "single",
+  "mode": "repair",
+  "max_rounds": 2
+ },
+ "description": "Config (e): single LLM (no retrieval, no agents) + validate-and-repair: isolates the validation effect."
+}
