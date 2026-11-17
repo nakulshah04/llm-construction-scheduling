@@ -71,8 +71,11 @@ def size_vs_quality(runs, out):
 
 
 def outcomes(runs, out):
-    cats = [("completed, acyclic", lambda r: ok(r) and not r.get("has_directed_cycle"), "#55a868"),
-            ("completed, cyclic", lambda r: ok(r) and r.get("has_directed_cycle"), "#e5c07b"),
+    def empty(r):
+        return ok(r) and (r.get("predicted_dependencies") or 0) == 0 and (r.get("reference_dependencies") or 0) > 0
+    cats = [("completed, acyclic", lambda r: ok(r) and not empty(r) and not r.get("has_directed_cycle"), "#55a868"),
+            ("completed, cyclic", lambda r: ok(r) and not empty(r) and r.get("has_directed_cycle"), "#e5c07b"),
+            ("completed but empty (0 edges)", empty, "#8c8c8c"),
             ("failed / incomplete", lambda r: not ok(r), "#c44e52")]
     fig, ax = plt.subplots(figsize=(7, 4))
     bottom = np.zeros(len(runs))

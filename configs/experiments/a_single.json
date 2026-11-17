@@ -1,0 +1,2 @@
+{"name": "a_single", "approach": "single", "prompt_version": "v3",
+ "description": "Config (a): one LLM call per project, no retrieval, agents or validation."}
