@@ -40,3 +40,14 @@ def hierarchical_fake(messages):
         return json.dumps({"dependencies": [{"predecessor": g["exits"][-1], "successor": n["entries"][0], "type": "FS", "lag_days": 0.0}
                                             for g, n in zip(groups, groups[1:]) if g["exits"] and n["entries"]]})
     raise ValueError(f"No fake for role {role!r}")
+
+
+def repair_fake(messages):
+    """Remove the closing edge of every reported cycle; otherwise an empty patch."""
+    data = json.loads(messages[-1]["content"])
+    removals = []
+    for v in data["violations"]:
+        if v["kind"] == "cycle" and len(v["activity_ids"]) > 1:
+            ids = v["activity_ids"]
+            removals.append({"predecessor": ids[-1], "successor": ids[0], "type": "FS"})
+    return json.dumps({"remove_dependencies": removals, "add_dependencies": [], "set_durations": [], "set_resources": []})

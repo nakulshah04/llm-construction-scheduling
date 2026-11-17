@@ -1,0 +1,22 @@
+{
+ "name": "e3_validated_repair_hierarchical",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "params": {
+  "base_approach": "multiagent_rag",
+  "base": "hierarchical",
+  "mode": "repair",
+  "max_rounds": 2,
+  "target_group_size": 30,
+  "max_group_size": 45,
+  "link": true
+ },
+ "description": "Config (e): hierarchical multi-agent + RAG with validate-and-repair.",
+ "retrieval": {
+  "manual_k": 3,
+  "history_k": 1,
+  "fewshot_n": 2,
+  "max_evidence_chars": 8000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ }
+}

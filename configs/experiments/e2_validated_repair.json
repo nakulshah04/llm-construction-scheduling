@@ -1,0 +1,21 @@
+{
+ "name": "e2_validated_repair",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "params": {
+  "base_approach": "multiagent_rag",
+  "base": "orchestrator",
+  "mode": "repair",
+  "max_rounds": 2,
+  "isolated_threshold": 0.5,
+  "min_activities_for_graph_check": 3
+ },
+ "description": "Config (e): multi-agent orchestrator + RAG, hard violations sent back to a repair agent (up to 2 rounds).",
+ "retrieval": {
+  "manual_k": 3,
+  "history_k": 1,
+  "fewshot_n": 2,
+  "max_evidence_chars": 8000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ }
+}
