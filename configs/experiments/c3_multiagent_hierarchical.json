@@ -1,0 +1,3 @@
+{"name": "c3_multiagent_hierarchical", "approach": "multiagent_hierarchical", "prompt_version": "v3",
+ "params": {"target_group_size": 30, "max_group_size": 45, "link": true},
+ "description": "Config (c): activities partitioned by WBS group into bins of <=45 (flat groups split by list order), one group agent per bin, one cross-group linker agent."}
