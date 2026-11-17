@@ -34,6 +34,12 @@ class RunnerTests(unittest.TestCase):
                 self.assertTrue((run_dir / name).is_file(), name)
             self.assertEqual(read_json(Path(tmp) / "summary.json")["completed"], 1)
 
+    def test_trial_records_code_version(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_a(tmp)
+            git = read_json(Path(tmp) / "trial.json")["plan"]["git"]
+            self.assertTrue(git is None or (len(git["commit"]) == 40 and isinstance(git["dirty"], bool)))
+
     def test_malformed_output_is_a_failed_project_not_a_crash(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.run_a(tmp, lambda messages: "not json")

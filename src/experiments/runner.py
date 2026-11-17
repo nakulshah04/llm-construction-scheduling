@@ -32,6 +32,16 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def git_state():
+    """Commit and dirty flag of the code that produced a run (None outside a git checkout)."""
+    import subprocess
+    try:
+        run = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True, check=True, cwd=Path(__file__).parents[2]).stdout.strip()
+        return {"commit": run("rev-parse", "HEAD"), "dirty": bool(run("status", "--porcelain", "--", "src", "configs"))}
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
 def load_projects(data_root, split, allow_test=False):
     """Named model inputs of one split, smallest first. Test is opt-in and never default."""
     if split not in SPLITS:
@@ -164,6 +174,7 @@ def run_experiment(config, projects, llm, output_root, *, model="fake", split="v
     pipeline = build_pipeline(config)
     llm.load()
     state["plan"]["engine"] = getattr(llm, "metadata", {})
+    state["plan"].setdefault("git", git_state())
     session_started = time.monotonic()
     session = {"budget_seconds": session_seconds, "attempted": [], "status": "running"}
     state["sessions"].append(session)
