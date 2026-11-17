@@ -47,3 +47,23 @@ The session paused at its time budget. C2025-17 failed JSON parsing; C2015-09
 saved trial records because the pre-run plan can be stale. All 22 saved attempt
 folders were confirmed in Drive. The original trial outputs remain there under
 `runs/gpt-oss-validation-v4-seed42-low-bf16-chunk512/projects/`.
+
+## PACE ICE rerun (2026-11-17)
+
+`gpt-oss-validation-v4-seed42-pace-h100/` is the same gpt-oss v4 configuration rerun on an H100 on PACE ICE, now covering all 23 validation
+projects (`summary.json`, `trial.json`, `project-results.json`; raw per-project artifacts are on the team's scratch space).
+
+| Model | Completed | Failed | Dependency micro-F1* | Macro F1 (failures = 0) | Duration MAE days* | Empty predictions |
+|---|---:|---:|---:|---:|---:|---:|
+| GPT-OSS v4 (PACE H100) | 20 | 3 | 0.0412 | 0.0380 | 6.04 | 7 |
+
+Failures: `C2025-08` and `C2025-17` (JSON cut off or malformed at 9k to 13k characters), `C2015-09` (an activity missing a required field).
+"Empty predictions" are completed projects with zero predicted dependencies although the reference has edges (six of the seven have 48 or more
+activities); they are counted as completed but score F1 = 0. The earlier Colab snapshot above covered 22 projects; the two runs are close
+(315 vs 319 predicted edges, median F1 0.037 vs 0.042) but not identical, so treat run-to-run differences at this scale as noise until repeated seeds exist.
+
+## Naming new runs
+
+New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>` (for example `c3_multiagent_hierarchical-gemma-validation-s42`) and contain
+`trial.json`, `summary.json` and `project-results.json`; copy those three files into `results/<run>/` and add a row here. Compare with
+`python -m src.evaluation.compare`; see `docs/running-experiments.md`.
