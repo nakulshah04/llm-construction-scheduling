@@ -1,0 +1,3 @@
+{"name": "c2_multiagent_orchestrator", "approach": "multiagent_orchestrator", "prompt_version": "v3",
+ "params": {"max_rounds": 2, "isolated_threshold": 0.5, "min_activities_for_graph_check": 3},
+ "description": "Config (c): dependency/duration/resource workers plus an orchestrator that requests targeted revisions (cycles, duplicates, parse errors, empty/isolated graphs, missing rows)."}
