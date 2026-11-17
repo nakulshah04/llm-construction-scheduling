@@ -1,0 +1,20 @@
+{
+ "name": "d2_rag_orchestrator",
+ "approach": "multiagent_rag",
+ "prompt_version": "v3",
+ "params": {
+  "base": "orchestrator",
+  "policy": {},
+  "max_rounds": 2,
+  "isolated_threshold": 0.5,
+  "min_activities_for_graph_check": 3
+ },
+ "retrieval": {
+  "manual_k": 3,
+  "history_k": 1,
+  "fewshot_n": 2,
+  "max_evidence_chars": 8000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (d): orchestrator multi-agent pipeline with per-agent retrieval (dependency/group: similar train schedules; duration/resource: manuals + history via BM25; link: none)."
+}

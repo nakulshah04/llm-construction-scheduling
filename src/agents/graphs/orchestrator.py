@@ -11,13 +11,13 @@ from typing import TypedDict
 
 from src.agents import checks
 from src.agents.base import AgentSpec, call_agent_lenient, user_message
-from src.agents.roles import DEPENDENCY, DURATION, RESOURCE, assemble
+from src.agents.roles import DEPENDENCY, DURATION, RESOURCE, assemble, compact_edges
 
 ROLES = ("dependency", "duration", "resource")
 REVISION_NOTE = """
 
 Revision requests: if the input contains "revision_request", the orchestrator rejected your previous output
-(shown as "previous_output") for the listed issues. Fix exactly those issues, keep everything that was not
+(shown as "previous_output"; dependencies appear as "predecessor>successor TYPE lag" strings) for the listed issues. Fix exactly those issues, keep everything that was not
 criticized, and return the complete corrected JSON object in the same schema."""
 SPECS = {r: AgentSpec(s.role, s.system_prompt + REVISION_NOTE, s.parse)
          for r, s in zip(ROLES, (DEPENDENCY, DURATION, RESOURCE))}
@@ -76,7 +76,7 @@ def build_graph(ctx, params):
         previous = {r: state.get("outputs", {}).get(r) for r in ROLES}
         user = {"project": state["visible"]}
         if role != "dependency":
-            user["dependencies"] = previous["dependency"]
+            user["dependencies"] = compact_edges(previous["dependency"] or [])
         if role == "resource":
             user["durations"] = previous["duration"]
         if extra:
@@ -104,7 +104,7 @@ def build_graph(ctx, params):
         outputs, raws, errors = dict(state["outputs"]), dict(state["raws"]), dict(state["errors"])
         for role in ROLES:                       # dependency first so later workers see the fixed graph
             if role in state["issues"]:
-                previous = outputs[role] if outputs[role] is not None else raws[role][:3000]
+                previous = (compact_edges(outputs[role]) if role == "dependency" else outputs[role]) if outputs[role] is not None else raws[role][:3000]
                 request = {"issues": [i["message"] for i in state["issues"][role]], "previous_output": previous}
                 payload, raw, error = run_role(role, {**state, "outputs": outputs}, request)
                 if payload is not None:
