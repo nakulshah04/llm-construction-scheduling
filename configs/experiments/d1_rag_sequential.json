@@ -1,0 +1,17 @@
+{
+ "name": "d1_rag_sequential",
+ "approach": "multiagent_rag",
+ "prompt_version": "v3",
+ "params": {
+  "base": "sequential",
+  "policy": {}
+ },
+ "retrieval": {
+  "manual_k": 3,
+  "history_k": 1,
+  "fewshot_n": 2,
+  "max_evidence_chars": 8000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (d): sequential multi-agent pipeline with per-agent retrieval (dependency/group: similar train schedules; duration/resource: manuals + history via BM25; link: none)."
+}

@@ -6,7 +6,7 @@ output. No revision loop: an invalid agent output fails the project (same no-rep
 from typing import TypedDict
 
 from src.agents.base import call_agent, user_message
-from src.agents.roles import DEPENDENCY, DURATION, RESOURCE, assemble
+from src.agents.roles import DEPENDENCY, DURATION, RESOURCE, assemble, compact_edges
 
 
 class State(TypedDict, total=False):
@@ -29,11 +29,11 @@ def build_graph(ctx, dedupe=False):
         return {"dependencies": edges}
 
     def duration_node(state):
-        durations, _ = call_agent(ctx, DURATION, user_message(project=state["visible"], dependencies=state["dependencies"]), ids(state))
+        durations, _ = call_agent(ctx, DURATION, user_message(project=state["visible"], dependencies=compact_edges(state["dependencies"])), ids(state))
         return {"durations": durations}
 
     def resource_node(state):
-        resources, _ = call_agent(ctx, RESOURCE, user_message(project=state["visible"], dependencies=state["dependencies"],
+        resources, _ = call_agent(ctx, RESOURCE, user_message(project=state["visible"], dependencies=compact_edges(state["dependencies"]),
                                   durations=state["durations"]), ids(state))
         return {"resources": resources}
 

@@ -30,7 +30,7 @@ endpoint, direction and possible cycle before answering. No duplicate (predecess
 """
 
 DURATION_PROMPT = "ROLE: duration\n" + COMMON + """
-Your task is ONLY activity durations; the dependency graph is supplied for context and must not be changed.
+Your task is ONLY activity durations; the dependency graph is supplied for context (strings "predecessor>successor TYPE lag") and must not be changed.
 Return {"durations": [{"id": "activity ID", "duration_days": 1.0}]} with exactly one row per input activity.
 Durations are nonnegative working days for the WHOLE listed work package at its apparent project scope, not
 worker-days or one crew-day. Use available quantities, floor area, storeys and calendar information; check long
@@ -40,7 +40,7 @@ arbitrary short durations. Predecessors/successors can help judge scope, but are
 """
 
 RESOURCE_PROMPT = "ROLE: resource\n" + COMMON + """
-Your task is ONLY resource assignments; dependencies and durations are supplied for context.
+Your task is ONLY resource assignments; dependencies ("predecessor>successor TYPE lag") and durations (id -> working days) are supplied for context.
 Return {"resources": [{"id": "activity ID", "resources": [{"name": "resource label", "qty": 1.0}]}]} with exactly
 one row per input activity. Use resource names from the supplied resource_pool where applicable and consistent
 labels otherwise. qty is the assigned amount of that resource (preserve fractions; null if unknown), not a
@@ -48,6 +48,11 @@ duration. Use resources:null when the assignment is unknown. An empty resource_p
 supplied, NOT that the work needs no resources, so output null for activities whose needs are unknown. Use []
 only for genuinely resource-free work. Do not invent resource labels or quantities to fill missing evidence.
 """
+
+
+def compact_edges(edges):
+    """['A001>A002 FS 0', ...]: about 5x shorter than the JSON objects, so later agents fit the input limit."""
+    return [f"{e['predecessor']}>{e['successor']} {e['type']} {e['lag_days']:g}" for e in edges]
 
 
 def _number(value, label, nullable=False):
