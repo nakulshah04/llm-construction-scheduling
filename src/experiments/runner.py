@@ -129,7 +129,7 @@ def run_project(item, pipeline, llm, config, seed, output_root):
     try:
         result = pipeline(item["record"], Context(recorder, settings, seed, run_dir, config))
         manifest.update(status=result.status, error=result.error, retrieved_ids=result.retrieved_ids,
-                        n_violations=len(result.violations), repair_rounds=result.repair_rounds)
+                        n_violations=len(result.violations), repair_rounds=result.repair_rounds, notes=result.notes)
         write_json(run_dir / "evidence.json", result.evidence)
         if result.schedule is not None and result.status == "completed":
             write_json(run_dir / "schedule.json", result.schedule)
