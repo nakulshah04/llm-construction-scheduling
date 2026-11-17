@@ -1,0 +1,3 @@
+{"name": "c1_multiagent_sequential", "approach": "multiagent_sequential", "prompt_version": "v3",
+ "params": {"dedupe_exact_duplicates": false},
+ "description": "Config (c): dependency -> duration -> resource specialists in a fixed LangGraph pipeline, no revisions."}
