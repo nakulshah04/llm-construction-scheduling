@@ -1,0 +1,13 @@
+{
+ "name": "b1_rag_bm25",
+ "approach": "rag",
+ "prompt_version": "v3",
+ "retrieval": {
+  "method": "bm25",
+  "manual_k": 4,
+  "history_k": 2,
+  "max_evidence_chars": 15000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (b): single call with retrieved evidence: BM25 over manuals and train history."
+}
