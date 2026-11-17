@@ -106,7 +106,7 @@ class GptOssEngine:
         import torch
         from transformers import AutoTokenizer, GptOssForCausalLM, Mxfp4Config
         from src.generation.progress import heartbeat
-        if not torch.cuda.is_available() or 'A100' not in torch.cuda.get_device_name(0):
+        if not torch.cuda.is_available() or not any(g in torch.cuda.get_device_name(0) for g in ('A100','H100')):
             raise RuntimeError('Select a fresh A100 80GB runtime for the BF16 smoke test')
         if torch.cuda.get_device_properties(0).total_memory<75*1024**3 or torch.cuda.mem_get_info()[0]<60*1024**3:
             raise RuntimeError('Need A100 80GB with at least 60 GiB free; stop other model processes first')

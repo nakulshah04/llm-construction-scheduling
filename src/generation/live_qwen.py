@@ -66,7 +66,7 @@ class QwenEngine:
         from src.generation.progress import heartbeat
         import torch
         from transformers import AutoTokenizer, Qwen3_5ForConditionalGeneration, BitsAndBytesConfig
-        if not torch.cuda.is_available() or "A100" not in torch.cuda.get_device_name(0):
+        if not torch.cuda.is_available() or not any(g in torch.cuda.get_device_name(0) for g in ('A100','H100')):
             raise RuntimeError("Select an A100 Colab runtime before loading this model")
         started = time.perf_counter()
         self.metadata = {"gpu": torch.cuda.get_device_name(0),

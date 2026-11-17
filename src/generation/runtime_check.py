@@ -12,7 +12,7 @@ def check_runtime():
     from fla.ops.gated_delta_rule import chunk_gated_delta_rule, fused_recurrent_gated_delta_rule
     from transformers.models.qwen3_5 import modeling_qwen3_5 as qwen
     from src.generation.progress import heartbeat
-    if not torch.cuda.is_available() or 'A100' not in torch.cuda.get_device_name(0):
+    if not torch.cuda.is_available() or not any(g in torch.cuda.get_device_name(0) for g in ('A100','H100')):
         raise RuntimeError('An A100 runtime is required')
     for function in (causal_conv1d_fn, causal_conv1d_update, chunk_gated_delta_rule, fused_recurrent_gated_delta_rule):
         if not callable(function):

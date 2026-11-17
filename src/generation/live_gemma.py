@@ -51,7 +51,7 @@ class GemmaEngine(QwenEngine):
         import torch
         from transformers import AutoTokenizer, Gemma4ForConditionalGeneration, BitsAndBytesConfig
         from src.generation.progress import heartbeat
-        if not torch.cuda.is_available() or 'A100' not in torch.cuda.get_device_name(0):
+        if not torch.cuda.is_available() or not any(g in torch.cuda.get_device_name(0) for g in ('A100','H100')):
             raise RuntimeError('Select an A100 80GB Colab runtime before loading Gemma')
         memory = torch.cuda.get_device_properties(0).total_memory
         if memory < 75 * 1024**3:
