@@ -1,0 +1,12 @@
+{
+ "name": "b2_rag_fewshot",
+ "approach": "rag",
+ "prompt_version": "v3",
+ "retrieval": {
+  "method": "fewshot",
+  "fewshot_n": 2,
+  "max_evidence_chars": 15000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (b): single call with retrieved evidence: most similar train schedules by activity-name overlap."
+}

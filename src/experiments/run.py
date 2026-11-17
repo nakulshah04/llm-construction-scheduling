@@ -33,6 +33,7 @@ def main(argv=None):
     if args.session_seconds is not None and not 900 <= args.session_seconds <= 10800:
         parser.error("--session-seconds must be 900..10800")
     config = load_config(args.config)
+    pipelines.load_approaches()
     if args.project:
         projects, split = load_project_file(args.project, args.reference), "file"
     else:

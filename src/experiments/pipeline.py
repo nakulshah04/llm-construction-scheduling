@@ -44,7 +44,17 @@ def register(approach, fake=None):
     return wrap
 
 
+def load_approaches():
+    """Import every module in src/experiments/approaches so each registers itself (no central list to merge)."""
+    import importlib
+    import pkgutil
+    from src.experiments import approaches
+    for module in pkgutil.iter_modules(approaches.__path__):
+        importlib.import_module(f"{approaches.__name__}.{module.name}")
+
+
 def build_pipeline(config):
+    load_approaches()
     try:
         return PIPELINES[config["approach"]](config)
     except KeyError:

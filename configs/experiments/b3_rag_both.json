@@ -1,0 +1,14 @@
+{
+ "name": "b3_rag_both",
+ "approach": "rag",
+ "prompt_version": "v3",
+ "retrieval": {
+  "method": "both",
+  "manual_k": 3,
+  "history_k": 0,
+  "fewshot_n": 2,
+  "max_evidence_chars": 15000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (b): single call with retrieved evidence: manual BM25 plus similar train schedules."
+}
