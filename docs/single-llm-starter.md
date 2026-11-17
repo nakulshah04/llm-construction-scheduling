@@ -4,7 +4,7 @@ The Ghent adapter, preflight and bounded Qwen inference runner are ready.
 Selected models: Qwen/Qwen3.8-27B, google/gemma-4-31B-it, openai/gpt-oss-20b.
 
 Run `python -m unittest discover -s tests -v` for the software checks.
-Run `python -m src.evaluation.preflight --data-root "data/raw/Collected Input/07_test-train" --report runs/preflight.json` before experiments.
+Run `python -m src.evaluation.preflight --data-root "data/raw/collected-input/07_test-train" --report runs/preflight.json` before experiments.
 Run `python -m src.generation.baseline --input PATH` to prepare a real named or masked input.
 Use `--response-file PATH --reference PATH` to replay a saved response and score it.
 Reference files are used only after prediction; source hashes and normalizations are recorded.
