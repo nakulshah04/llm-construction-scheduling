@@ -46,3 +46,8 @@ data/raw/collected-input/
 *.gguf
 .ipynb_checkpoints/
 OneDrive_*/
+
+# PACE harness: local logs and control files
+pace/logs/
+pace/RETRY
+pace/RELEASE
