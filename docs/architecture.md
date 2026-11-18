@@ -19,7 +19,7 @@ Only the toggled component differs: retrieval, agent decomposition, or constrain
 | Config | File(s) in `configs/experiments/` | Approach | LLM calls per project |
 |---|---|---|---|
 | a | `a_single` | one call, v3 prompt (baseline) | 1 |
-| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` | one call plus retrieved evidence | 1 |
+| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both`, `b4_rag_hybrid` | one call plus retrieved evidence | 1 |
 | c | `c1_multiagent_sequential` | dependency, duration, resource specialists in a fixed pipeline | 3 |
 | c | `c2_multiagent_orchestrator` | same specialists, an orchestrator sends targeted revision requests | 3 + revisions (default max 2 rounds) |
 | c | `c3_multiagent_hierarchical` | split by WBS group, one group agent per bin, one cross-group linker | bins + 1 |
@@ -63,6 +63,11 @@ Only the toggled component differs: retrieval, agent decomposition, or constrain
   `load_corpus` raises if any history chunk belongs to a non-train project. About 480 manual chunks are OCR output with
   letters split apart and are dropped (2,424 passages remain). The querying project's own history is always excluded.
 - `bm25`: top manual passages (and optionally top history chunks) for a query built from project scope and activity names.
+- `hybrid` (b4, `src/retrieval/hybrid.py`): the same corpus cut into windows of about 1,000 characters (past-schedule
+  windows repeat the header and cut only between activity lines; manual chunks under 30 words dropped). One query per
+  activity (`name. Work package: group.`); BM25 and dense candidates (`BAAI/bge-base-en-v1.5`) fused by reciprocal rank, top 30
+  reranked by `BAAI/bge-reranker-base` (both revisions pinned in `neural.py`); windows ranked per WBS group and taken
+  round-robin across groups, at most two per source chunk. Packed by the same `evidence_block` and character budget as b1 to b3.
 - `fewshot`: most similar TRAIN schedules by activity-name overlap, at most one chunk per project, shown with durations
   and predecessors as worked examples.
 - Evidence is capped to fit the 12,000-token engine input limit; it is written to `evidence.json` per project (side
@@ -94,4 +99,8 @@ precedence; it reproduces the optimal makespans of PSPLIB j30 instances and is e
   (`--labels`); without it `src.retrieval.eval` reports candidate coverage only.
 - Evidence-grounding and repeat-run reliability are only partly covered: `consistency.py` measures schedule similarity across
   seeds, and there is no grounding metric yet.
-- Dense or hybrid retrieval and an LLM-critic or debate/ensemble agent were considered and not built.
+- An LLM-critic or debate/ensemble agent was considered and not built. Hybrid retrieval is config b4.
+- Some held-out projects have a twin in train: the activity lists are identical or nearly so (for example C2016-21 and
+  C2016-16 share every activity and every link; the C2016-16 to C2016-25 series is spread over all three splits). Judged by
+  activity names, 2 validation and 6 test projects have an exact train twin and 3 validation and 5 test projects a close one.
+  Any config that sees train schedules (b, d) can copy the answer for these, so report scores with and without them.
