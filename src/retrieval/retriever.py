@@ -90,8 +90,11 @@ class CombinedRetriever:
 
 
 def build_retriever(spec, passages):
-    """spec example: {"method": "bm25"|"fewshot"|"both", "manual_k": 3, "history_k": 2, "fewshot_n": 2}"""
+    """spec example: {"method": "bm25"|"fewshot"|"both"|"hybrid", "manual_k": 3, "history_k": 2, "fewshot_n": 2}"""
     method = spec.get("method")
+    if method == "hybrid":   # imported here so b1 to b3 never need torch or the BGE models
+        from src.retrieval.hybrid import build_hybrid
+        return build_hybrid(passages, spec)
     bm25 = lambda: Bm25Retriever(passages, spec.get("manual_k", 3), spec.get("history_k", 0))
     few = lambda: FewShotRetriever(passages, spec.get("fewshot_n", 2))
     if method == "bm25":
