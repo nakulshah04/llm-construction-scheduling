@@ -47,7 +47,10 @@ Only the toggled component differs: retrieval, agent decomposition, or constrain
   decomposition, not in domain knowledge.
 - **No silent repair.** Output that does not parse or validate fails the project, as in the baseline. Where a pipeline
   normalizes anything (nulling a missing duration, dropping a duplicate edge proposed by two agents) the action is written
-  to `notes` in `run.json`.
+  to `notes` in `run.json`. The one repair in configs a and b (`repair_dependency_keys` in `pipeline.py`) renames a
+  dependency key garbled by a stray token, which Gemma-4-31B NF4 sometimes writes as `prede서` or `prede서cessor`. One
+  such edge used to fail the whole project (6 of 22 in the first b1 run; the A Gemma run's C2025-17 failed with the same
+  error). Values are never changed, and a saved raw response rescored this way gives the same result as a rerun.
 - **Multi-agent is not assumed better.** Published comparisons show single agents can win at equal token budgets, while task
   isolation helps heavy workloads. The baseline's failures concentrate on large projects (on the PACE gpt-oss run, 7 of 20
   completed projects returned an empty edge list, six of them with 48 or more activities), which is where decomposition is tested.
