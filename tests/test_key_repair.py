@@ -27,8 +27,8 @@ def garbled(messages, key="prede서cessor"):
 
 
 class KeyRepairTests(unittest.TestCase):
-    def test_repairs_the_two_observed_forms_and_records_them(self):
-        for key in ("prede서", "prede서cessor"):
+    def test_repairs_the_observed_forms_and_records_them(self):
+        for key in ("prede서", "prede서cessor", "predezecessor"):
             data = {"dependencies": [edge(predecessor="A0"), edge(**{key: "A1"})]}
             notes = repair_dependency_keys(data)
             self.assertEqual(data["dependencies"][1], edge(predecessor="A1"))
@@ -37,6 +37,8 @@ class KeyRepairTests(unittest.TestCase):
     def test_leaves_everything_else_for_the_schema_check(self):
         cases = [edge(**{"pr서": "A1"}),                          # fewer than 4 ASCII characters
                  edge(**{"source": "A1"}),                        # not the start of the missing key
+                 edge(**{"predexyzcessor": "A1"}),                # stray run longer than 2 characters
+                 edge(**{"prXedecessor": "A1"}),                  # stray character before the 5th
                  {"prede서": "A1", "type": "FS", "lag_days": 0},    # two keys missing
                  edge(predecessor="A1", note="x"),                # nothing missing
                  edge(**{"prede서": "A1", "extra": 1})]           # two unknown keys

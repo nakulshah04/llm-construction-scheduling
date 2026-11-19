@@ -76,11 +76,23 @@ def incomplete_status(usage, settings):
 DEPENDENCY_KEYS = ("predecessor", "successor", "type", "lag_days")
 
 
-def repair_dependency_keys(data):
-    """Rename a dependency key garbled by one stray token (Gemma sometimes writes "prede서" or "prede서cessor").
+def garbled_key(unknown, missing):
+    """True when `unknown` reads as `missing` with one stray token in it. Either its ASCII characters (at least 4)
+    begin `missing` ("prede서", "prede서cessor"), or deleting one run of 1 or 2 characters that comes after at
+    least 4 kept ones gives `missing` ("predezecessor")."""
+    letters = "".join(c for c in unknown if c.isascii())
+    if len(letters) >= 4 and missing.startswith(letters):
+        return True
+    return any(unknown[:i] + unknown[i + size:] == missing
+               for size in (1, 2) for i in range(4, len(unknown) - size + 1))
 
-    Only when a dependency object lacks exactly one required key and has exactly one unknown key whose ASCII
-    characters (at least 4) begin the missing key. Values are never touched. Edits `data` in place and returns
+
+def repair_dependency_keys(data):
+    """Rename a dependency key garbled by one stray token (Gemma sometimes writes "prede서", "prede서cessor"
+    or "predezecessor").
+
+    Only when a dependency object lacks exactly one required key and has exactly one unknown key that
+    `garbled_key` reads as the missing one. Values are never touched. Edits `data` in place and returns
     one note per rename, so the repair is always recorded in the project's run.json.
     """
     notes = []
@@ -90,11 +102,9 @@ def repair_dependency_keys(data):
             continue
         missing = [k for k in DEPENDENCY_KEYS if k not in edge]
         extra = [k for k in edge if k not in DEPENDENCY_KEYS]
-        if len(missing) == 1 and len(extra) == 1:
-            letters = "".join(c for c in extra[0] if c.isascii())
-            if len(letters) >= 4 and missing[0].startswith(letters):
-                edge[missing[0]] = edge.pop(extra[0])
-                notes.append(f"dependency {i}: garbled key {extra[0]!r} read as {missing[0]!r}")
+        if len(missing) == 1 and len(extra) == 1 and garbled_key(extra[0], missing[0]):
+            edge[missing[0]] = edge.pop(extra[0])
+            notes.append(f"dependency {i}: garbled key {extra[0]!r} read as {missing[0]!r}")
     return notes
 
 
