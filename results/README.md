@@ -84,3 +84,39 @@ activities); they are counted as completed but score F1 = 0. The earlier Colab s
 New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>` (for example `c3_multiagent_hierarchical-gemma-validation-s42`) and contain
 `trial.json`, `summary.json` and `project-results.json`; copy those three files into `results/<run>/` and add a row here. Compare with
 `python -m src.evaluation.compare`; see `docs/running-experiments.md`.
+
+## Config b (single LLM plus retrieval), Gemma, PACE ICE (2026-11-19)
+
+`b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` and `b4_rag_hybrid` (`*-gemma-validation-s42/`) ran on all 23 validation projects with
+the same model, prompt, sampling settings and seed as the Gemma (a) run above. Each folder holds the run as made (`trial.json`,
+`summary.json`, `project-results.json`; b1 at commit 9362286, b2 to b4 at 1cf1213) and a `rescored/` copy that applies the
+garbled-key repair of commit 49b52c6 (`repair_dependency_keys` in `src/experiments/pipeline.py`) to the saved raw responses.
+The runner applies that repair at parse time, so the rescored files are what a rerun at 49b52c6 gives; every completed project
+was replayed first and scored the same as on PACE. `repairs.json` lists each renamed key.
+
+| Config | Evidence in the prompt | Completed | Failed | Pending | Macro F1 (23, failures = 0) | Micro F1* | Duration MAE days* | Keys renamed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| b1 | BM25 manual and history passages | 21 | 1 | 1 | 0.290 | 0.249 | 5.69 | 5 (all in rescoring) |
+| b2 | similar train schedules (few-shot) | 23 | 0 | 0 | 0.319 | 0.234 | 6.16 | 3 |
+| b3 | both of the above | 22 | 1 | 0 | 0.305 | 0.235 | 5.59 | 2 (1 in rescoring) |
+| b4 | hybrid BM25 + dense, reranked windows | 23 | 0 | 0 | 0.300 | 0.208 | 6.10 | 3 |
+
+As run, before rescoring, b1 completed 16 (6 failed on the garbled key, micro F1 0.270) and b3 completed 21 (C2025-08 failed on it).
+The failure left in b1 and b3 is C2012-13, where the model listed the same link twice (`Duplicate typed dependency`); b1's pending
+project is C2015-09, which did not fit the session's time budget.
+
+Against the Gemma (a) run on the 22 projects both attempted (a never reached C2015-09), and without the five validation projects
+that have a train twin (C2016-21, C2016-41, C2014-05, C2016-14, C2015-04), which configs that see train schedules can copy:
+
+| Run | Completed (22) | Macro F1 | Micro F1* | Completed (17, no twins) | Macro F1 | Micro F1* |
+|---|---:|---:|---:|---:|---:|---:|
+| a (single LLM) | 21 | 0.177 | 0.165 | 16 | 0.204 | 0.194 |
+| b1 rescored | 21 | 0.303 | 0.249 | 16 | 0.242 | 0.198 |
+| b2 | 22 | 0.331 | 0.261 | 17 | 0.279 | 0.222 |
+| b3 rescored | 21 | 0.318 | 0.267 | 16 | 0.251 | 0.204 |
+| b4 | 22 | 0.312 | 0.237 | 17 | 0.256 | 0.195 |
+
+On projects completed by both, every b config beats a on dependency F1 (paired gain +0.135 to +0.154, 95% bootstrap intervals
+above zero), and none improves duration error (all intervals cross zero). Much of the gain comes from the twin projects; without them
+b2 keeps the largest margin. One seed, so differences between b configs of a few hundredths are within run-to-run noise.
+The a run's C2025-17 failed on the same garbled key, but its raw responses are not in this repository, so it is not rescored.
