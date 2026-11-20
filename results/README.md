@@ -22,6 +22,23 @@ per-project outcome records, and pending plan. Paths are relative to the origina
 trial directory; per-project raw artifacts remain in the team's Drive project
 folder under runs/. They are not embedded in this compact results snapshot.
 
+## a_single repeat-run baseline (PACE H100, Gemma-4-31B-it, validation, prompt v3)
+
+Seeds 42, 43, 44 on the new experiment runner; all 23 projects attempted in each. Seed 43
+needed a resume (the runner then tried the 348-activity project before retrying failures).
+`gemma-validation-v3-seed42-pace-h100` is the earlier legacy-runner PACE run with the same seed.
+
+| Run | Completed | Failed | Empty | Macro F1 (failures = 0) | Micro F1* | Pred/ref edges* |
+|---|---:|---:|---:|---:|---:|---:|
+| seed 42 | 21 | 2 | 0 | 0.163 | 0.155 | 689/1166 |
+| seed 43 | 22 | 1 | 0 | 0.170 | 0.146 | 747/1370 |
+| seed 44 | 23 | 0 | 0 | 0.181 | 0.150 | 754/1454 |
+| legacy seed 42 | 20 | 3 | 0 | 0.157 | 0.142 | 633/1226 |
+
+*Successful projects only. Mean pairwise typed-edge Jaccard across the three seeds is 0.61
+(`python -m src.evaluation.consistency`). Same-seed reruns are not bit-identical (GPU sampling), so
+treat seed noise as about +/-0.02 macro F1. Failures are format slips on different projects each run.
+
 ## Code and execution
 
 Source: src/generation and src/evaluation. Tests: `python -m unittest discover -s tests -v`.
