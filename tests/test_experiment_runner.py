@@ -58,6 +58,28 @@ class RunnerTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Frozen"):
                 run_experiment(load_config(CONFIG), project(), FakeLLM(chain_fake), tmp, model="fake", split="file", seed=7, verbose=False)
 
+    def test_resume_tries_unattempted_projects_before_retrying_failures(self):
+        from unittest import mock
+        from src.experiments import runner
+        base = project()[0]
+        items = [dict(base, project_id=name) for name in ("p1", "p2", "p3")]
+        order, interrupt = [], [True]
+
+        def fake_run_project(item, pipeline, llm, config, seed, root):
+            order.append(item["project_id"])
+            if item["project_id"] == "p2" and interrupt[0]:
+                raise KeyboardInterrupt
+            return {"project_id": item["project_id"],
+                    "status": "failed" if item["project_id"] == "p1" and interrupt[0] else "completed"}
+
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(runner, "run_project", fake_run_project):
+            with self.assertRaises(KeyboardInterrupt):
+                run_experiment(load_config(CONFIG), items, FakeLLM(chain_fake), tmp, model="fake", split="file", verbose=False)
+            order.clear()
+            interrupt[0] = False
+            run_experiment(load_config(CONFIG), items, FakeLLM(chain_fake), tmp, model="fake", split="file", verbose=False)
+        self.assertEqual(order, ["p2", "p3", "p1"])
+
     def test_test_split_is_blocked_by_default(self):
         with self.assertRaisesRegex(ValueError, "frozen"):
             load_projects(ROOT, "test")

@@ -170,6 +170,9 @@ def run_experiment(config, projects, llm, output_root, *, model="fake", split="v
                           "input_sha256": digest(p["input_path"])} for p in projects]}
     state = open_trial(output_root, plan)
     done = {r["project_id"] for r in state["results"] if r["status"] == "completed"}
+    retried = {r["project_id"] for r in state["results"] if r["status"] != "completed"}
+    # never-attempted projects first, so retries cannot use up the budget the largest project needs
+    projects = sorted(projects, key=lambda p: p["project_id"] in retried)
     state["results"] = [r for r in state["results"] if r["project_id"] in done]
     pipeline = build_pipeline(config)
     llm.load()
