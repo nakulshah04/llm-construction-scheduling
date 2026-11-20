@@ -1,0 +1,31 @@
+{
+  "project_id": "ghent_C2023-08",
+  "config": "a_single",
+  "approach": "single",
+  "prompt_version": "v3",
+  "seed": 44,
+  "generation": {
+    "max_new_tokens": 8192,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 1426
+  },
+  "input_sha256": "f9bede6708cf083cd6b925acf1856403bfc6b4f80d3d942bb5b88b9bc42d8628",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [],
+  "n_violations": 0,
+  "repair_rounds": 0,
+  "notes": [],
+  "reference_sha256": "bba31f2ca21da78193fe8a78fb1b20031dae63f243d33e407f925741cd1957f5",
+  "reference_normalizations": [],
+  "llm_calls": 1,
+  "input_tokens": 2636,
+  "output_tokens": 3363,
+  "generation_latency_seconds": 223.76958951202687,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 224.04523495800095
+}

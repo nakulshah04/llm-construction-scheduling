@@ -1,0 +1,13 @@
+{
+  "total_projects": 23,
+  "attempted": 23,
+  "completed": 20,
+  "failed_or_interrupted": 3,
+  "pending": 0,
+  "status_counts": {"completed": 20, "failed": 3},
+  "completion_rate": 0.8695652173913043,
+  "macro_dependency_f1_attempted_failures_zero": 0.15662767837495262,
+  "successful_only": {"project_count": 20, "micro_dependency_f1": 0.14201183431952663, "duration_pair_count": 1290,
+    "duration_reference_count": 1298, "duration_mae_days": 5.938856589147287, "duration_prediction_coverage": 0.9938366718027735},
+  "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion and failure counts. One seed does not measure repeated-run reliability."
+}

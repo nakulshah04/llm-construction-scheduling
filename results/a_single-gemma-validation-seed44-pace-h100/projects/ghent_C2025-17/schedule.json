@@ -1,0 +1,2153 @@
+{
+  "project_id": "ghent_C2025-17",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Replacement of accessories for kitchen sink",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name": "Supply and installation of double receptacles",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name": "Manual clearing of ground for structures",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A004",
+      "name": "Excavation and cutting of conglomerate material ground for gabion platform",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A005",
+      "name": "Ceramic for pool floor",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name": "Preliminary setting out and layout in structures",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name": "Hot water outlet with CPVC CL pipe D=2\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name": "Signage and information signs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name": "Manual clearing of ground for structures",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name": "Supply and installation of polyethylene tank 1100 LTS",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name": "Trimming, leveling and compaction with light equipment in normal ground",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name": "Replacement of tiled roof",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A013",
+      "name": "Manual excavation for structures in normal soil",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name": "Trimming, leveling and compaction with light equipment in normal ground",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name": "Supply and installation of single switch",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name": "Replacement of tiled roof",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A017",
+      "name": "Concrete f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A018",
+      "name": "Painting of metal railings of steps",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name": "Plastering in interiors 1;5 E=1.50cm",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name": "PVC ball valve 2\" for sludge extraction includes accessories",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A021",
+      "name": "Portable toilets on site",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A022",
+      "name": "Final layout in structures",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A023",
+      "name": "Reinforcing steel fy=4200 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A024",
+      "name": "Replacement of kitchen sink",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A025",
+      "name": "Awareness-raising on COVID 19 infection prevention",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A026",
+      "name": "Filling of box-type gabions 5.0X1.5X1.0m with stone D=6\"-10\"",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A027",
+      "name": "Flagstone floor",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A028",
+      "name": "Supply and installation of light point outlet",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A029",
+      "name": "Filling of Reno mattress-type gabions 5.0X2.0X0.3m with stone D=6\"-10\"",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A030",
+      "name": "Washable latex painting, two coats, on exterior walls",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A031",
+      "name": "Closing and sewing of mattress-type gabions 5.0X2.0X0.3m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A032",
+      "name": "Supply and installation of double receptacles",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A033",
+      "name": "Dismantling of lighting pole",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A034",
+      "name": "Project sign 3.60M X 2.40M with large-format print",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A035",
+      "name": "Replacement of wooden bench for pools",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A036",
+      "name": "Replacement of vegetation and living fences",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A037",
+      "name": "Manual compacted backfill with borrow material",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A038",
+      "name": "Hauling and disposal of surplus material Dmax=1.0km",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A039",
+      "name": "Supply and placement of cover for stop valve",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A040",
+      "name": "Supply and installation of washbasin incl. accessories",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A041",
+      "name": "Installation of pre-control zone",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A042",
+      "name": "Offices, storeroom and security",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A043",
+      "name": "Relocation of water pass-through",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A044",
+      "name": "Concrete sidewalk F'C=140 kg/cm2. E=0.10 M paste 1:2",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A045",
+      "name": "Supply and installation of double switch",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A046",
+      "name": "Supply and installation of light point outlet",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A047",
+      "name": "Assembly and installation of box-type gabions 5.0X1.5X1.0m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A048",
+      "name": "Supply and installation of 32W spiral energy-saving bulbs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A049",
+      "name": "Supply and installation of cable 2.5 MM2 THW",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A050",
+      "name": "Varnish painting on wood joinery",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A051",
+      "name": "Supply and installation of white recessed toilet roll holder",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A052",
+      "name": "Concrete blinding f'c=100 Kg/cm2 E=10cm",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A053",
+      "name": "Manual clearing of ground for structures",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A054",
+      "name": "Washable latex painting, two coats, on exterior walls",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A055",
+      "name": "Dismantling of ceiling",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A056",
+      "name": "COVID-19 signage",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A057",
+      "name": "Supply and installation of non-woven geotextile",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A058",
+      "name": "Concrete f'c=210 kg/cm2",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A059",
+      "name": "Lock for door, double knob with exterior key",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A060",
+      "name": "Concrete f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A061",
+      "name": "Supply and installation of Cadet ceramic urinal incl. accessories",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A062",
+      "name": "Supply and installation of cable 2.5 MM2 THW",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A063",
+      "name": "Supply and installation of PVC-P pipe Ø 20 mm",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A064",
+      "name": "Threaded bronze floor drain Ø 4\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A065",
+      "name": "KK clay brick wall in header bond with open joint",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A066",
+      "name": "Ceiling with fiber cement panel",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A067",
+      "name": "Supply and installation of cable 2.5 MM2 THW",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A068",
+      "name": "Breaking of existing sidewalk E=0.10m",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A069",
+      "name": "Ceiling with fiber cement panel",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A070",
+      "name": "Supply and installation of non-pressure PVC SAL elbow Ø4\" x 45º",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A071",
+      "name": "Filling of box-type gabions 5.0X1.0X1.0m with stone D=6\"-10\"",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A072",
+      "name": "Replacement of tiled roof",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A073",
+      "name": "Closing and sewing of box-type gabions 5.0X1.0X1.0m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A074",
+      "name": "Supply and installation of 32W spiral energy-saving bulbs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A075",
+      "name": "Chipping and removal of flagstone floor",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A076",
+      "name": "Supply and installation of low-tank toilet with complete accessories",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A077",
+      "name": "Hauling and disposal of surplus material Dmax=1.0km",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A078",
+      "name": "Mobilization and demobilization of equipment and machinery",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A079",
+      "name": "Selection and stockpiling of material (stone 6\" to 10\")",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A080",
+      "name": "Channeling and desilting of the river course",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 4.0
+        }
+      ]
+    },
+    {
+      "id": "A081",
+      "name": "Supply and installation of smart TV 49\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A082",
+      "name": "Manual compacted backfill with borrow material",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A083",
+      "name": "Electrical tests",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A084",
+      "name": "Removal and dismantling of washbasin",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A085",
+      "name": "Replacement of maintenance shelf",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A086",
+      "name": "Rural freight",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A087",
+      "name": "Lock for door, double knob with exterior key",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A088",
+      "name": "Replacement of bracket-type lighting",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A089",
+      "name": "Preliminary setting out and layout in structures",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A090",
+      "name": "Washable latex painting, two coats, on ceilings",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A091",
+      "name": "Concrete for subfloor E=0.10 M",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A092",
+      "name": "Replacement of wooden bench of waiting room",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A093",
+      "name": "Pipes for thermal water outlet",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A094",
+      "name": "Cold water outlet with PVC pipe D=2\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A095",
+      "name": "Individual safety items",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A096",
+      "name": "Supply and installation of non-pressure PVC wye Ø4\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A097",
+      "name": "Dismantling of ceiling",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A098",
+      "name": "Supply and installation of lighting pole",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A099",
+      "name": "Removal of wall ceramic",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A100",
+      "name": "Opening of access roads",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A101",
+      "name": "Assembly and installation of box-type gabions 5.0X1.0X1.0m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A102",
+      "name": "Collective safety items",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A103",
+      "name": "Environmental plan and monitoring",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A104",
+      "name": "Electrical tests",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A105",
+      "name": "Normal formwork and stripping",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A106",
+      "name": "Concrete f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A107",
+      "name": "Signage and information signs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A108",
+      "name": "Washable latex painting, two coats, on interiors",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A109",
+      "name": "Demolition of existing structures",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 4.0
+        }
+      ]
+    },
+    {
+      "id": "A110",
+      "name": "Supply and placement of mirror as per design",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A111",
+      "name": "Manual excavation in rocky ground",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 4.0
+        }
+      ]
+    },
+    {
+      "id": "A112",
+      "name": "Supply and placement of mirror as per design",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A113",
+      "name": "Solid waste container",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A114",
+      "name": "Threaded bronze cleanout Ø 4\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A115",
+      "name": "Ceramic for pool wall",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A116",
+      "name": "Supply and installation of light point outlet",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A117",
+      "name": "Removal and replacement of glass pane in doors and windows",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A118",
+      "name": "Supply and installation of lanterns on poles",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A119",
+      "name": "Latex painting of curb",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A120",
+      "name": "Lock for door, double knob with exterior key",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A121",
+      "name": "Dismantling of metal railing of steps",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "welder",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A122",
+      "name": "Supply and installation of improved septic tank of 600 - 750 LTS",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A123",
+      "name": "Anticorrosive paint and enamel of doors, windows and others",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A124",
+      "name": "Excavation and cutting of conglomerate material ground for gabion platform",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A125",
+      "name": "Replacement of PVC elbow 4\" X90° for thermal water",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A126",
+      "name": "Semi-polished finish on floors",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A127",
+      "name": "Placing of filter material 1/2\"-1\"",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A128",
+      "name": "Trimming, leveling and compaction for gabion platform",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A129",
+      "name": "Assembly and installation of Reno mattress-type gabions 5.0X2.0X0.3m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A130",
+      "name": "Assessment of health condition at work",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A131",
+      "name": "Selection and stockpiling of material (stone 6\" to 10\")",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A132",
+      "name": "Threaded bronze floor drain Ø 2\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A133",
+      "name": "Supply and installation of shower and mixer tap incl. accessories",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A134",
+      "name": "Ceiling with fiber cement panel",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A135",
+      "name": "Supply and placement of cover for stop valve",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A136",
+      "name": "Plastering of curb 1;5 E=1.50cm",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A137",
+      "name": "Supply and installation of check valve D=4\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A138",
+      "name": "Training plan for operation and maintenance",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A139",
+      "name": "Varnish painting on wood joinery",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A140",
+      "name": "Replacement of kitchen cabinet",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A141",
+      "name": "Varnish painting on wood joinery",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A142",
+      "name": "Washable latex painting, two coats, on interiors",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A143",
+      "name": "Replacement of concrete table",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A144",
+      "name": "Preparation and administration of the occupational health and safety plan",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A145",
+      "name": "Normal formwork and stripping",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A146",
+      "name": "Fees of health personnel",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A147",
+      "name": "Drainage branch network PVC Ø 4\"",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A148",
+      "name": "Supply and installation of precast inspection box with concrete cover, drainage",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A149",
+      "name": "Supply and placement of cover for stop valve",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A150",
+      "name": "Hauling and disposal of surplus material Dmax=1.0km",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A151",
+      "name": "Removal of ceramic floor",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A152",
+      "name": "Dismantling of ceiling",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A153",
+      "name": "Equipment for the pre-control zone",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A154",
+      "name": "Supply and installation of single switch",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A155",
+      "name": "Land freight",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A156",
+      "name": "Drainage branch network PVC Ø 2\"",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A157",
+      "name": "Removal and replacement of glass pane in doors and windows",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A158",
+      "name": "COVID-19 plan at work",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A159",
+      "name": "Washable latex painting, two coats, on exterior walls",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A160",
+      "name": "Washable latex painting, two coats, on interiors",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A161",
+      "name": "Supply and installation of cable 2.5 MM2 THW",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A162",
+      "name": "Washable latex painting, two coats, on exterior walls",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A163",
+      "name": "Supply and installation of safety railing",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "welder",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A164",
+      "name": "Supply and installation of 32W spiral energy-saving bulbs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A165",
+      "name": "Removal and dismantling of toilet",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A166",
+      "name": "Closing and sewing of box-type gabions 5.0X1.5X1.0m (mesh: 3.40mm, 10X12cm",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A167",
+      "name": "Electrical tests",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A168",
+      "name": "Hauling and disposal of surplus material Dmax=1.0km",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A169",
+      "name": "Temporary safety signage",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A170",
+      "name": "Signage and information signs",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A078",
+      "successor": "A100",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A100",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A168",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A079",
+      "successor": "A047",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A166",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A131",
+      "successor": "A129",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A129",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A128",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A128",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A057",
+      "successor": "A101",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A101",
+      "successor": "A071",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A071",
+      "successor": "A073",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A109",
+      "successor": "A068",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A068",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A150",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A052",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A145",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A145",
+      "successor": "A058",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A058",
+      "successor": "A126",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A151",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A115",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A099",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A160",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A055",
+      "successor": "A066",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A066",
+      "successor": "A090",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A152",
+      "successor": "A069",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A069",
+      "successor": "A108",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A097",
+      "successor": "A134",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A134",
+      "successor": "A142",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A121",
+      "successor": "A163",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A163",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A084",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A165",
+      "successor": "A076",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A063",
+      "successor": "A067",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A067",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A083",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A049",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A164",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A098",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A098",
+      "successor": "A118",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

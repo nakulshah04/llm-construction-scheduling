@@ -1,0 +1,727 @@
+{
+  "project_id": "ghent_C2012-13",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "connect grating cleaner 3 to new ALSB, test and commission",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "supply and install cabling indoor lighting, sockets and air conditioning",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "test run pump 2 on new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "remove pump room window + make additional passage to walkway platform grating cleaners",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "connect grating cleaner 1 to new ALSB, test and commission",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "supply and install supply cable between pump and work switch + between work switch and new panel 3",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "switch pump 2 over to new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "make trench for level measurement upstream",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "supply and install work switch pump 2",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "demolition of existing ALSB",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "switch pump 1 over to new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "start installation of stair trash rack cleaner",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "start installation of stainless steel gratings outflow + safety railing",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "install and connect lighting and sockets pump room",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "connect installation to Abba",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "install platform level measurement downstream and upstream",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "identification of cables and devices",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "modify lubrication system pump 3",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "set up level measurements after the gratings",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "modify lubrication system pump 2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "supply and install cabling between ALSB and level measurement + floats upstream + signal boards",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "excavation works + place rebar + pour foundation for level measurement downstream and upstream + signal boards",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "carry out the necessary groundings",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "energize ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "level measurement connections",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "connect conveyor belt to new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "supply and install new supply cables between ALSB and transformer HV room for supply of new ALSB incl. connection to transformer",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "supply and install fire detection",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "soundproof enclosure around boiler",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "modify lubrication system pump 1",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "prepare as-built file electrical and mechanical",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "connect emergency slide gate 2 + commission",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "test run pump 1 on new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "supply and install work switch pump 1",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "set up and connect ALSB on walkway platform + no-break cabinet",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "supply and install cabling emergency slide gates",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "discuss ALSB layout with Glenn",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "supply and install ventilation ducts for cooling frequency converters ALSB + sound-insulating wall",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "supply and install signal boards",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "finishing walkway platform ALSB trash rack cleaner, stair trash rack cleaner, outflow railing",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "construction of ALSB in workshop",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "supply, install and connect outdoor lighting pole",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "supply, install and connect outdoor lighting pole",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "move PLC panel, remove sockets and heating from wall of ALSB walkway platform",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "connect grating cleaner 2 to new ALSB, test and commission",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "switch pump 3 over to new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "partition wall between office and kitchen",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "test run pump 3",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "start installation of stainless steel walkway platform trash rack cleaner",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A050",
+      "name": "raise overhead crane subject to prior approval of quote by the board + exchange manual hoist operation",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A051",
+      "name": "supply and install cabling grating cleaners + conveyor belt + emergency stops + console + outdoor lighting",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A052",
+      "name": "panel cable numbering",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A053",
+      "name": "supply and install supply cable lubrication pump 2",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A054",
+      "name": "start installation of walkway platform ALSB",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A055",
+      "name": "supply and install supply cable lubrication pump 3",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A056",
+      "name": "Move boiler and modify pipes",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A057",
+      "name": "supply and install air conditioning in pump room, office and HV",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A058",
+      "name": "painting",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A059",
+      "name": "programming and testing PLC and visualization workshop Decat",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A060",
+      "name": "connect emergency stops to new ALSB",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A061",
+      "name": "supply and install kitchen unit",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A062",
+      "name": "supply and install supply cable lubrication pump 1",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A063",
+      "name": "supply and install supply cable between pump and work switch + between work switch and new panel 2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A064",
+      "name": "connect emergency slide gate 3 + commission",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A065",
+      "name": "inspection and testing by Glenn Degros",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A066",
+      "name": "connect emergency slide gate 1 + commission",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A067",
+      "name": "supply and install work switch pump 3",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A068",
+      "name": "supply and install electric spindle drive on the emergency slide gates",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A069",
+      "name": "install sound-insulating wall + double sound-insulating door",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A070",
+      "name": "supply and install supply cable between pump and work switch + between work switch and new panel 1",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A071",
+      "name": "carry out necessary modifications to panel + software + diagrams per comments of glenn Degros",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A072",
+      "name": "handover of ALSB at Decat by glenn Degros",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A073",
+      "name": "set up radar level measurement upstream and downstream + floats",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A074",
+      "name": "order ALSB layout",
+      "duration_days": 1.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A074",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A059",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A059",
+      "successor": "A072",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A072",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A060",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A046",
+      "successor": "A048",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A070",
+      "successor": "A034",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A063",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A067",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A067",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A073",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A073",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A068",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A066",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A064",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A066",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A054",
+      "successor": "A049",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A049",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A058",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A056",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A061",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A065",
+      "successor": "A071",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A071",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
