@@ -96,13 +96,13 @@ and add a row to `results/README.md`; raw per-project artifacts stay on scratch 
 
 Fill in the owner column so nobody duplicates a run. Order: smoke on train, then validation seed 42, then seeds 43 and 44 for the configs worth repeating.
 
-| Config | Command value `CONFIG=` | Model | Seeds | Owner |
-|---|---|---|---|---|
-| a single | `a_single` | gemma | 42, 43, 44 | |
-| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` | gemma | 42 | |
-| c | `c1_multiagent_sequential`, `c2_multiagent_orchestrator`, `c3_multiagent_hierarchical` | gemma | 42 | |
-| d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | gemma | 42 | |
-| e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair` | gemma | 42 | |
+| Config | Command value `CONFIG=` | Model | Seeds | Owner  |
+|---|---|---|---|--------|
+| a single | `a_single` | gemma | 42, 43, 44 |        |
+| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` | gemma | 42 |        |
+| c | `c1_multiagent_sequential`, `c2_multiagent_orchestrator`, `c3_multiagent_hierarchical` | gemma | 42 | Julien |
+| d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | gemma | 42 | Julien |
+| e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair` | gemma | 42 |        |
 
 Gemma is used as the shared model because it completed the most validation projects with the strongest F1 so far (0.165 micro, 21 of 22 completed); repeat the best configs on a
 second model afterwards.
