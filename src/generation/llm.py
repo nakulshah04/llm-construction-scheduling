@@ -64,8 +64,12 @@ class EngineLLM:
 def make_engine(name):
     """Lazy imports: torch/transformers are only needed when a real model is requested."""
     if name == "qwen":
+        import os
         from src.generation.live_qwen import QwenEngine
-        return EngineLLM(QwenEngine(require_optimized=True))
+        # Colab runs required the optimized kernels (causal_conv1d, flash-linear-attention). They cannot be built
+        # on PACE (torch cu13 vs cuda 12 toolchains), so QWEN_ALLOW_FALLBACK=1 opts into the slower torch path;
+        # the engine records kernel_policy='fallback_allowed' in trial.json.
+        return EngineLLM(QwenEngine(require_optimized=os.environ.get("QWEN_ALLOW_FALLBACK") != "1"))
     if name == "gemma":
         from src.generation.live_gemma import GemmaEngine
         return EngineLLM(GemmaEngine())
