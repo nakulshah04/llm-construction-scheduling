@@ -125,6 +125,13 @@ def save_state(output_root, state):
     atomic_write(output_root / "summary.json", summarize(state["plan"], state["results"]))
 
 
+def release_gpu_memory():
+    import sys
+    torch = sys.modules.get("torch")
+    if torch is not None and torch.cuda.is_available():
+        torch.cuda.empty_cache()
+
+
 def run_project(item, pipeline, llm, config, seed, output_root):
     run_dir = Path(output_root) / "projects" / item["project_id"]
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -146,6 +153,11 @@ def run_project(item, pipeline, llm, config, seed, output_root):
             manifest.update(write_metrics(run_dir, result.schedule, visible, item["reference_path"]))
     except (ValueError, TypeError, KeyError) as error:   # json.JSONDecodeError is a ValueError
         manifest.update(status="failed", error=f"{type(error).__name__}: {error}")
+    except RuntimeError as error:   # a CUDA out-of-memory on one huge project must not kill the session
+        if "out of memory" not in str(error).lower():
+            raise
+        manifest.update(status="failed", error=f"OutOfMemoryError: {str(error)[:200]}")
+        release_gpu_memory()
     finally:
         raw = result.raw_response if result is not None and result.raw_response is not None else recorder.last_raw
         if raw is not None:
