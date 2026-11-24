@@ -153,4 +153,4 @@ def build_graph(ctx, params):
     return graph.compile()
 
 
-DEFAULTS = {"mode": "repair", "max_rounds": 2, "repair_kinds": sorted(HARD_KINDS), "cpsat": False, "cpsat_time_limit": 10.0}
+DEFAULTS = {"mode": "repair", "max_rounds": 2, "repair_kinds": sorted(HARD_KINDS), "format_retries": 2, "cpsat": False, "cpsat_time_limit": 10.0}

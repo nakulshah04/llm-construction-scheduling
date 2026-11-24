@@ -184,6 +184,26 @@ class ValidatedPipelineTests(unittest.TestCase):
         _, row = self.run_config(FakeLLM(lambda m: "not json"))
         self.assertEqual(row["status"], "failed")
 
+    def test_format_failure_is_reasked_with_the_error_and_recovered(self):
+        state = {"n": 0}
+
+        def respond(messages):
+            state["n"] += 1
+            return "{not json" if state["n"] == 1 else chain_fake(messages[:2])
+        llm = FakeLLM(respond)
+        _, row = self.run_config(llm)
+        self.assertEqual((row["status"], row["llm_calls"]), ("completed", 2))
+        self.assertIn("could not be used", llm.calls[1][-1]["content"])
+        self.assertEqual(llm.calls[1][-2]["content"], "{not json")
+
+    def test_format_retries_zero_keeps_the_failure(self):
+        _, row = self.run_config(FakeLLM(lambda m: "not json"), format_retries=0)
+        self.assertEqual((row["status"], row["llm_calls"]), ("failed", 1))
+
+    def test_format_retries_are_bounded(self):
+        _, row = self.run_config(FakeLLM(lambda m: "not json"), format_retries=2)
+        self.assertEqual((row["status"], row["llm_calls"]), ("failed", 3))
+
     def test_misconfiguration(self):
         from src.experiments.pipeline import build_pipeline
         with self.assertRaises(ValueError):
