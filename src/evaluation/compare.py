@@ -1,6 +1,7 @@
 """Compare experiment runs (any config) on the same projects.
 
 Usage: python -m src.evaluation.compare BASELINE_DIR OTHER_DIR [OTHER_DIR ...] [--json out.json] [--bootstrap 10000]
+                                        [--exclude PROJECT_ID ...]
 A run dir holds project-results.json (or trial.json). The first dir is the baseline
 for paired comparisons. Failed projects count as F1 = 0 (they stay in the denominator);
 completed-but-empty predictions are reported separately because they inflate 'completed'.
@@ -61,25 +62,40 @@ def fmt(v):
     return "-" if v is None else f"{v:.3f}" if isinstance(v, float) else str(v)
 
 
+def run_labels(paths):
+    """Folder names, or parent/name where two runs share a name (e.g. every results/<run>/rescored)."""
+    names = [Path(p).name for p in paths]
+    return [f"{Path(p).parent.name}/{n}" if names.count(n) > 1 else n for p, n in zip(paths, names)]
+
+
+def drop(rows, exclude):
+    """Rows without the excluded projects; ids may be given with or without the 'ghent_' prefix."""
+    gone = {e if e.startswith("ghent_") else f"ghent_{e}" for e in exclude} | set(exclude)
+    return {pid: r for pid, r in rows.items() if pid not in gone}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("runs", nargs="+", type=Path)
     parser.add_argument("--json", type=Path)
     parser.add_argument("--bootstrap", type=int, default=10000)
+    parser.add_argument("--exclude", nargs="+", default=[], metavar="PROJECT_ID",
+                        help="leave these projects out of every run (e.g. held-out projects with a train twin)")
     args = parser.parse_args(argv)
-    runs = {p.name: load_rows(p) for p in args.runs}
+    labels = run_labels(args.runs)
+    runs = {label: drop(load_rows(p), args.exclude) for label, p in zip(labels, args.runs)}
     stats = {name: describe(rows) for name, rows in runs.items()}
     cols = ["n", "completed", "failed", "empty_predictions", "cyclic", "macro_f1_failures_zero", "micro_f1_completed",
             "pred_edges", "ref_edges", "mean_duration_mae_days", "llm_calls", "output_tokens", "latency_s"]
     print(f"{'run':44s} " + " ".join(f"{c[:11]:>11s}" for c in cols))
     for name, s in stats.items():
         print(f"{name[:44]:44s} " + " ".join(f"{fmt(s[c]):>11s}" for c in cols))
-    first, result = args.runs[0].name, {"stats": stats, "paired_vs_first": {}}
-    for path in args.runs[1:]:
-        p = paired(runs[first], runs[path.name], args.bootstrap)
-        result["paired_vs_first"][path.name] = p
+    first, result = labels[0], {"stats": stats, "paired_vs_first": {}, "excluded": args.exclude}
+    for label in labels[1:]:
+        p = paired(runs[first], runs[label], args.bootstrap)
+        result["paired_vs_first"][label] = p
         if p:
-            print(f"\n{path.name} vs {first}: {p['projects']} shared projects, mean F1 delta {p['mean_f1_delta']:+.3f} "
+            print(f"\n{label} vs {first}: {p['projects']} shared projects, mean F1 delta {p['mean_f1_delta']:+.3f} "
                   f"(95% CI {p['ci95'][0]:+.3f}..{p['ci95'][1]:+.3f}), wins/ties/losses {p['wins']}/{p['ties']}/{p['losses']}")
     if args.json:
         args.json.write_text(json.dumps(result, indent=2), encoding="utf-8")

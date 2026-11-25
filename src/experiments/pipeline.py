@@ -73,8 +73,49 @@ def incomplete_status(usage, settings):
     return "incomplete_generation"
 
 
-def parse_schedule(raw, project_id):
-    return validate_schedule(parse_response(raw), project_id)
+DEPENDENCY_KEYS = ("predecessor", "successor", "type", "lag_days")
+
+
+def garbled_key(unknown, missing):
+    """True when `unknown` reads as `missing` with one stray token in it. Either its ASCII characters (at least 4)
+    begin `missing` ("prede서", "prede서cessor"), or deleting one run of 1 or 2 characters that comes after at
+    least 4 kept ones gives `missing` ("predezecessor")."""
+    letters = "".join(c for c in unknown if c.isascii())
+    if len(letters) >= 4 and missing.startswith(letters):
+        return True
+    return any(unknown[:i] + unknown[i + size:] == missing
+               for size in (1, 2) for i in range(4, len(unknown) - size + 1))
+
+
+def repair_dependency_keys(data):
+    """Rename a dependency key garbled by one stray token (Gemma sometimes writes "prede서", "prede서cessor"
+    or "predezecessor").
+
+    Only when a dependency object lacks exactly one required key and has exactly one unknown key that
+    `garbled_key` reads as the missing one. Values are never touched. Edits `data` in place and returns
+    one note per rename, so the repair is always recorded in the project's run.json.
+    """
+    notes = []
+    deps = data.get("dependencies") if isinstance(data, dict) else None
+    for i, edge in enumerate(deps if isinstance(deps, list) else []):
+        if not isinstance(edge, dict):
+            continue
+        missing = [k for k in DEPENDENCY_KEYS if k not in edge]
+        extra = [k for k in edge if k not in DEPENDENCY_KEYS]
+        if len(missing) == 1 and len(extra) == 1 and garbled_key(extra[0], missing[0]):
+            edge[missing[0]] = edge.pop(extra[0])
+            notes.append(f"dependency {i}: garbled key {extra[0]!r} read as {missing[0]!r}")
+    return notes
+
+
+def parse_schedule(raw, project_id, notes=None):
+    """Strict parse and schema check. With a `notes` list, repair_dependency_keys runs first and its renames are
+    appended to `notes`; without one (callers written before the repair) the check stays fully strict, so no
+    repair ever goes unrecorded."""
+    data = parse_response(raw)
+    if notes is not None:
+        notes.extend(repair_dependency_keys(data))
+    return validate_schedule(data, project_id)
 
 
 def chain_fake(messages):
@@ -98,5 +139,6 @@ def single(config):
         if status:
             return PipelineResult(raw_response=raw, status=status,
                                   error="Generation stopped before EOS; raw output preserved, no repair or scoring attempted.")
-        return PipelineResult(schedule=parse_schedule(raw, project_id), raw_response=raw)
+        notes = []
+        return PipelineResult(schedule=parse_schedule(raw, project_id, notes), raw_response=raw, notes=notes)
     return run
