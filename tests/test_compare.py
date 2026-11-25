@@ -3,7 +3,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.evaluation.compare import describe, load_rows, paired
+import contextlib
+import io
+
+from src.evaluation.compare import describe, drop, load_rows, main, paired, run_labels
 from src.evaluation.consistency import consistency, pair_scores
 
 
@@ -45,6 +48,27 @@ class CompareTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             (Path(tmp) / "trial.json").write_text(json.dumps({"results": [row("p1")]}))
             self.assertIn("p1", load_rows(tmp))
+
+    def test_runs_with_the_same_folder_name_keep_apart(self):
+        self.assertEqual(run_labels([Path("results/b1/rescored"), Path("results/b2/rescored"), Path("results/a")]),
+                         ["b1/rescored", "b2/rescored", "a"])
+        with tempfile.TemporaryDirectory() as tmp:
+            base = write_run(tmp, "a", [row("p1", f1=0.2), row("p2", f1=0.2)])
+            for name, f1 in (("b1", 0.4), ("b2", 0.6)):
+                (Path(tmp) / name).mkdir()
+                write_run(Path(tmp) / name, "rescored", [row("p1", f1=f1), row("p2", f1=f1)])
+            out = Path(tmp) / "out.json"
+            with contextlib.redirect_stdout(io.StringIO()):
+                main([str(base), str(Path(tmp) / "b1/rescored"), str(Path(tmp) / "b2/rescored"),
+                      "--json", str(out), "--bootstrap", "50"])
+            pairs = json.loads(out.read_text())["paired_vs_first"]
+            self.assertAlmostEqual(pairs["b1/rescored"]["mean_f1_delta"], 0.2)
+            self.assertAlmostEqual(pairs["b2/rescored"]["mean_f1_delta"], 0.4)
+
+    def test_exclude_drops_projects_with_or_without_prefix(self):
+        rows = {"ghent_C1": row("ghent_C1"), "ghent_C2": row("ghent_C2"), "ghent_C3": row("ghent_C3")}
+        self.assertEqual(sorted(drop(rows, ["C1", "ghent_C3"])), ["ghent_C2"])
+        self.assertEqual(sorted(drop(rows, [])), sorted(rows))
 
     def test_consistency_identical_and_disjoint(self):
         self.assertEqual(pair_scores(sched("p", [("A", "B")]), sched("p", [("A", "B")])), (1.0, 1.0))

@@ -1,0 +1,11 @@
+{
+ "name": "b4_rag_hybrid",
+ "approach": "rag",
+ "prompt_version": "v3",
+ "retrieval": {
+  "method": "hybrid",
+  "max_evidence_chars": 15000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "description": "Config (b): single call with retrieved evidence: one query per activity, BM25 and BGE dense candidates fused by reciprocal rank, BGE cross-encoder rerank, round-robin over WBS groups."
+}

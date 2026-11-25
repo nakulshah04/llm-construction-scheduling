@@ -84,3 +84,49 @@ activities); they are counted as completed but score F1 = 0. The earlier Colab s
 New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>` (for example `c3_multiagent_hierarchical-gemma-validation-s42`) and contain
 `trial.json`, `summary.json` and `project-results.json`; copy those three files into `results/<run>/` and add a row here. Compare with
 `python -m src.evaluation.compare`; see `docs/running-experiments.md`.
+
+## Config b (single LLM plus retrieval), Gemma, PACE ICE (2026-11-19)
+
+`b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` and `b4_rag_hybrid` (`*-gemma-validation-s42/`) ran on all 23 validation projects with
+the same shared runner, model, prompt, sampling settings and seed as the `a_single` seed 42 run above. Each folder holds the run as made (`trial.json`,
+`summary.json`, `project-results.json`; b1 at commit 9362286, b2 to b4 at 1cf1213) and a `rescored/` copy that applies the
+garbled-key repair of commit 49b52c6 (`repair_dependency_keys` in `src/experiments/pipeline.py`) to the saved raw responses.
+The runner applies that repair at parse time, so the rescored files are what a rerun at 49b52c6 gives; every completed project
+was replayed first and scored the same as on PACE. `repairs.json` lists each renamed key. To rebuild a `rescored/` folder from a
+trial that still has its raw responses: `python scripts/rescore_key_repair.py RUN_DIR`. The PACE scripts are in `scripts/pace/`.
+
+| Config | Evidence in the prompt | Completed | Failed | Pending | Macro F1 (23, failures = 0) | Micro F1* | Duration MAE days* | Keys renamed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| b1 | BM25 manual and history passages | 21 | 1 | 1 | 0.290 | 0.249 | 5.69 | 5 (all in rescoring) |
+| b2 | similar train schedules (few-shot) | 23 | 0 | 0 | 0.319 | 0.234 | 6.16 | 3 |
+| b3 | both of the above | 22 | 1 | 0 | 0.305 | 0.235 | 5.59 | 2 (1 in rescoring) |
+| b4 | hybrid BM25 + dense, reranked windows | 23 | 0 | 0 | 0.300 | 0.208 | 6.10 | 3 |
+
+As run, before rescoring, b1 completed 16 (6 failed on the garbled key, micro F1 0.270) and b3 completed 21 (C2025-08 failed on it).
+The failure left in b1 and b3 is C2012-13, where the model listed the same link twice (`Duplicate typed dependency`); b1's pending
+project is C2015-09, which did not fit the session's time budget.
+
+Against `a_single` seed 42, on all validation projects and without the five that have a train twin (C2016-21, C2016-41,
+C2014-05, C2016-14, C2015-04), which configs that see train schedules can copy. Macro F1 counts failures as 0 over the projects a
+run attempted (b1 never reached C2015-09); the paired gain is the mean per-project F1 difference with a 95% bootstrap interval:
+
+```
+python -m src.evaluation.compare results/a_single-gemma-validation-seed42-pace-h100 results/b*-gemma-validation-s42/rescored
+python -m src.evaluation.compare results/a_single-gemma-validation-seed42-pace-h100 results/b*-gemma-validation-s42/rescored \
+    --exclude C2016-21 C2016-41 C2014-05 C2016-14 C2015-04
+```
+
+| Run | Completed | Macro F1 | Micro F1* | Paired gain over a | No twins: completed | Macro F1 | Micro F1* | Paired gain over a |
+|---|---:|---:|---:|---|---:|---:|---:|---|
+| a_single seed 42 | 21 of 23 | 0.163 | 0.155 | | 16 of 18 | 0.186 | 0.182 | |
+| b1 rescored | 21 of 22 | 0.303 | 0.249 | +0.132 (+0.029 to +0.259) | 16 of 17 | 0.242 | 0.198 | +0.045 (-0.028 to +0.142) |
+| b2 | 23 of 23 | 0.319 | 0.234 | +0.155 (+0.060 to +0.268) | 18 of 18 | 0.266 | 0.193 | +0.080 (+0.016 to +0.166) |
+| b3 rescored | 22 of 23 | 0.305 | 0.235 | +0.141 (+0.039 to +0.263) | 17 of 18 | 0.238 | 0.174 | +0.052 (-0.018 to +0.142) |
+| b4 | 23 of 23 | 0.300 | 0.208 | +0.136 (+0.037 to +0.254) | 18 of 18 | 0.243 | 0.165 | +0.057 (-0.011 to +0.144) |
+
+Every b config beats a on dependency F1 over all projects. Without the twin projects only b2's interval stays above zero; b1, b3
+and b4 gain about +0.05 with intervals that cross zero. Duration error is not better (mean MAE 5.6 to 6.2 days for b against 4.9
+for a seed 42, successful projects only). The a seeds span 0.163 to 0.181 macro F1, so differences between b configs of a few
+hundredths are within run-to-run noise. Two a_single failures are the same dependency-key error (C2015-09 in seed 42, C2012-13 in
+seed 43); their raw responses are not in this repository, so a is not rescored here. The older Colab Gemma run
+(`gemma-validation-v3-seed42`, 22 projects) gives the same picture (gains of +0.135 to +0.154 over the projects both completed).
