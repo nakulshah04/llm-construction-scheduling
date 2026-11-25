@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=exp
-#SBATCH -p ice-gpu --gres=gpu:h100:1
+#SBATCH -p ice-gpu --gres=gpu:1 --constraint="H100|H200|A100-80GB"
 #SBATCH --nodes=1 --ntasks-per-node=8
 #SBATCH --time=6:30:00 --qos=coc-ice
 #SBATCH --output=./logs/%x-%j.out
