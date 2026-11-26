@@ -1,0 +1,325 @@
+{
+  "project_id": "ghent_C2016-14",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Air sealing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Screeds/leveling layers",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Finish central heating/heat pump",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Roof covering",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Facing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Odd jobs",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Transport costs",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Sills",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Remainder",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Solar water heater",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Concrete plywood panels",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Chasing building services/Drilling",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Burning out GEWA",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Electrical lines",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Gutters & Downspouts",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "PV panels",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Internal doors/Casing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Finish electrical",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Roof timberwork traditional/prefabricated roof",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Pipe casing/Attic hatch/Attic boards/Post",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Sanitary/heat pump/central heating pipes",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Vaults/Structure",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Finish sanitary",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Pointing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Install external joinery",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "Stair",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Lighting",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "Foundations",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "Finish ventilation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "Gluing works",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "Insulation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Preparation+Gyplat",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Floor insulation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "Site setup",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "Gewa/masonry",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Render+Insulation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Study costs",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Overhangs/Facade cladding",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "UZL",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "Scaffolding",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "Crew travel times",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Roof windows",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "Odd jobs",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Ytong",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "Ventilation ducts",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "Bath & shower",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "Site cleaning (removal of debris & waste)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "Tiling",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A028",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

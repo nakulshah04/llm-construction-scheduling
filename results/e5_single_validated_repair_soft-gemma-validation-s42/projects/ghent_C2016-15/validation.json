@@ -1,0 +1,36 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "missing_durations"
+    ],
+    "violations": [
+      {
+        "kind": "missing_durations",
+        "hard": false,
+        "message": "2 activities have no duration (null), so temporal feasibility cannot be assessed",
+        "ids": [
+          "A008",
+          "A013"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 0,
+    "kinds": [],
+    "violations": []
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 58.0
+  },
+  "rounds": 1,
+  "patch_notes": [
+    "repair set duration of A008 to 0.0",
+    "repair set duration of A013 to 0.0"
+  ]
+}

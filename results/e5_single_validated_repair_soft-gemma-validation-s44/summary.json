@@ -1,0 +1,27 @@
+{
+  "config": "e5_single_validated_repair_soft",
+  "total_projects": 23,
+  "attempted": 23,
+  "completed": 23,
+  "failed_or_interrupted": 0,
+  "pending": 0,
+  "status_counts": {
+    "completed": 23
+  },
+  "completion_rate": 1.0,
+  "macro_dependency_f1_attempted_failures_zero": 0.18123362633427179,
+  "successful_only": {
+    "project_count": 23,
+    "micro_dependency_f1": 0.1491862567811935,
+    "mean_project_duration_mae_days": 5.433071861661899,
+    "mean_duration_prediction_coverage": 1.0
+  },
+  "empty_predictions": 0,
+  "cost": {
+    "llm_calls": 34,
+    "input_tokens": 94052,
+    "output_tokens": 88846,
+    "generation_latency_seconds": 6152.064176402986
+  },
+  "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
+}

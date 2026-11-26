@@ -1,0 +1,25 @@
+{
+  "project_id": "ghent_C2016-14",
+  "config": "a_single",
+  "approach": "single",
+  "prompt_version": "v3",
+  "seed": 43,
+  "generation": {
+    "max_new_tokens": 8192,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 1426
+  },
+  "input_sha256": "83c766e4bc6a0864183f1fcf23de4345e10e15d2e000b578f430d92280ca58a8",
+  "status": "failed",
+  "error": "ValueError: Duplicate typed dependency",
+  "llm_calls": 1,
+  "input_tokens": 2599,
+  "output_tokens": 1915,
+  "generation_latency_seconds": 98.85228533903137,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 98.87247734190896
+}

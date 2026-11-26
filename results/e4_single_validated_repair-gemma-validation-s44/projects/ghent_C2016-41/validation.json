@@ -1,0 +1,55 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "missing_durations"
+    ],
+    "violations": [
+      {
+        "kind": "missing_durations",
+        "hard": false,
+        "message": "7 activities have no duration (null), so temporal feasibility cannot be assessed",
+        "ids": [
+          "A015",
+          "A016",
+          "A034",
+          "A039",
+          "A064",
+          "A068",
+          "A093"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "missing_durations"
+    ],
+    "violations": [
+      {
+        "kind": "missing_durations",
+        "hard": false,
+        "message": "7 activities have no duration (null), so temporal feasibility cannot be assessed",
+        "ids": [
+          "A015",
+          "A016",
+          "A034",
+          "A039",
+          "A064",
+          "A068",
+          "A093"
+        ]
+      }
+    ]
+  },
+  "timing_final": {
+    "status": "missing_durations",
+    "makespan_days": null
+  },
+  "rounds": 0,
+  "patch_notes": []
+}

@@ -1,0 +1,34 @@
+{
+  "project_id": "ghent_C2025-17",
+  "config": "e5_single_validated_repair_soft",
+  "approach": "validated",
+  "prompt_version": "v3",
+  "seed": 43,
+  "generation": {
+    "max_new_tokens": 27712,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 4679
+  },
+  "input_sha256": "83ba2625997d64181dcd3a8c286bfcc77aa4cfb4c92994bf895df016289c7365",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [],
+  "n_violations": 6,
+  "repair_rounds": 2,
+  "notes": [
+    "dependency 53: garbled key 'prede서cessor' read as 'predecessor'",
+    "validation initial: 0 hard / 6 soft violations"
+  ],
+  "reference_sha256": "655ac5bcdcf9d817eaad7b30c7403e1bab5915d268219b28159bedf6b40b2758",
+  "reference_normalizations": [],
+  "llm_calls": 3,
+  "input_tokens": 12687,
+  "output_tokens": 11594,
+  "generation_latency_seconds": 712.3461903000716,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 716.1801636409946
+}

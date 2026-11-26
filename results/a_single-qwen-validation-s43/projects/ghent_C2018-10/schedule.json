@@ -1,0 +1,720 @@
+{
+  "project_id": "ghent_C2018-10",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Making plot ready for construction: removing obstructing elements",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name": "Excavating construction pit for cistern",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name": "Production of precast concrete elements",
+      "duration_days": 20.0,
+      "resources": []
+    },
+    {
+      "id": "A004",
+      "name": "Production of spray fittings",
+      "duration_days": 15.0,
+      "resources": []
+    },
+    {
+      "id": "A005",
+      "name": "Installing building services in technical room",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name": "Installing access hatch",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name": "Installing and connecting spray nozzles",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name": "Filling cistern",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name": "Backfilling fountain field with crushed concrete rubble (1)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name": "Placing precast plinth for artwork",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name": "Encasing pipes with sand-cement",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name": "Training municipal staff",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A013",
+      "name": "Provisional acceptance",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name": "Plinth for artwork plinth",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name": "Anchoring precast concrete elements to each other",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name": "Approval of the execution study and the samples",
+      "duration_days": 10.0,
+      "resources": []
+    },
+    {
+      "id": "A017",
+      "name": "Installing equipment in spray nozzles",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A018",
+      "name": "Constructing foundations for spray nozzles",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name": "Placing precast concrete elements",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name": "Start-up",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A021",
+      "name": "Constructing extension element",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A022",
+      "name": "Installing drain channels",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A023",
+      "name": "Preparation of detailed execution study",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A024",
+      "name": "foundation",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A025",
+      "name": "Electrical inspection of installation",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A026",
+      "name": "Flushing pipes",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A027",
+      "name": "Installing EPDM",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A028",
+      "name": "Drilling penetrations through basement wall",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A029",
+      "name": "Checking for presence of groundwater",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A030",
+      "name": "Backfilling fountain field with crushed concrete rubble (2)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A031",
+      "name": "Installing underground cables: supply cable",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A032",
+      "name": "Preparatory works polystyrene lightweight concrete",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A033",
+      "name": "Installing underground cables: wind meter",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A034",
+      "name": "Installing discharge pipes",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A035",
+      "name": "Making polystyrene lightweight concrete",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A036",
+      "name": "Production of electrical cabinet",
+      "duration_days": 15.0,
+      "resources": []
+    },
+    {
+      "id": "A037",
+      "name": "Production of precast cistern",
+      "duration_days": 20.0,
+      "resources": []
+    },
+    {
+      "id": "A038",
+      "name": "Building up masonry of foundations",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A039",
+      "name": "Placing and backfilling cistern + overflow",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A040",
+      "name": "Sand-cement around foundations",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A041",
+      "name": "Installing drainage pipes",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    },
+    {
+      "id": "A042",
+      "name": "Installing all pipes between basement and fountain",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "people",
+          "qty": 6.0
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A001",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A039",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A039",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A034",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A030",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
