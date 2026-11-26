@@ -84,3 +84,33 @@ activities); they are counted as completed but score F1 = 0. The earlier Colab s
 New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>` (for example `c3_multiagent_hierarchical-gemma-validation-s42`) and contain
 `trial.json`, `summary.json` and `project-results.json`; copy those three files into `results/<run>/` and add a row here. Compare with
 `python -m src.evaluation.compare`; see `docs/running-experiments.md`.
+
+## Combined table, configs a to e (Gemma-4-31B-it, validation, prompt v3)
+
+Macro F1 over all 23 validation projects; a failed or unattempted project counts as 0 (so this differs slightly from `compare` for runs that
+attempted 22, i.e. b1 and d2). "No twins" drops the five validation projects that have a train twin (C2016-21, C2016-41, C2014-05, C2016-14,
+C2015-04), which retrieval configs can copy, and averages over the remaining 18. Seeds 43 and 44 exist only where listed; every other row is one seed.
+
+| config | what it is | completed (seed 42) | seed 42 | seed 43 | seed 44 | mean | seed 42, no twins |
+|---|---|---|---|---|---|---|---|
+| a_single | single LLM | 21 | 0.163 | 0.170 | 0.181 | 0.172 | 0.186 |
+| e4 | single + format re-ask + hard repair | 23 | 0.176 | 0.172 | 0.169 | 0.172 | 0.196 |
+| e5 | e4 + soft repair | 23 | 0.165 | 0.174 | 0.181 | 0.173 | 0.188 |
+| b1 | RAG, BM25 | 16 | 0.239 | | | | 0.199 |
+| b2 | RAG, few-shot | 23 | 0.319 | | | | 0.266 |
+| b3 | RAG, BM25 + few-shot | 21 | 0.297 | | | | 0.228 |
+| b4 | RAG, hybrid | 23 | 0.300 | | | | 0.243 |
+| c1 | multi-agent, sequential | 18 | 0.148 | | | | 0.169 |
+| c2 | multi-agent, orchestrator | 22 | 0.182 | | | | 0.204 |
+| c3 | multi-agent, hierarchical | 23 | 0.190 | 0.182 | 0.182 | 0.184 | 0.215 |
+| d1 | RAG + sequential | 17 | 0.288 | | | | 0.227 |
+| d2 | RAG + orchestrator | 21 | 0.329 | | | | 0.277 |
+| d3 | RAG + hierarchical | 21 | 0.281 | | | | 0.241 |
+
+- Only retrieval separates from the baseline: b and d are 0.12 to 0.17 above a_single on all projects, and still 0.04 to 0.09 above it without the
+  twin projects (a_single 0.186; b2 0.266, d2 0.277). The paired intervals without twins exclude zero only for b2 and d2 (see the compare output in
+  the c and d section above).
+- Multi-agent without retrieval (c) and validation (e) stay within about 0.03 of a_single, which is inside the seed noise of roughly 0.02. c3 and e4
+  are the only rows with repeat seeds besides a_single, and neither moves.
+- Putting agents on top of retrieval (d) does not beat plain few-shot retrieval (b2); d2 is the highest row but is a single seed.
+- Not yet run: validation (e) on a retrieval base, and seeds 43 and 44 for b and d.
