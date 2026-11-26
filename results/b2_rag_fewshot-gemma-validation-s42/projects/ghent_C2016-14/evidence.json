@@ -1,0 +1,16 @@
+[
+  {
+    "chunk_id": "hist_C2016-13_000",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2016-13",
+    "score": 260.8978,
+    "why": "fewshot-similar-schedule"
+  },
+  {
+    "chunk_id": "hist_C2016-11_000",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2016-11",
+    "score": 257.8922,
+    "why": "fewshot-similar-schedule"
+  }
+]
