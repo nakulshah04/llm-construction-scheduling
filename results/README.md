@@ -94,6 +94,8 @@ garbled-key repair of commit 49b52c6 (`repair_dependency_keys` in `src/experimen
 The runner applies that repair at parse time, so the rescored files are what a rerun at 49b52c6 gives; every completed project
 was replayed first and scored the same as on PACE. `repairs.json` lists each renamed key. To rebuild a `rescored/` folder from a
 trial that still has its raw responses: `python scripts/rescore_key_repair.py RUN_DIR`. The PACE scripts are in `scripts/pace/`.
+`projects/<id>/` holds each project's `schedule.json`, `run.json` and `evidence.json` (ids and scores of the retrieved passages), plus
+`raw_response.txt` for projects that failed; the repaired projects have their `schedule.json` and `run.json` under `rescored/projects/`.
 
 | Config | Evidence in the prompt | Completed | Failed | Pending | Macro F1 (23, failures = 0) | Micro F1* | Duration MAE days* | Keys renamed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
