@@ -1,0 +1,25 @@
+{
+  "project_id": "ghent_C2012-13",
+  "config": "b1_rag_bm25",
+  "approach": "rag",
+  "prompt_version": "v3",
+  "seed": 42,
+  "generation": {
+    "max_new_tokens": 12352,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 2119
+  },
+  "input_sha256": "3bea72d155c42700cd0205c7a9eeb902558f1ab28959f9e1f7bc975de60a006b",
+  "status": "failed",
+  "error": "ValueError: Each dependency requires predecessor, successor, type, lag_days",
+  "llm_calls": 1,
+  "input_tokens": 7533,
+  "output_tokens": 5432,
+  "generation_latency_seconds": 394.01933457306586,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 394.26280611986294
+}
