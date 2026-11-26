@@ -544,5 +544,33 @@
     "n_violations": 0,
     "repair_rounds": 0,
     "retrieved_count": 0
+  },
+  {
+    "project_id": "ghent_C2015-09",
+    "status": "failed",
+    "error": "ValueError: Unknown dependency endpoint: A0294",
+    "input_tokens": 11556,
+    "output_tokens": 25579,
+    "generation_latency_seconds": 3633.708283919841,
+    "ended_with_eos": true,
+    "run_directory": "runs/a_single-qwen-validation-s44/projects/ghent_C2015-09",
+    "llm_calls": 1,
+    "n_violations": null,
+    "repair_rounds": null,
+    "retrieved_count": 0
+  },
+  {
+    "project_id": "ghent_C2015-03",
+    "status": "failed",
+    "error": "JSONDecodeError: Unterminated string starting at: line 367 column 42 (char 30566)",
+    "input_tokens": 5526,
+    "output_tokens": 13253,
+    "generation_latency_seconds": 1444.9838978888001,
+    "ended_with_eos": true,
+    "run_directory": "runs/a_single-qwen-validation-s44/projects/ghent_C2015-03",
+    "llm_calls": 1,
+    "n_violations": null,
+    "repair_rounds": null,
+    "retrieved_count": 0
   }
 ]

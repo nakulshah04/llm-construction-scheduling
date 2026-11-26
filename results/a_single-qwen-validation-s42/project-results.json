@@ -494,20 +494,6 @@
     "retrieved_count": 0
   },
   {
-    "project_id": "ghent_C2015-03",
-    "status": "failed",
-    "error": "JSONDecodeError: Unterminated string starting at: line 385 column 21 (char 31899)",
-    "input_tokens": 5526,
-    "output_tokens": 13822,
-    "generation_latency_seconds": 1719.7880874660332,
-    "ended_with_eos": true,
-    "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-03",
-    "llm_calls": 1,
-    "n_violations": null,
-    "repair_rounds": null,
-    "retrieved_count": 0
-  },
-  {
     "project_id": "ghent_C2025-17",
     "status": "completed",
     "error": null,
@@ -531,6 +517,46 @@
     "llm_calls": 1,
     "n_violations": 0,
     "repair_rounds": 0,
+    "retrieved_count": 0
+  },
+  {
+    "project_id": "ghent_C2012-13",
+    "status": "completed",
+    "error": null,
+    "input_tokens": 3743,
+    "output_tokens": 7269,
+    "generation_latency_seconds": 997.5004742380697,
+    "ended_with_eos": true,
+    "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2012-13",
+    "input_activity_coverage": {
+      "missing_ids": [],
+      "extra_ids": [],
+      "renamed_ids": []
+    },
+    "has_directed_cycle": false,
+    "dependency_f1": 0.2195121951219512,
+    "predicted_dependencies": 80,
+    "reference_dependencies": 84,
+    "duration_mae_days": 1.472972972972973,
+    "duration_prediction_coverage": 1.0,
+    "resource_quantity_coverage": 0.8513513513513513,
+    "llm_calls": 1,
+    "n_violations": 0,
+    "repair_rounds": 0,
+    "retrieved_count": 0
+  },
+  {
+    "project_id": "ghent_C2015-03",
+    "status": "failed",
+    "error": "JSONDecodeError: Unterminated string starting at: line 306 column 21 (char 25500)",
+    "input_tokens": 5526,
+    "output_tokens": 10822,
+    "generation_latency_seconds": 1456.624797229888,
+    "ended_with_eos": true,
+    "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-03",
+    "llm_calls": 1,
+    "n_violations": null,
+    "repair_rounds": null,
     "retrieved_count": 0
   }
 ]
