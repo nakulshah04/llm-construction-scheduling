@@ -33,7 +33,7 @@ class PipelineResult:
     retrieved_ids: list = field(default_factory=list)
     violations: list = field(default_factory=list)
     repair_rounds: int = 0
-    notes: list = field(default_factory=list)         # merge/normalization actions taken (never silent)
+    notes: list = field(default_factory=list)         # changes made to the model output
 
 
 def register(approach, fake=None):
