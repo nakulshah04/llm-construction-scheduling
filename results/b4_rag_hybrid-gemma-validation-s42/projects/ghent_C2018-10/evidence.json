@@ -1,0 +1,107 @@
+[
+  {
+    "chunk_id": "hist_C2025-18_002#3",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2025-18",
+    "score": 6.7817,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-02_0071#1",
+    "kind": "manual",
+    "project_id": null,
+    "score": 3.0,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-01_0243#1",
+    "kind": "manual",
+    "project_id": null,
+    "score": 2.5,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-02_0161#1",
+    "kind": "manual",
+    "project_id": null,
+    "score": 2.5,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-10a_0168#0",
+    "kind": "manual",
+    "project_id": null,
+    "score": 2.5,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-10a_0094#1",
+    "kind": "manual",
+    "project_id": null,
+    "score": 2.4179,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-10a_0754#2",
+    "kind": "manual",
+    "project_id": null,
+    "score": 2.3857,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2023-11_003#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2023-11",
+    "score": 2.3333,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2025-18_001#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2025-18",
+    "score": 2.1008,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2025-18_002#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2025-18",
+    "score": 2.0774,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-32_000#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-32",
+    "score": 2.0,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2024-01_000#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2024-01",
+    "score": 1.6429,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2019-01_000#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2019-01",
+    "score": 1.5913,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-07_000#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-07",
+    "score": 1.5833,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "01-10a_0094#2",
+    "kind": "manual",
+    "project_id": null,
+    "score": 1.5,
+    "why": "hybrid-wbs:G01"
+  }
+]

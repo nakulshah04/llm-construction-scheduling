@@ -129,7 +129,7 @@ def rescore_run(run, data_root, out_root, repo, sh):
             with tempfile.TemporaryDirectory() as tmp:   # replay with the same code; must match the run
                 fixes, _ = score(raw_path.read_text(encoding='utf-8'), pid, visible, reference_path, Path(tmp), sh)
                 replay = row_from(Path(tmp), manifest, row, sh)
-            # a run made with the repair in the runner (1cf1213 on) records its renames in notes; the replay
+            # a run made with the repair in the runner records its renames in notes; the replay
             # must make exactly those, and a run made before it must need none
             notes = [f"dependency {f['dependency_index']}: garbled key {f['from']!r} read as {f['to']!r}" for f in fixes]
             run_notes = [n for n in manifest.get('notes') or [] if 'garbled key' in n]

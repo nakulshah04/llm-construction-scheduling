@@ -89,11 +89,15 @@ New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>`
 
 `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` and `b4_rag_hybrid` (`*-gemma-validation-s42/`) ran on all 23 validation projects with
 the same shared runner, model, prompt, sampling settings and seed as the `a_single` seed 42 run above. Each folder holds the run as made (`trial.json`,
-`summary.json`, `project-results.json`; b1 at commit 9362286, b2 to b4 at 1cf1213) and a `rescored/` copy that applies the
-garbled-key repair of commit 49b52c6 (`repair_dependency_keys` in `src/experiments/pipeline.py`) to the saved raw responses.
-The runner applies that repair at parse time, so the rescored files are what a rerun at 49b52c6 gives; every completed project
+`summary.json`, `project-results.json`; b1 ran before the garbled-key repair existed, b2 to b4 with its first version) and a
+`rescored/` copy that applies the current repair (`repair_dependency_keys` and `garbled_key` in `src/experiments/pipeline.py`,
+commit ba849e5) to the saved raw responses. Each `trial.json` records the commit its run used; those ids come from the branch
+before it was rebuilt for merging, so they do not exist on GitHub. The runner applies the repair at parse time, so the rescored
+files are what a rerun with the current code gives; every completed project
 was replayed first and scored the same as on PACE. `repairs.json` lists each renamed key. To rebuild a `rescored/` folder from a
 trial that still has its raw responses: `python scripts/rescore_key_repair.py RUN_DIR`. The PACE scripts are in `scripts/pace/`.
+`projects/<id>/` holds each project's `schedule.json`, `run.json` and `evidence.json` (ids and scores of the retrieved passages), plus
+`raw_response.txt` for projects that failed; the repaired projects have their `schedule.json` and `run.json` under `rescored/projects/`.
 
 | Config | Evidence in the prompt | Completed | Failed | Pending | Macro F1 (23, failures = 0) | Micro F1* | Duration MAE days* | Keys renamed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|

@@ -1,0 +1,44 @@
+[
+  {
+    "chunk_id": "01-03_0147",
+    "kind": "manual",
+    "project_id": null,
+    "score": 35.5928,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "01-03_0109",
+    "kind": "manual",
+    "project_id": null,
+    "score": 32.6006,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "01-10a_0257",
+    "kind": "manual",
+    "project_id": null,
+    "score": 30.4099,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "01-10a_0249",
+    "kind": "manual",
+    "project_id": null,
+    "score": 28.871,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "hist_C2018-03_000",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2018-03",
+    "score": 40.3518,
+    "why": "bm25-history"
+  },
+  {
+    "chunk_id": "hist_C2019-25_008",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2019-25",
+    "score": 28.5648,
+    "why": "bm25-history"
+  }
+]
