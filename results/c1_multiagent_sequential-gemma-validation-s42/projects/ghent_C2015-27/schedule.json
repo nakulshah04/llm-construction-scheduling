@@ -1,0 +1,163 @@
+{
+  "project_id": "ghent_C2015-27",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Dismantling electrical from existing ceilings",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Boiler installation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Move door stop",
+      "duration_days": 0.5,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Painting porter's lodge",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Repair painting",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Painting - part 1",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Paint small stairs going down",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Paint room 211",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Lighting modification",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Paint radiators",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Demolition of existing ceilings",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Painting - part 2",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Build new suspended ceiling",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Travel center - renew urinals",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Paint automatic doors",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "painting",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Repair existing suspended ceiling in toilets",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Paint stairwell Andries room",
+      "duration_days": 2.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A001",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

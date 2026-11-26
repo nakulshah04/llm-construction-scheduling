@@ -1,0 +1,613 @@
+{
+  "project_id": "ghent_C2015-04",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A002",
+      "name": "Floor",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A003",
+      "name": "Kitchen",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A004",
+      "name": "Electrical",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A005",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A006",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A007",
+      "name": "Floor",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A008",
+      "name": "Electrical",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A009",
+      "name": "Joinery",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A010",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A011",
+      "name": "Flooring and wall tiling",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A012",
+      "name": "Parquet",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A013",
+      "name": "Gluing works",
+      "duration_days": 1.0,
+      "resources": []
+    },
+    {
+      "id": "A014",
+      "name": "Parquet",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A015",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A016",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A017",
+      "name": "Kitchen",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A018",
+      "name": "Joinery",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A019",
+      "name": "Electrical",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A020",
+      "name": "Joinery",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A021",
+      "name": "Joinery",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A022",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A023",
+      "name": "Insulation screed/PUR",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A024",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A025",
+      "name": "Attic insulation",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A026",
+      "name": "Floor",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A027",
+      "name": "Electrical",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A028",
+      "name": "Sanitary",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A029",
+      "name": "Insulation screed/PUR",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A030",
+      "name": "Ventilation",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A031",
+      "name": "Screed",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A032",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A033",
+      "name": "Ventilation",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A034",
+      "name": "Roofing",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A035",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A036",
+      "name": "Joinery",
+      "duration_days": 6.0,
+      "resources": []
+    },
+    {
+      "id": "A037",
+      "name": "Sanitary",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A038",
+      "name": "Screed",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A039",
+      "name": "Kitchen",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A040",
+      "name": "Attic insulation",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A041",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A042",
+      "name": "Parquet",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A043",
+      "name": "Attic insulation",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A044",
+      "name": "Screed",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A045",
+      "name": "Kitchen",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A046",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A047",
+      "name": "Sanitary",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A048",
+      "name": "Gluing works part 2",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A049",
+      "name": "Insulation screed/PUR",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A050",
+      "name": "Parquet",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A051",
+      "name": "Ventilation",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A052",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A053",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A054",
+      "name": "Sanitary",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A055",
+      "name": "Ventilation",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A056",
+      "name": "Electrical",
+      "duration_days": 4.0,
+      "resources": []
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A023",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A030",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A050",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A046",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A049",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A050",
+      "successor": "A048",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A051",
+      "successor": "A054",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A052",
+      "successor": "A054",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A053",
+      "successor": "A054",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A054",
+      "successor": "A055",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A055",
+      "successor": "A056",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

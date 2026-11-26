@@ -1,0 +1,325 @@
+{
+  "project_id": "ghent_C2016-01",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Execution of pile foundations side A",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Formwork + concrete",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Preparatory study",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Carry out foundation beams side A",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Finishes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Install formwork",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Install formwork",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Execution of pile foundations side B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Site setup",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Formwork + concrete",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Cure",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Formwork + concrete",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Cure",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Apply waterproof skirt",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Company approval",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Install formwork",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Execution of foundation beams side B",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Backfills and roadworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Strip formwork",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Excavation of construction pits",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Bridge demolition",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Reinforcement",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Demolition preparation",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Cure",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Control office approval",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "Bridge connecting beams",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Reinforcement",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "Reinforcement",
+      "duration_days": 6.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A003",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
