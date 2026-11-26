@@ -1,0 +1,196 @@
+analysis,metric,config,model,value,aggregation,subgroup,seed,n,n_unit
+A1,typed_precision,A,google/gemma-4-31B-it,0.212329,micro_completed,all,all,2190,predicted edges
+A1,typed_recall,A,google/gemma-4-31B-it,0.116541,micro_completed,all,all,3990,reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.150485,micro_completed,all,all,6180,predicted + reference edges
+A1,typed_recall,A,google/gemma-4-31B-it,0.106602,micro_end_to_end,all,all,4362,reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.141941,micro_end_to_end,all,all,6552,predicted + reference edges
+A1,typed_precision,A,google/gemma-4-31B-it,0.22295,macro_completed,all,all,66,runs
+A1,typed_recall,A,google/gemma-4-31B-it,0.161734,macro_completed,all,all,66,runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.179431,macro_completed,all,all,66,runs
+A1,typed_precision,A,google/gemma-4-31B-it,0.213257,macro_end_to_end,all,all,69,planned runs
+A1,typed_recall,A,google/gemma-4-31B-it,0.154702,macro_end_to_end,all,all,69,planned runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.171629,macro_end_to_end,all,all,69,planned runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.155256,micro_completed,all,42,1855,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.134391,micro_end_to_end,all,42,2143,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.179036,macro_completed,all,42,21,runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.163468,macro_end_to_end,all,42,23,planned runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.146434,micro_completed,all,43,2117,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.140845,micro_end_to_end,all,43,2201,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.177702,macro_completed,all,43,22,runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.169975,macro_end_to_end,all,43,23,planned runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.150362,micro_completed,all,44,2208,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.150362,micro_end_to_end,all,44,2208,predicted + reference edges
+A1,typed_f1,A,google/gemma-4-31B-it,0.181445,macro_completed,all,44,23,runs
+A1,typed_f1,A,google/gemma-4-31B-it,0.181445,macro_end_to_end,all,44,23,planned runs
+A1,pred_ref_edge_ratio,A,google/gemma-4-31B-it,0.548872,pooled_completed,all,all,66,runs
+A1,pred_ref_edge_ratio,A,google/gemma-4-31B-it,0.908889,pooled_completed,ref_edges <30,all,21,runs
+A1,pred_ref_edge_ratio,A,google/gemma-4-31B-it,0.780873,pooled_completed,ref_edges 30-59,all,24,runs
+A1,pred_ref_edge_ratio,A,google/gemma-4-31B-it,0.675159,pooled_completed,ref_edges 60-119,all,10,runs
+A1,pred_ref_edge_ratio,A,google/gemma-4-31B-it,0.244338,pooled_completed,ref_edges >=120,all,11,runs
+A1,pred_isolated_ratio,A,google/gemma-4-31B-it,0.426021,pooled_completed,all,all,4089,activities
+A1,ref_isolated_ratio,A,google/gemma-4-31B-it,0.0917095,pooled_completed,all,all,4089,activities
+A1,ref_connected_isolated_fraction,A,google/gemma-4-31B-it,0.399031,pooled_completed,all,all,3714,reference-connected activities
+A1,spearman_rho:typed_precision~n_activities,A,google/gemma-4-31B-it,-0.344044,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_precision~n_activities,A,google/gemma-4-31B-it,0.109189,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:typed_recall~n_activities,A,google/gemma-4-31B-it,-0.486901,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_recall~n_activities,A,google/gemma-4-31B-it,0.0221978,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:typed_f1~n_activities,A,google/gemma-4-31B-it,-0.489867,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_f1~n_activities,A,google/gemma-4-31B-it,0.0220978,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:pred_ref_ratio~n_activities,A,google/gemma-4-31B-it,-0.370737,spearman_project_means,all,all,23,projects
+A1,spearman_p:pred_ref_ratio~n_activities,A,google/gemma-4-31B-it,0.0815918,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:pred_isolated_ratio~n_activities,A,google/gemma-4-31B-it,0.588183,spearman_project_means,all,all,23,projects
+A1,spearman_p:pred_isolated_ratio~n_activities,A,google/gemma-4-31B-it,0.00409959,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:typed_precision~ref_edges,A,google/gemma-4-31B-it,-0.291152,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_precision~ref_edges,A,google/gemma-4-31B-it,0.184782,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:typed_recall~ref_edges,A,google/gemma-4-31B-it,-0.457736,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_recall~ref_edges,A,google/gemma-4-31B-it,0.0332967,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:typed_f1~ref_edges,A,google/gemma-4-31B-it,-0.425111,spearman_project_means,all,all,23,projects
+A1,spearman_p:typed_f1~ref_edges,A,google/gemma-4-31B-it,0.0470953,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:pred_ref_ratio~ref_edges,A,google/gemma-4-31B-it,-0.501236,spearman_project_means,all,all,23,projects
+A1,spearman_p:pred_ref_ratio~ref_edges,A,google/gemma-4-31B-it,0.0150985,permutation_10000_two_sided,all,all,23,projects
+A1,spearman_rho:pred_isolated_ratio~ref_edges,A,google/gemma-4-31B-it,0.599609,spearman_project_means,all,all,23,projects
+A1,spearman_p:pred_isolated_ratio~ref_edges,A,google/gemma-4-31B-it,0.00289971,permutation_10000_two_sided,all,all,23,projects
+A2,undirected_precision,A,google/gemma-4-31B-it,0.287803,micro_completed,all,all,2189,predicted pairs
+A2,undirected_recall,A,google/gemma-4-31B-it,0.157895,micro_completed,all,all,3990,reference pairs
+A2,undirected_f1,A,google/gemma-4-31B-it,0.203916,micro_completed,all,all,6179,pairs
+A2,undirected_f1,A,google/gemma-4-31B-it,0.241722,macro_completed,all,all,66,runs
+A2,directed_precision,A,google/gemma-4-31B-it,0.229224,micro_completed,all,all,2190,predicted pairs
+A2,directed_recall,A,google/gemma-4-31B-it,0.125815,micro_completed,all,all,3990,reference pairs
+A2,directed_f1,A,google/gemma-4-31B-it,0.16246,micro_completed,all,all,6180,pairs
+A2,directed_f1,A,google/gemma-4-31B-it,0.193899,macro_completed,all,all,66,runs
+A2,typed_precision,A,google/gemma-4-31B-it,0.212329,micro_completed,all,all,2190,predicted pairs
+A2,typed_recall,A,google/gemma-4-31B-it,0.116541,micro_completed,all,all,3990,reference pairs
+A2,typed_f1,A,google/gemma-4-31B-it,0.150485,micro_completed,all,all,6180,pairs
+A2,typed_f1,A,google/gemma-4-31B-it,0.179431,macro_completed,all,all,66,runs
+A2,reachability_precision,A,google/gemma-4-31B-it,0.549563,macro_completed,all,all,66,runs
+A2,reachability_recall,A,google/gemma-4-31B-it,0.328946,macro_completed,all,all,66,runs
+A2,reachability_f1,A,google/gemma-4-31B-it,0.358733,macro_completed,all,all,66,runs
+A2,predicted_share:exact_match,A,google/gemma-4-31B-it,0.212329,pooled_completed,all,all,2190,predicted edges
+A2,predicted_share:wrong_type,A,google/gemma-4-31B-it,0.016895,pooled_completed,all,all,2190,predicted edges
+A2,predicted_share:reversed_direct,A,google/gemma-4-31B-it,0.0584475,pooled_completed,all,all,2190,predicted edges
+A2,predicted_share:indirect_same_direction,A,google/gemma-4-31B-it,0.235616,pooled_completed,all,all,2190,predicted edges
+A2,predicted_share:indirect_reversed,A,google/gemma-4-31B-it,0.0694064,pooled_completed,all,all,2190,predicted edges
+A2,predicted_share:unmatched,A,google/gemma-4-31B-it,0.407306,pooled_completed,all,all,2190,predicted edges
+A2,reference_share:recovered,A,google/gemma-4-31B-it,0.116541,pooled_completed,all,all,3990,reference edges
+A2,reference_share:type_mismatch,A,google/gemma-4-31B-it,0.00927318,pooled_completed,all,all,3990,reference edges
+A2,reference_share:predicted_reversed,A,google/gemma-4-31B-it,0.0320802,pooled_completed,all,all,3990,reference edges
+A2,reference_share:implied_by_predicted_path,A,google/gemma-4-31B-it,0.0929825,pooled_completed,all,all,3990,reference edges
+A2,reference_share:endpoint_isolated_in_prediction,A,google/gemma-4-31B-it,0.484962,pooled_completed,all,all,3990,reference edges
+A2,reference_share:not_predicted,A,google/gemma-4-31B-it,0.26416,pooled_completed,all,all,3990,reference edges
+A2,reference_type_count:FS,A,google/gemma-4-31B-it,3421,pooled_completed,all,all,3990,reference edges
+A2,predicted_type_count:FS,A,google/gemma-4-31B-it,2189,pooled_completed,all,all,2190,predicted edges
+A2,type_recall:FS,A,google/gemma-4-31B-it,0.135925,micro_completed,all,all,3421,reference edges of this type
+A2,reference_type_count:SS,A,google/gemma-4-31B-it,367,pooled_completed,all,all,3990,reference edges
+A2,predicted_type_count:SS,A,google/gemma-4-31B-it,1,pooled_completed,all,all,2190,predicted edges
+A2,type_recall:SS,A,google/gemma-4-31B-it,0,micro_completed,all,all,367,reference edges of this type
+A2,reference_type_count:FF,A,google/gemma-4-31B-it,175,pooled_completed,all,all,3990,reference edges
+A2,predicted_type_count:FF,A,google/gemma-4-31B-it,0,pooled_completed,all,all,2190,predicted edges
+A2,type_recall:FF,A,google/gemma-4-31B-it,0,micro_completed,all,all,175,reference edges of this type
+A2,reference_type_count:SF,A,google/gemma-4-31B-it,27,pooled_completed,all,all,3990,reference edges
+A2,predicted_type_count:SF,A,google/gemma-4-31B-it,0,pooled_completed,all,all,2190,predicted edges
+A2,type_recall:SF,A,google/gemma-4-31B-it,0,micro_completed,all,all,27,reference edges of this type
+A2,non_fs_recall,A,google/gemma-4-31B-it,0,micro_completed,all,all,569,non-FS reference edges
+A2,non_fs_prediction_rate,A,google/gemma-4-31B-it,0.000456621,pooled_completed,all,all,2190,predicted edges
+A2,direction_accuracy_on_matched_undirected_pairs,A,google/gemma-4-31B-it,0.796825,micro_completed,all,all,630,matched undirected pairs
+A2,type_accuracy_on_matched_directed_pairs,A,google/gemma-4-31B-it,0.926295,micro_completed,all,all,502,matched directed pairs
+A2,nonzero_lag_rate_predicted,A,google/gemma-4-31B-it,0.000456621,pooled_completed,all,all,2190,predicted edges
+A2,nonzero_lag_rate_reference,A,google/gemma-4-31B-it,0.17594,pooled_completed,all,all,3990,reference edges
+A2,lag_mae_days_exact_matches,A,google/gemma-4-31B-it,0.492473,pooled_completed,all,all,465,exact typed matches
+A3,projects_with_reference_cross_edges,A,google/gemma-4-31B-it,12,count,all,all,23,projects
+A3,within_precision,A,google/gemma-4-31B-it,0.280449,micro_completed,projects_with_cross_reference,all,624,predicted edges
+A3,within_recall,A,google/gemma-4-31B-it,0.109856,micro_completed,projects_with_cross_reference,all,1593,reference edges
+A3,within_f1,A,google/gemma-4-31B-it,0.157871,micro_completed,projects_with_cross_reference,all,2217,edges
+A3,within_f1,A,google/gemma-4-31B-it,0.19086,macro_completed,projects_with_cross_reference,all,34,runs
+A3,within_pred_ref_ratio,A,google/gemma-4-31B-it,0.391714,micro_completed,projects_with_cross_reference,all,1593,reference edges
+A3,cross_precision,A,google/gemma-4-31B-it,0.146277,micro_completed,projects_with_cross_reference,all,376,predicted edges
+A3,cross_recall,A,google/gemma-4-31B-it,0.0822123,micro_completed,projects_with_cross_reference,all,669,reference edges
+A3,cross_f1,A,google/gemma-4-31B-it,0.105263,micro_completed,projects_with_cross_reference,all,1045,edges
+A3,cross_f1,A,google/gemma-4-31B-it,0.20407,macro_completed,projects_with_cross_reference,all,34,runs
+A3,cross_pred_ref_ratio,A,google/gemma-4-31B-it,0.562033,micro_completed,projects_with_cross_reference,all,669,reference edges
+A3,cross_precision,A,google/gemma-4-31B-it,0.146277,micro_completed,all_completed_runs,all,376,predicted edges
+A3,within_minus_cross_f1,A,google/gemma-4-31B-it,-0.00861284,mean_of_project_means,projects_with_cross_reference,all,12,projects
+A3,projects_within_f1_above_cross_f1,A,google/gemma-4-31B-it,8,count,projects_with_cross_reference,all,12,projects
+A4,projects_with_all_seeds_completed,A,google/gemma-4-31B-it,20,count,all,all,23,projects
+A4,typed_f1_sd_across_seeds,A,google/gemma-4-31B-it,0.0200428,mean_over_projects,projects_with_3_completed_seeds,all,20,projects
+A4,typed_edge_jaccard,A,google/gemma-4-31B-it,0.640637,mean_over_seed_pairs,projects_with_3_completed_seeds,all,60,project seed pairs
+A4,reference_edges_hit_0_of_3,A,google/gemma-4-31B-it,902,count,projects_with_3_completed_seeds,all,1082,reference edges
+A4,reference_edges_hit_1_of_3,A,google/gemma-4-31B-it,41,count,projects_with_3_completed_seeds,all,1082,reference edges
+A4,reference_edges_hit_2_of_3,A,google/gemma-4-31B-it,28,count,projects_with_3_completed_seeds,all,1082,reference edges
+A4,reference_edges_hit_3_of_3,A,google/gemma-4-31B-it,111,count,projects_with_3_completed_seeds,all,1082,reference edges
+A4,persistent_false_negative_share,A,google/gemma-4-31B-it,0.833641,share_of_reference_edges,projects_with_3_completed_seeds,all,1082,reference edges
+A4,persistent_false_positive_share,A,google/gemma-4-31B-it,0.371542,share_of_unique_false_positive_edges,projects_with_3_completed_seeds,all,759,unique false-positive edges
+A4,average_single_run_recall,A,google/gemma-4-31B-it,0.132471,micro_mean_over_seeds,projects_with_3_completed_seeds,all,1082,reference edges
+A4,oracle_union_recall,A,google/gemma-4-31B-it,0.166359,micro_union_of_seeds,projects_with_3_completed_seeds,all,1082,reference edges
+A5,duration_mae_days,A,google/gemma-4-31B-it,5.53937,pooled_activities,all,all,4061,activity pairs
+A5,duration_median_ae_days,A,google/gemma-4-31B-it,3,pooled_activities,all,all,4061,activity pairs
+A5,duration_rmse_days,A,google/gemma-4-31B-it,11.4102,pooled_activities,all,all,4061,activity pairs
+A5,duration_smape_percent,A,google/gemma-4-31B-it,67.8278,pooled_activities,all,all,4061,activity pairs
+A5,duration_mean_signed_error_days,A,google/gemma-4-31B-it,-2.51087,pooled_activities,all,all,4061,activity pairs
+A5,duration_mae_days,A,google/gemma-4-31B-it,5.33162,macro_completed,all,all,66,runs
+A5,duration_coverage,A,google/gemma-4-31B-it,0.993152,completed,all,all,4089,reference durations
+A5,duration_coverage,A,google/gemma-4-31B-it,0.89057,end_to_end,all,all,4560,reference durations
+A5,median_signed_error_days,A,google/gemma-4-31B-it,4,pooled_activities,0,all,18,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,4.22222,pooled_activities,0,all,18,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,4.22222,pooled_activities,0,all,18,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,2,pooled_activities,0-1,all,951,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,3.28273,pooled_activities,0-1,all,951,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,3.28588,pooled_activities,0-1,all,951,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,0,pooled_activities,1-5,all,1620,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,1.01543,pooled_activities,1-5,all,1620,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,2.07963,pooled_activities,1-5,all,1620,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,-2.5,pooled_activities,5-10,all,556,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,-1.77788,pooled_activities,5-10,all,556,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,3.1304,pooled_activities,5-10,all,556,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,-8,pooled_activities,10-20,all,527,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,-7.74573,pooled_activities,10-20,all,527,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,8,pooled_activities,10-20,all,527,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,-19,pooled_activities,20-50,all,338,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,-19.6479,pooled_activities,20-50,all,338,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,19.6479,pooled_activities,20-50,all,338,activity pairs
+A5,median_signed_error_days,A,google/gemma-4-31B-it,-55,pooled_activities,>50,all,51,activity pairs
+A5,mean_signed_error_days,A,google/gemma-4-31B-it,-65.2549,pooled_activities,>50,all,51,activity pairs
+A5,mae_days,A,google/gemma-4-31B-it,65.2549,pooled_activities,>50,all,51,activity pairs
+A5,reference_duration_p10_days,A,google/gemma-4-31B-it,1,pooled_activities,all,all,4061,activity pairs
+A5,reference_duration_p50_days,A,google/gemma-4-31B-it,5,pooled_activities,all,all,4061,activity pairs
+A5,reference_duration_p90_days,A,google/gemma-4-31B-it,20,pooled_activities,all,all,4061,activity pairs
+A5,reference_duration_max_days,A,google/gemma-4-31B-it,225,pooled_activities,all,all,4061,activity pairs
+A5,reference_duration_distinct_values,A,google/gemma-4-31B-it,62,pooled_activities,all,all,4061,activity pairs
+A5,predicted_duration_p10_days,A,google/gemma-4-31B-it,2,pooled_activities,all,all,4061,activity pairs
+A5,predicted_duration_p50_days,A,google/gemma-4-31B-it,5,pooled_activities,all,all,4061,activity pairs
+A5,predicted_duration_p90_days,A,google/gemma-4-31B-it,10,pooled_activities,all,all,4061,activity pairs
+A5,predicted_duration_max_days,A,google/gemma-4-31B-it,60,pooled_activities,all,all,4061,activity pairs
+A5,predicted_duration_distinct_values,A,google/gemma-4-31B-it,16,pooled_activities,all,all,4061,activity pairs
+A5,share_of_abs_error_from_reference_over_50_days,A,google/gemma-4-31B-it,0.147942,pooled_activities,all,all,51,activity pairs
+A5,project_duration_mae_days_top3,A,google/gemma-4-31B-it,20.9375,mean_over_completed_seeds,ghent_C2013-15,all,3,completed seeds
+A5,project_duration_mae_days_top3,A,google/gemma-4-31B-it,10.8089,mean_over_completed_seeds,ghent_C2015-09,all,2,completed seeds
+A5,project_duration_mae_days_top3,A,google/gemma-4-31B-it,10.6939,mean_over_completed_seeds,ghent_C2011-12,all,2,completed seeds
+A6,first_attempt_completion_rate,A,google/gemma-4-31B-it,0.913043,share,all,42,23,planned runs
+A6,final_completion_rate,A,google/gemma-4-31B-it,0.913043,share,all,42,23,planned runs
+A6,recorded_attempts,A,google/gemma-4-31B-it,24,count,all,42,23,planned runs
+A6,first_attempt_completion_rate,A,google/gemma-4-31B-it,0.913043,share,all,43,23,planned runs
+A6,final_completion_rate,A,google/gemma-4-31B-it,0.956522,share,all,43,23,planned runs
+A6,recorded_attempts,A,google/gemma-4-31B-it,29,count,all,43,23,planned runs
+A6,first_attempt_completion_rate,A,google/gemma-4-31B-it,1,share,all,44,23,planned runs
+A6,final_completion_rate,A,google/gemma-4-31B-it,1,share,all,44,23,planned runs
+A6,recorded_attempts,A,google/gemma-4-31B-it,23,count,all,44,23,planned runs
+A6,first_attempt_completion_rate,A,google/gemma-4-31B-it,0.942029,share,all,all,69,planned runs
+A6,final_completion_rate,A,google/gemma-4-31B-it,0.956522,share,all,all,69,planned runs
+A6,recorded_attempts,A,google/gemma-4-31B-it,76,count,all,all,69,planned runs
+A6,final_failures:schema_dependency_fields,A,google/gemma-4-31B-it,2,count,all,all,69,planned runs
+A6,final_failures:schema_activity_fields,A,google/gemma-4-31B-it,1,count,all,all,69,planned runs
+A6,runs_with_directed_cycle,A,google/gemma-4-31B-it,1,count,all,all,66,completed runs
+A6,temporal_status:ok,A,google/gemma-4-31B-it,55,count,all,all,66,completed runs
+A6,temporal_status:missing_durations,A,google/gemma-4-31B-it,10,count,all,all,66,completed runs
+A6,temporal_status:infeasible_positive_cycle,A,google/gemma-4-31B-it,1,count,all,all,66,completed runs
+A6,renamed_activities,A,google/gemma-4-31B-it,2,count,all,all,66,completed runs
+A6,missing_activity_ids,A,google/gemma-4-31B-it,0,count,all,all,66,completed runs
+A6,input_tokens_last_attempt,A,google/gemma-4-31B-it,236976,sum,all,all,69,runs
+A6,input_tokens_last_attempt,A,google/gemma-4-31B-it,2636,median,all,all,69,runs
+A6,output_tokens_last_attempt,A,google/gemma-4-31B-it,268239,sum,all,all,69,runs
+A6,output_tokens_last_attempt,A,google/gemma-4-31B-it,3139,median,all,all,69,runs
+A6,total_tokens_last_attempt,A,google/gemma-4-31B-it,505215,sum,all,all,69,runs
+A6,total_tokens_last_attempt,A,google/gemma-4-31B-it,5900,median,all,all,69,runs
+A6,latency_seconds_last_attempt,A,google/gemma-4-31B-it,18445,sum,all,all,69,runs
+A6,latency_seconds_last_attempt,A,google/gemma-4-31B-it,210.595,median,all,all,69,runs
+A6,correct_typed_edges_per_1k_tokens,A,google/gemma-4-31B-it,1.00271,completed_runs_last_attempt,all,all,66,runs
+A6,correct_typed_edges_per_1k_tokens,A,google/gemma-4-31B-it,0.9204,all_runs_last_attempt,all,all,69,runs
