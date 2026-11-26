@@ -1,0 +1,28 @@
+{
+  "config": "d2_rag_orchestrator",
+  "total_projects": 23,
+  "attempted": 22,
+  "completed": 21,
+  "failed_or_interrupted": 1,
+  "pending": 1,
+  "status_counts": {
+    "completed": 21,
+    "token_limit": 1
+  },
+  "completion_rate": 0.9130434782608695,
+  "macro_dependency_f1_attempted_failures_zero": 0.3434404564384703,
+  "successful_only": {
+    "project_count": 21,
+    "micro_dependency_f1": 0.2712842712842713,
+    "mean_project_duration_mae_days": 6.5078045891834435,
+    "mean_duration_prediction_coverage": 0.9691495645877398
+  },
+  "empty_predictions": 0,
+  "cost": {
+    "llm_calls": 72,
+    "input_tokens": 363466,
+    "output_tokens": 125533,
+    "generation_latency_seconds": 9082.729642144404
+  },
+  "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
+}

@@ -1,0 +1,28 @@
+{
+  "config": "c1_multiagent_sequential",
+  "total_projects": 23,
+  "attempted": 23,
+  "completed": 18,
+  "failed_or_interrupted": 5,
+  "pending": 0,
+  "status_counts": {
+    "completed": 18,
+    "failed": 5
+  },
+  "completion_rate": 0.782608695652174,
+  "macro_dependency_f1_attempted_failures_zero": 0.14844674721560563,
+  "successful_only": {
+    "project_count": 18,
+    "micro_dependency_f1": 0.17830423940149626,
+    "mean_project_duration_mae_days": 5.741466943264337,
+    "mean_duration_prediction_coverage": 0.9731027966742253
+  },
+  "empty_predictions": 0,
+  "cost": {
+    "llm_calls": 62,
+    "input_tokens": 180631,
+    "output_tokens": 76963,
+    "generation_latency_seconds": 5224.315557368158
+  },
+  "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
+}
