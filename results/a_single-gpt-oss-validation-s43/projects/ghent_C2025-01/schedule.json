@@ -1,0 +1,276 @@
+{
+  "project_id": "ghent_C2025-01",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Metal sluice gate 1.45 m x 0.60 m",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Concrete in stilling basin f'c=210 kg/cm2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Steel FY= 4200 KG/CM2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Final cleaning",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Cyclopean concrete in fixed weir f'c=175 kg/cm2 + 30 of medium stone",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Disposal of surplus material",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Steel FY= 4200 KG/CM2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Project identification sign (2.50mx1.80m)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Disposal of surplus material",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Commemorative plaque",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Freight by land transport",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Excavation in solid rock",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Health and safety training",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Setting out, leveling and layout",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Rental of premises for the works",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Metal grate 0.30m x 0.25m",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Manual excavation for structure in normal soil",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Asphalt joint",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Manual excavation for structure in normal soil",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Setting out, leveling and layout",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Setting out, leveling and layout",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "Disposal of surplus material",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Concrete curing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "Waterstop joints 6\"",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "Formwork and stripping",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "Metal sluice gate 0.50m x 0.50m,h=0.95 m",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "Formwork and stripping",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Cyclopean concrete FS=175KG/CM2 + 30 % medium stone",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Clearing and brush removal of the ground",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "Rural freight (transport by pack mules)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "Trench excavation in loose material",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Formwork and stripping",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "Concrete curing",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "Interior leveling and manual tamping",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "Interior leveling and manual tamping",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Waterstop joints 6\"",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "Trimming and compaction in trenches",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Individual safety equipment",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "Concrete curing",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": []
+}

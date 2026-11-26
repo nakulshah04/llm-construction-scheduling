@@ -1,0 +1,211 @@
+{
+  "project_id": "ghent_C2013-15",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Acoustic barriers (2)",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Handover remarks",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Metal ceilings floor 3",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Fixed ceilings (1)",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Movable walls (2)",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Fixed ceilings (2)",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Extra crew metal ceilings floor 2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Miscellaneous",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Gypsum walls",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "System walls",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Movable walls (1)",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Extra work",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Doors",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Acoustic barriers (1)",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Joinery miscellaneous",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Joinery",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Ceilings + AKD",
+      "duration_days": 10.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A009",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

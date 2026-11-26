@@ -130,3 +130,32 @@ for a seed 42, successful projects only). The a seeds span 0.163 to 0.181 macro 
 hundredths are within run-to-run noise. Two a_single failures are the same dependency-key error (C2015-09 in seed 42, C2012-13 in
 seed 43); their raw responses are not in this repository, so a is not rescored here. The older Colab Gemma run
 (`gemma-validation-v3-seed42`, 22 projects) gives the same picture (gains of +0.135 to +0.154 over the projects both completed).
+
+## Cross-model baseline and config e (2026-11-26)
+
+Directories `a_single-{qwen,gpt-oss}-validation-s{42,43,44}` and `e{4,5}_single_validated_repair*-gemma-validation-s{42,43,44}` hold `trial.json`,
+`summary.json`, `project-results.json` and per-project `schedule.json`/`run.json` (plus `validation.json` for e). They were run with prompt v3 on the
+new runner on PACE ICE (H100/H200/A100-80GB allowed), seeds 42 to 44, 23 validation projects. Macro F1 counts failed or unattempted projects as 0.
+
+| config / model | seed 42 | seed 43 | seed 44 | mean (sd) | completed per seed | empty per seed |
+|---|---|---|---|---|---|---|
+| a_single Gemma | 0.163 | 0.170 | 0.181 | 0.172 (0.009) | 21, 22, 23 | 0 |
+| a_single Qwen* | 0.161 | 0.152 | 0.149 | 0.154 (0.006) | 20, 21, 21 | 1, 1, 2 |
+| a_single gpt-oss | 0.053 | 0.047 | 0.039 | 0.047 (0.007) | 21, 20, 21 | 9, 9, 10 |
+| e4 Gemma (format re-ask + hard repair) | 0.176 | 0.172 | 0.169 | 0.172 (0.004) | 23, 23, 23 | 0 |
+| e5 Gemma (e4 + soft repair) | 0.165 | 0.174 | 0.181 | 0.173 (0.008) | 23, 23, 23 | 0 |
+
+\*Qwen ran on torch fallback kernels (`kernel_policy=fallback_allowed`, no causal-conv1d on PACE) and is unfinished: it attempted 21, 22 and 21
+of 23 projects (the 348-activity project and a few others are missing and count as 0), so its F1 is a lower bound.
+gpt-oss seed 43 attempted 22. gpt-oss ran the v3 prompt on the new runner, so it is not comparable with the older v4 snapshot below.
+
+- Gemma and Qwen are within noise of each other (Qwen's gap is partly unattempted projects). gpt-oss is clearly worse: about 9 of 23 projects
+  complete with zero edges in every seed, and the 348-activity project runs out of GPU memory (recorded as a failed project).
+- e4 and e5 complete 23 of 23 projects on every seed, but mean F1 equals the baseline (0.172, 0.173 vs 0.172). Per-seed paired deltas of e4 are
+  +0.013, +0.002 and -0.012 (the 95% intervals straddle zero or flip sign), so there is no F1 effect beyond run-to-run noise (about 0.02).
+- The completion gain comes from format rescues, not constraint repair: the repair loop never ran (0 hard violations on real Gemma output).
+  e4 re-asked once on C2011-12 (seeds 42, 43) and a teammate's garbled-key repair (`repair_dependency_keys`, shared by every single-base run
+  since 5fdbf66) fixed 2 projects for e4 and 5 for e5 (C2012-13, C2015-09, C2025-08, C2025-17), the same key errors that failed a_single.
+  The a_single seeds above pre-date that repair, so they are not matched on it.
+- Soft repair (e5) adds about 11 LLM calls per seed and no measurable F1.
+- Edge under-generation remains the main loss for every config (predicted edges are about 50 to 60% of the reference count); validation cannot fix that.

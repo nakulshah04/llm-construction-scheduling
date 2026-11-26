@@ -1,0 +1,2281 @@
+{
+  "project_id": "ghent_C2015-09",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Escalator technical equipment",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "K2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Concrete tub for escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Concrete tub for escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Steel structure canopy 3",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Finishing benches",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "shoring anchoring",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Floor slab -1",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Waterproofing slab ground floor",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Tower crane installation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Demolition works passenger tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Floor slab above lining wall (part 2)",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Platform curbs",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Steel structure skylight above escalator",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Finishing column cladding",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Plates and gutters steel roof structure",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Escalator structure installation",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Cladding underside escalator",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Frames for skylight glazing",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Steel structure facade track B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Panels and gutters low roof",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "K10",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Buffer basin structure",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "Integration of building services in accessories",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Concrete structure 5",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "VP on bench 1",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "Escalator structure installation",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "Platform on solid ground - sewerage and L-walls",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "Stair 1",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Technical installations in buffer basin",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Bridge girder 2",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "Steel structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "Facade glazing - track D",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Pipes and ducts supply/discharge",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Earthworks in stross",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Suspension fixtures on platform",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "Bridge girder 7",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "Facade maintenance units",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "Enclosure fire brigade cabinet",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Floor slab -1",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "platform solid ground",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Stair 2",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "first wall duct in platform solid ground",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "Integration of building services low roof",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "Finishing benches",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "Platform curbs",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "Finishing glass benches",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A050",
+      "name": "Barrettes",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A051",
+      "name": "Finishing end facades",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A052",
+      "name": "Breaking-out works platform",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A053",
+      "name": "Ballast",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A054",
+      "name": "Plates and gutters steel roof structure",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A055",
+      "name": "Earthworks stross",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A056",
+      "name": "foundation blocks in platform",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A057",
+      "name": "Shoring",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A058",
+      "name": "Waterproofing + mastic asphalt",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A059",
+      "name": "Screens and suspensions overhead line",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A060",
+      "name": "Waterproofing high roof",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A061",
+      "name": "Cladding underside of roof structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A062",
+      "name": "Skylight plating",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A063",
+      "name": "Plates and gutter steel roof structure",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A064",
+      "name": "Facade maintenance equipment",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A065",
+      "name": "shored trench",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A066",
+      "name": "install orange safety net",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A067",
+      "name": "Concrete structure 6",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A068",
+      "name": "Demolition works passenger tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A069",
+      "name": "Platform waterproofing",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A070",
+      "name": "Steel structure canopy 2",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A071",
+      "name": "VP ground floor under skylight (part 5)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A072",
+      "name": "Balustrade finishing",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A073",
+      "name": "Earthworks stross",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A074",
+      "name": "VP ground floor under skylight",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A075",
+      "name": "platform on solid ground",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A076",
+      "name": "Steel structure skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A077",
+      "name": "Steel structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A078",
+      "name": "Cables, lighting and fire detection",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A079",
+      "name": "shoring foundations overhead line poles",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A080",
+      "name": "Install formwork",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A081",
+      "name": "Bridge girder 5",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A082",
+      "name": "VP4 - VP ground floor between",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A083",
+      "name": "Steel structure facade track C 2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A084",
+      "name": "Integration of building services in KOK",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A085",
+      "name": "Temporary structure and drains track D",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A086",
+      "name": "Install overflows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A087",
+      "name": "Concrete structure 20",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A088",
+      "name": "modification of ramp access to track",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A089",
+      "name": "demolition works tram tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A090",
+      "name": "K11",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A091",
+      "name": "Deep foundations",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A092",
+      "name": "Underpinning passenger tunnel",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A093",
+      "name": "K15",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A094",
+      "name": "Steel structure facade track C 1",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A095",
+      "name": "canopy shoring",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A096",
+      "name": "K3",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A097",
+      "name": "VP ground floor under skylight (part 2)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A098",
+      "name": "earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A099",
+      "name": "Steel structure repairs track D",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A100",
+      "name": "Waterproofing low roof",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A101",
+      "name": "Steel structure skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A102",
+      "name": "Concrete structure 12",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A103",
+      "name": "Steel structure canopy 1",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A104",
+      "name": "Floor slab -1",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A105",
+      "name": "Facade glazing",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A106",
+      "name": "Shoring",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A107",
+      "name": "Profiles for handgrip",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A108",
+      "name": "Masonry rooms",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A109",
+      "name": "VP on bench 4",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A110",
+      "name": "Enclosure for beverage vending machines",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A111",
+      "name": "VP on bench 7",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A112",
+      "name": "Skylight glazing above escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A113",
+      "name": "Glazed portals GOK - frames",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A114",
+      "name": "Steel structure canopy 5",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A115",
+      "name": "Skylight glazing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A116",
+      "name": "Removal of temporary steel structure",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A117",
+      "name": "temporary facade sealing track D",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A118",
+      "name": "Lifeline structure",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A119",
+      "name": "Roof waterproofing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A120",
+      "name": "Enclosure for other vending machines",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A121",
+      "name": "Facade glazing",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A122",
+      "name": "Cables, lighting in duct",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A123",
+      "name": "K1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A124",
+      "name": "VP1 - VP ground floor between",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A125",
+      "name": "breaking-out works platform",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A126",
+      "name": "foundations for temporary structure overhead lines",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A127",
+      "name": "Masonry -1",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A128",
+      "name": "K4",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A129",
+      "name": "earthworks between passenger/service tunnel",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A130",
+      "name": "Glazed portals GOK - claddings",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A131",
+      "name": "shored trench",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A132",
+      "name": "Concrete slab on waterproofing ground floor",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A133",
+      "name": "Finishing floor joints",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A134",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A135",
+      "name": "Concrete structure 7",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A136",
+      "name": "Suspension VP ground floor from bridge deck 1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A137",
+      "name": "breaking-out works platform",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A138",
+      "name": "Integration of chimney for technical room",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A139",
+      "name": "Drainage pipe",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A140",
+      "name": "Elevator pit 1",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A141",
+      "name": "earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A142",
+      "name": "Skylight plating",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A143",
+      "name": "Extractors on roof",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A144",
+      "name": "shoring anchoring",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A145",
+      "name": "Steel structure canopy",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A146",
+      "name": "Foundation blocks",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A147",
+      "name": "repair platform curbs",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A148",
+      "name": "Install overflows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A149",
+      "name": "Facade glazing - track C",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A150",
+      "name": "Cabling in platform curbs",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A151",
+      "name": "Waterproofing and mastic asphalt track trough",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A152",
+      "name": "demolition works canopy",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A153",
+      "name": "Finish handgrip",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A154",
+      "name": "Cladding underside of roof structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A155",
+      "name": "Finishing canopies and wings",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A156",
+      "name": "Glass installation sides escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A157",
+      "name": "Temporary access to platform A",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A158",
+      "name": "Acoustic cassettes",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A159",
+      "name": "Small rooms on platform",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A160",
+      "name": "Passenger access barrier",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A161",
+      "name": "Bridge girder 1",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A162",
+      "name": "Modification of passenger access platform A",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A163",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A164",
+      "name": "Waterproofing and mastic asphalt track trough",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A165",
+      "name": "VP on bench 2",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A166",
+      "name": "Columns and walls",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A167",
+      "name": "VP5 - VP ground floor between",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A168",
+      "name": "Steel structure canopy 4",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A169",
+      "name": "Integration of building services in skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A170",
+      "name": "Cladding underside escalator",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A171",
+      "name": "Closing off site zone (platform A)",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A172",
+      "name": "breaking-out works platform",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A173",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A174",
+      "name": "Skylight glazing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A175",
+      "name": "Bridge girder 10",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A176",
+      "name": "Cladding underside of roof structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A177",
+      "name": "Finish balustrades",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A178",
+      "name": "earthworks platform on solid ground",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A179",
+      "name": "Glass installation sides escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A180",
+      "name": "Escalator installation",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A181",
+      "name": "Columns and walls",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A182",
+      "name": "VP2 - VP ground floor between 1",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A183",
+      "name": "Glazed portals GOK - electrical integration",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A184",
+      "name": "Demolition works passenger tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A185",
+      "name": "K5",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A186",
+      "name": "Integration of building services in KOK",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A187",
+      "name": "demolition works service tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A188",
+      "name": "Install risers",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A189",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A190",
+      "name": "temporary access to platform A",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A191",
+      "name": "Foundation blocks and technical pits",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A192",
+      "name": "demolition works canopy",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A193",
+      "name": "Cabling in platform curbs",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A194",
+      "name": "Skylight plating",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A195",
+      "name": "Installation of chimney finishing",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A196",
+      "name": "Bridge girder 14",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A197",
+      "name": "K16",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A198",
+      "name": "Demolition works wall and floor slab tram tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A199",
+      "name": "Steel structure skylight above escalator",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A200",
+      "name": "Benches",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A201",
+      "name": "K14",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A202",
+      "name": "new lighting platform A",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A203",
+      "name": "Bridge girder 4",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A204",
+      "name": "Distance markers, etc",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A205",
+      "name": "first wall duct in platform on solid ground",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A206",
+      "name": "Platform curbs",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A207",
+      "name": "Concrete structure 8",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A208",
+      "name": "Concrete structure 18",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A209",
+      "name": "Finishing track trough",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A210",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A211",
+      "name": "Columns and walls -1",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A212",
+      "name": "Structure installation sides escalator",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A213",
+      "name": "Tensioning anchors",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A214",
+      "name": "Backfill and geotextile",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A215",
+      "name": "Glazed portals GOK - glazing",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A216",
+      "name": "Concrete structure 16",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A217",
+      "name": "Doors for technical rooms",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A218",
+      "name": "Concrete structure 4",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A219",
+      "name": "Stair precast placement",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A220",
+      "name": "Integration of building services in skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A221",
+      "name": "K9",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A222",
+      "name": "Finishing flooring platform D",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A223",
+      "name": "K12",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A224",
+      "name": "Steel structure facade track C",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A225",
+      "name": "Steel structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A226",
+      "name": "Bridge girder 8",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A227",
+      "name": "demolition works canopy",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A228",
+      "name": "Escalator installation",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A229",
+      "name": "Electrical installations on roof",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A230",
+      "name": "Integration of building services in skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A231",
+      "name": "Enclosure fire extinguisher cabinets",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A232",
+      "name": "Plates and gutters steel roof structure",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A233",
+      "name": "VP ground floor under skylight (part 4)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A234",
+      "name": "Balustrade profiles",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A235",
+      "name": "Concrete structure 13",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A236",
+      "name": "Stair 1 - platform C-D",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A237",
+      "name": "K7",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A238",
+      "name": "ramps access track level",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A239",
+      "name": "Panels and gutters high roof",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A240",
+      "name": "Elevator installation",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A241",
+      "name": "demolition works canopy",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A242",
+      "name": "Frames for skylight glazing",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A243",
+      "name": "Bridge girder 6",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A244",
+      "name": "Escalator technical equipment",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A245",
+      "name": "earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A246",
+      "name": "K13",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A247",
+      "name": "K8",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A248",
+      "name": "Roller shutter installation in escalator portal frame",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A249",
+      "name": "earthworks between service/tram tunnel",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A250",
+      "name": "Stair 2 - platform C-D",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A251",
+      "name": "Suspension VP ground floor from bridge deck 3",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A252",
+      "name": "Suspension fixtures on platform",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A253",
+      "name": "handover track D",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A254",
+      "name": "adaptation of passage for disabled platform A",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A255",
+      "name": "Concrete structure 17",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A256",
+      "name": "VP ground floor under skylight (part 6)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A257",
+      "name": "Shoring anchoring",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A258",
+      "name": "Buffer basin structure",
+      "duration_days": 14.0,
+      "resources": null
+    },
+    {
+      "id": "A259",
+      "name": "VP2 - VP ground floor between 2",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A260",
+      "name": "Concrete structure 10",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A261",
+      "name": "Concrete structure 15",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A262",
+      "name": "Plating ceiling steel structure high roof",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A263",
+      "name": "Integration of building services high roof",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A264",
+      "name": "Bridge girder 3",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A265",
+      "name": "Concrete structure 3",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A266",
+      "name": "Concrete closing wall in escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A267",
+      "name": "Steel structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A268",
+      "name": "Installations in technical rooms",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A269",
+      "name": "Finishing painting canopy",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A270",
+      "name": "Roof waterproofing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A271",
+      "name": "Foundation for tower crane",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A272",
+      "name": "shoring adjoining service tunnel",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A273",
+      "name": "Waterproofing in buffer basin",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A274",
+      "name": "Plating ceiling steel structure low roof",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A275",
+      "name": "Lining wall along room",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A276",
+      "name": "Cabling in platform curbs",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A277",
+      "name": "shoring anchoring",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A278",
+      "name": "VP on bench 5",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A279",
+      "name": "Waterproofing on platform",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A280",
+      "name": "Suspension fixtures on platform",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A281",
+      "name": "VP ground floor under skylight (part 3)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A282",
+      "name": "Concrete structure 14",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A283",
+      "name": "Roof waterproofing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A284",
+      "name": "Ballast mats",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A285",
+      "name": "Bridge girder 13",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A286",
+      "name": "Install risers",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A287",
+      "name": "Cladding underside of roof structure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A288",
+      "name": "Skylight glazing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A289",
+      "name": "VP on bench 6",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A290",
+      "name": "Concrete structure 11",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A291",
+      "name": "Concrete structure 2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A292",
+      "name": "Lifeline structure",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A293",
+      "name": "Maintenance gondola on roof above track D",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A294",
+      "name": "Barrettes",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A295",
+      "name": "modification of signage platform A",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A296",
+      "name": "Complete waterproofing track D",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A297",
+      "name": "VP2 - VP ground floor between 3",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A298",
+      "name": "Demolition works road tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A299",
+      "name": "Ballast mats",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A300",
+      "name": "VP3 - VP ground floor between",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A301",
+      "name": "Roof waterproofing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A302",
+      "name": "Lifeline structure",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A303",
+      "name": "earthworks under passenger tunnel",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A304",
+      "name": "Concrete structure 21",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A305",
+      "name": "Stair walls",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A306",
+      "name": "Ballast",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A307",
+      "name": "demolition road tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A308",
+      "name": "Removal of VP suspension from bridge deck",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A309",
+      "name": "Installations for barrettes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A310",
+      "name": "temporary structure takeover overhead line",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A311",
+      "name": "K6",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A312",
+      "name": "Footings and columns",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A313",
+      "name": "Skylight glazing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A314",
+      "name": "Temporary stair access to platform A",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A315",
+      "name": "Resolve remarks regarding commissioning",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A316",
+      "name": "Demolition works wall and floor slab tram tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A317",
+      "name": "Facade lettering",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A318",
+      "name": "Installation of sewer pipes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A319",
+      "name": "Elevator pit 2",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A320",
+      "name": "Steel structure skylight",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A321",
+      "name": "Shoring",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A322",
+      "name": "Install overflows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A323",
+      "name": "Suspension devices platform",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A324",
+      "name": "demolition road tunnel",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A325",
+      "name": "Foundation blocks",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A326",
+      "name": "Integration of building services in KOK",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A327",
+      "name": "Bridge girder 11",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A328",
+      "name": "VP on bench 3",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A329",
+      "name": "Integration of building services in portal frame",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A330",
+      "name": "Integration of building services KOK",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A331",
+      "name": "Concrete structure 9",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A332",
+      "name": "Bridge girder 12",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A333",
+      "name": "Suspension VP ground floor from bridge deck 2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A334",
+      "name": "Concrete structure 19",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A335",
+      "name": "Waterproofing and mastic asphalt track trough",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A336",
+      "name": "Waterproofing + mastic asphalt",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A337",
+      "name": "Suspension fixtures on platform",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A338",
+      "name": "platform solid ground",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A339",
+      "name": "shored trench",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A340",
+      "name": "Finishing waterproofing on platform",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A341",
+      "name": "Concrete structure 1",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A342",
+      "name": "Skylight glazing above escalator",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A343",
+      "name": "Platform flooring",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A344",
+      "name": "Installation and finishing of platform building services",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A345",
+      "name": "Waterproofing on platform",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A346",
+      "name": "Bridge girder 9",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A347",
+      "name": "Deep foundations",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A348",
+      "name": "Install risers",
+      "duration_days": 8.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A010",
+      "successor": "A066",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A303",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A057",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A080",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A080",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A180",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A180",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A271",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A091",
+      "successor": "A146",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A146",
+      "successor": "A166",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A166",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A132",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A132",
+      "successor": "A189",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A189",
+      "successor": "A133",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A105",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A105",
+      "successor": "A155",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A076",
+      "successor": "A115",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A115",
+      "successor": "A174",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A174",
+      "successor": "A119",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A043",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A045",
+      "successor": "A056",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A056",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A150",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A150",
+      "successor": "A134",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A273",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A293",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A293",
+      "successor": "A253",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

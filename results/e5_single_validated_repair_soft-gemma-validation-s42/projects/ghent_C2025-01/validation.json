@@ -1,0 +1,51 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 2,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'mason' peaks at 17 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'carpenter' peaks at 6 against 4 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 2,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'mason' peaks at 17 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'carpenter' peaks at 6 against 4 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 50.0
+  },
+  "rounds": 2,
+  "patch_notes": []
+}

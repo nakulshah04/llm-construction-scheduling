@@ -1,0 +1,145 @@
+{
+  "project_id": "ghent_C2016-15",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Burning out GEWA",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Foundations",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Facing",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Pointing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Scaffolding",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Insulation",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Gewa/Masonry",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Transport costs",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Vaults/Structure",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Sills",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Ytong",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Odd jobs",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Study costs",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A002",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

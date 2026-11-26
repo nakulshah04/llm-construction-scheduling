@@ -1,0 +1,741 @@
+{
+  "plan": {
+    "schema": "experiment-trial/1",
+    "config": {
+      "prompt_version": "v3",
+      "retrieval": null,
+      "validation": null,
+      "params": {},
+      "description": "Config (a): one LLM call per project, no retrieval, agents or validation.",
+      "name": "a_single",
+      "approach": "single"
+    },
+    "config_sha256": "d032892dcaf1cc15b43141503094629c88d465b0432ef6add9e683955b5cc190",
+    "model": "qwen",
+    "seed": 42,
+    "split": "validation",
+    "projects": [
+      {
+        "project_id": "ghent_C2016-15",
+        "activity_count": 13,
+        "input_sha256": "52a53899e7faa2373233f2a10b25e79d62cf61b8f92ea42fee130d108901ddfb"
+      },
+      {
+        "project_id": "ghent_C2013-15",
+        "activity_count": 17,
+        "input_sha256": "a038f674ceadb50a2d51ae6ae59af611c25beb53d97adb44539e40868c0fc7bf"
+      },
+      {
+        "project_id": "ghent_C2015-27",
+        "activity_count": 18,
+        "input_sha256": "b838659e225f50e505475816221dc6872bd51d990df51aa56782928a32adc680"
+      },
+      {
+        "project_id": "ghent_C2016-30",
+        "activity_count": 23,
+        "input_sha256": "028a09d8ed0b4f63858f93dbaaa448e38654ed4467feb026a125ea3401dcf1f2"
+      },
+      {
+        "project_id": "ghent_C2019-18",
+        "activity_count": 23,
+        "input_sha256": "1b09812df53da1c1e5aa4e892c6110959486ebd9ce66a587d4a13b68ebe164ea"
+      },
+      {
+        "project_id": "ghent_C2016-21",
+        "activity_count": 24,
+        "input_sha256": "261e281d94632913021aa4f9d4b14e80b6299cdb5e1b102aa275f4dc9f3a0fb2"
+      },
+      {
+        "project_id": "ghent_C2014-05",
+        "activity_count": 25,
+        "input_sha256": "2716f603b63e7427409b4bc194dc978792fa3913e8bcca5c3731fd55a8ba1caa"
+      },
+      {
+        "project_id": "ghent_C2015-01",
+        "activity_count": 27,
+        "input_sha256": "1b5972193b23eb3ee420af0eabd257e27547b98a665dcac3121e8ce4bd8ae458"
+      },
+      {
+        "project_id": "ghent_C2016-01",
+        "activity_count": 28,
+        "input_sha256": "4dc19bf4a6e09806dc7c503206e1aaa35493916e594ce6cd1076e6ca213deb95"
+      },
+      {
+        "project_id": "ghent_C2023-14",
+        "activity_count": 34,
+        "input_sha256": "ded8fff299ecc33bac7af578e6023177b9c25633c55ff41eaa425a23de1caa96"
+      },
+      {
+        "project_id": "ghent_C2018-10",
+        "activity_count": 42,
+        "input_sha256": "3aa1bb1b0c382042a976050c11cd610373f1797b7cfb45c69fdc7675141031cd"
+      },
+      {
+        "project_id": "ghent_C2025-01",
+        "activity_count": 45,
+        "input_sha256": "423241a15bd0dfdcfa6e40818ac66afcff5ca932fc24190f3a425bb9d246f8ca"
+      },
+      {
+        "project_id": "ghent_C2016-14",
+        "activity_count": 48,
+        "input_sha256": "83c766e4bc6a0864183f1fcf23de4345e10e15d2e000b578f430d92280ca58a8"
+      },
+      {
+        "project_id": "ghent_C2023-08",
+        "activity_count": 48,
+        "input_sha256": "f9bede6708cf083cd6b925acf1856403bfc6b4f80d3d942bb5b88b9bc42d8628"
+      },
+      {
+        "project_id": "ghent_C2011-12",
+        "activity_count": 49,
+        "input_sha256": "5ff2bfcc05c96d2e6274f593c3a014745945387465a2fb1bd35ccdc225832072"
+      },
+      {
+        "project_id": "ghent_C2015-04",
+        "activity_count": 56,
+        "input_sha256": "79ab2c07de2aeb0fe352015380acc14b6035302b75c3f6514b6168a87abbae16"
+      },
+      {
+        "project_id": "ghent_C2012-13",
+        "activity_count": 74,
+        "input_sha256": "3bea72d155c42700cd0205c7a9eeb902558f1ab28959f9e1f7bc975de60a006b"
+      },
+      {
+        "project_id": "ghent_C2025-08",
+        "activity_count": 75,
+        "input_sha256": "5521eeb434afa3b35ab60356dae566ce76d804641fa6a05892bfbcf768769c1e"
+      },
+      {
+        "project_id": "ghent_C2016-06",
+        "activity_count": 98,
+        "input_sha256": "4481d7840d70973f85e6ba3983fdac5d57f0f7e19f2319ffbb45ba94b573721d"
+      },
+      {
+        "project_id": "ghent_C2016-41",
+        "activity_count": 100,
+        "input_sha256": "6d5353985b550e5fd6e40f2699c92cd97ca819fea9a464519261c3cc2743cc61"
+      },
+      {
+        "project_id": "ghent_C2015-03",
+        "activity_count": 135,
+        "input_sha256": "c01a54c1fe14c9dfae6697c80863e1bf277ba482ecfcfdebe0f19e3b5c15e642"
+      },
+      {
+        "project_id": "ghent_C2025-17",
+        "activity_count": 170,
+        "input_sha256": "83ba2625997d64181dcd3a8c286bfcc77aa4cfb4c92994bf895df016289c7365"
+      },
+      {
+        "project_id": "ghent_C2015-09",
+        "activity_count": 348,
+        "input_sha256": "d6b8191234bf3602ab0993e1ffeeb57e2c5c249134d0b90213ef2c49339c3a4d"
+      }
+    ],
+    "engine": {
+      "gpu": "NVIDIA H200",
+      "gpu_memory_bytes": 150156607488,
+      "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "packages": {
+        "torch": "2.15.0",
+        "transformers": "5.22.2",
+        "accelerate": "1.15.0",
+        "bitsandbytes": "0.50.2",
+        "huggingface_hub": "1.33.0"
+      },
+      "kernel_policy": "fallback_allowed",
+      "shared_model_load_seconds": 65.41563956905156
+    },
+    "git": {
+      "commit": "aab4782821843f80e8d458404710a0a31198dd27",
+      "dirty": false
+    }
+  },
+  "status": "partial",
+  "results": [
+    {
+      "project_id": "ghent_C2016-15",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 1672,
+      "output_tokens": 1041,
+      "generation_latency_seconds": 138.40680452401284,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-15",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": true,
+      "dependency_f1": 0.3333333333333333,
+      "predicted_dependencies": 15,
+      "reference_dependencies": 15,
+      "duration_mae_days": 7.3076923076923075,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2013-15",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 1727,
+      "output_tokens": 1137,
+      "generation_latency_seconds": 88.79082923196256,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2013-15",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.17777777777777776,
+      "predicted_dependencies": 15,
+      "reference_dependencies": 30,
+      "duration_mae_days": 64.0,
+      "duration_prediction_coverage": 0.058823529411764705,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-27",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2218,
+      "output_tokens": 1592,
+      "generation_latency_seconds": 163.37875839299522,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-27",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.2,
+      "predicted_dependencies": 5,
+      "reference_dependencies": 15,
+      "duration_mae_days": 3.9722222222222223,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": 0.038461538461538464,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-30",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2132,
+      "output_tokens": 1654,
+      "generation_latency_seconds": 123.02664764400106,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-30",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.1904761904761905,
+      "predicted_dependencies": 20,
+      "reference_dependencies": 22,
+      "duration_mae_days": null,
+      "duration_prediction_coverage": 0.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2019-18",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 1992,
+      "output_tokens": 2384,
+      "generation_latency_seconds": 219.2300049610203,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2019-18",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.24561403508771928,
+      "predicted_dependencies": 28,
+      "reference_dependencies": 29,
+      "duration_mae_days": 4.695652173913044,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": 0.5454545454545454,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-21",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2013,
+      "output_tokens": 2325,
+      "generation_latency_seconds": 172.80217737704515,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-21",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.09090909090909093,
+      "predicted_dependencies": 39,
+      "reference_dependencies": 27,
+      "duration_mae_days": 2.125,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2014-05",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 1926,
+      "output_tokens": 1919,
+      "generation_latency_seconds": 140.4994181310758,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2014-05",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.13793103448275862,
+      "predicted_dependencies": 27,
+      "reference_dependencies": 31,
+      "duration_mae_days": 5.08,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-01",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 1992,
+      "output_tokens": 1999,
+      "generation_latency_seconds": 152.57702987000812,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-01",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.08333333333333333,
+      "predicted_dependencies": 27,
+      "reference_dependencies": 21,
+      "duration_mae_days": 7.907407407407407,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-01",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2092,
+      "output_tokens": 1978,
+      "generation_latency_seconds": 144.82794443890452,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-01",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.42553191489361697,
+      "predicted_dependencies": 26,
+      "reference_dependencies": 21,
+      "duration_mae_days": 4.071428571428571,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2023-14",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2255,
+      "output_tokens": 2510,
+      "generation_latency_seconds": 202.89732656697743,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2023-14",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.07317073170731708,
+      "predicted_dependencies": 33,
+      "reference_dependencies": 49,
+      "duration_mae_days": 3.8823529411764706,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2018-10",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2500,
+      "output_tokens": 3656,
+      "generation_latency_seconds": 340.4869162600953,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2018-10",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.375,
+      "predicted_dependencies": 42,
+      "reference_dependencies": 54,
+      "duration_mae_days": 4.907738095238095,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": 0.9473684210526315,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2025-01",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 3441,
+      "output_tokens": 3960,
+      "generation_latency_seconds": 353.2398014670471,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2025-01",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.20224719101123598,
+      "predicted_dependencies": 45,
+      "reference_dependencies": 44,
+      "duration_mae_days": 4.933333333333334,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-14",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2767,
+      "output_tokens": 3382,
+      "generation_latency_seconds": 249.88395134406164,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-14",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.14285714285714288,
+      "predicted_dependencies": 45,
+      "reference_dependencies": 53,
+      "duration_mae_days": 4.9787234042553195,
+      "duration_prediction_coverage": 0.9791666666666666,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2023-08",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2637,
+      "output_tokens": 3698,
+      "generation_latency_seconds": 272.3275916930288,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2023-08",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.198019801980198,
+      "predicted_dependencies": 51,
+      "reference_dependencies": 50,
+      "duration_mae_days": 3.9375,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2011-12",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 3050,
+      "output_tokens": 4618,
+      "generation_latency_seconds": 357.7281959679676,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2011-12",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.21875,
+      "predicted_dependencies": 61,
+      "reference_dependencies": 67,
+      "duration_mae_days": 9.63265306122449,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": 0.8529411764705882,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-04",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 2695,
+      "output_tokens": 1682,
+      "generation_latency_seconds": 124.5646692130249,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-04",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.0,
+      "predicted_dependencies": 0,
+      "reference_dependencies": 48,
+      "duration_mae_days": null,
+      "duration_prediction_coverage": 0.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2025-08",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 4964,
+      "output_tokens": 6841,
+      "generation_latency_seconds": 553.8510470560286,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2025-08",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.19858156028368792,
+      "predicted_dependencies": 67,
+      "reference_dependencies": 74,
+      "duration_mae_days": 1.2333333333333334,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-06",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 3982,
+      "output_tokens": 6778,
+      "generation_latency_seconds": 489.64390227699187,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-06",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.11494252873563218,
+      "predicted_dependencies": 87,
+      "reference_dependencies": 87,
+      "duration_mae_days": 6.377551020408164,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-41",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 3997,
+      "output_tokens": 13618,
+      "generation_latency_seconds": 1287.138153526932,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2016-41",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.07575757575757576,
+      "predicted_dependencies": 275,
+      "reference_dependencies": 121,
+      "duration_mae_days": 6.5,
+      "duration_prediction_coverage": 0.02,
+      "resource_quantity_coverage": 0.0,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-03",
+      "status": "failed",
+      "error": "JSONDecodeError: Unterminated string starting at: line 385 column 21 (char 31899)",
+      "input_tokens": 5526,
+      "output_tokens": 13822,
+      "generation_latency_seconds": 1719.7880874660332,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-03",
+      "llm_calls": 1,
+      "n_violations": null,
+      "repair_rounds": null,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2025-17",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 8280,
+      "output_tokens": 15227,
+      "generation_latency_seconds": 1342.830069030868,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2025-17",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.2195121951219512,
+      "predicted_dependencies": 160,
+      "reference_dependencies": 168,
+      "duration_mae_days": 2.4176470588235293,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    }
+  ],
+  "sessions": [
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2016-15",
+        "ghent_C2013-15",
+        "ghent_C2015-27",
+        "ghent_C2016-30",
+        "ghent_C2019-18",
+        "ghent_C2016-21",
+        "ghent_C2014-05",
+        "ghent_C2015-01",
+        "ghent_C2016-01",
+        "ghent_C2023-14",
+        "ghent_C2018-10",
+        "ghent_C2025-01",
+        "ghent_C2016-14",
+        "ghent_C2023-08",
+        "ghent_C2011-12",
+        "ghent_C2015-04",
+        "ghent_C2012-13",
+        "ghent_C2025-08",
+        "ghent_C2016-06",
+        "ghent_C2016-41"
+      ],
+      "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-03",
+        "ghent_C2025-17"
+      ],
+      "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2012-13"
+      ],
+      "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-03",
+        "ghent_C2025-17"
+      ],
+      "status": "stopped_for_budget"
+    }
+  ]
+}
