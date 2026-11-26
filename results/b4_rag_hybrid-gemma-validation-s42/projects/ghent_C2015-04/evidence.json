@@ -1,0 +1,114 @@
+[
+  {
+    "chunk_id": "hist_C2014-06_000#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2014-06",
+    "score": 39.8,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2023-04_000#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2023-04",
+    "score": 14.5262,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2019-01_001#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2019-01",
+    "score": 13.8429,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2023-04_000#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2023-04",
+    "score": 10.8048,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2014-06_000#0",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2014-06",
+    "score": 8.2667,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_001#0",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 8.2619,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_002#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 7.5214,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_004#0",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 6.0167,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_003#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 5.825,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2014-08_000#3",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2014-08",
+    "score": 5.65,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_001#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 4.5179,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_003#0",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 4.45,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2023-07_000#4",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2023-07",
+    "score": 2.0179,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2019-01_001#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2019-01",
+    "score": 2.0,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2015-06_000#2",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2015-06",
+    "score": 1.7,
+    "why": "hybrid-wbs:G01"
+  },
+  {
+    "chunk_id": "hist_C2016-40_002#1",
+    "kind": "historical_schedule",
+    "project_id": "ghent_C2016-40",
+    "score": 1.5,
+    "why": "hybrid-wbs:G01"
+  }
+]
