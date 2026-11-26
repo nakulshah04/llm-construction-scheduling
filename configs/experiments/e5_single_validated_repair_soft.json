@@ -1,0 +1,13 @@
+{
+ "name": "e5_single_validated_repair_soft",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "params": {
+  "base_approach": "single",
+  "mode": "repair",
+  "max_rounds": 2,
+  "format_retries": 2,
+  "repair_kinds": ["cycle", "self_loop", "temporal_infeasible", "demand_exceeds_capacity", "peak_over_capacity", "missing_durations"]
+ },
+ "description": "Config (e): e4 plus repair of soft violations (resource peaks, missing durations); isolates whether soft repair adds anything over format re-ask + hard repair."
+}

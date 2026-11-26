@@ -1,0 +1,199 @@
+{
+  "project_id": "ghent_C2013-15",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Acoustic barriers (2)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Handover remarks",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Metal ceilings floor 3",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Fixed ceilings (1)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Movable walls (2)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Fixed ceilings (2)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Extra crew metal ceilings floor 2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Miscellaneous",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Gypsum walls",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "System walls",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Movable walls (1)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Extra work",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Doors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Acoustic barriers (1)",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Joinery miscellaneous",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Joinery",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Ceilings + AKD",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A009",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

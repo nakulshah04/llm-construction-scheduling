@@ -38,6 +38,6 @@ def rag(config):
         if status:
             result.status, result.error = status, "Generation stopped before EOS; raw output preserved, no repair or scoring attempted."
             return result
-        result.schedule = parse_schedule(raw, visible["project_id"])
+        result.schedule = parse_schedule(raw, visible["project_id"], result.notes)
         return result
     return run

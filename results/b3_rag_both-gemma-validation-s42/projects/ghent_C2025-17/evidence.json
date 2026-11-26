@@ -1,0 +1,23 @@
+[
+  {
+    "chunk_id": "01-03_0147",
+    "kind": "manual",
+    "project_id": null,
+    "score": 106.3293,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "01-10a_0343",
+    "kind": "manual",
+    "project_id": null,
+    "score": 81.0551,
+    "why": "bm25-manual"
+  },
+  {
+    "chunk_id": "01-10b_0077",
+    "kind": "manual",
+    "project_id": null,
+    "score": 73.1723,
+    "why": "bm25-manual"
+  }
+]

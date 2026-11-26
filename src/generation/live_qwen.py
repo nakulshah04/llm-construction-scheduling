@@ -66,8 +66,8 @@ class QwenEngine:
         from src.generation.progress import heartbeat
         import torch
         from transformers import AutoTokenizer, Qwen3_5ForConditionalGeneration, BitsAndBytesConfig
-        if not torch.cuda.is_available() or not any(g in torch.cuda.get_device_name(0) for g in ('A100','H100')):
-            raise RuntimeError("Select an A100 Colab runtime before loading this model")
+        if not torch.cuda.is_available() or torch.cuda.get_device_properties(0).total_memory < 75 * 1024**3:
+            raise RuntimeError("Needs a CUDA GPU with at least 75 GiB memory (A100 80GB, H100, H200, ...)")
         started = time.perf_counter()
         self.metadata = {"gpu": torch.cuda.get_device_name(0),
             "gpu_memory_bytes": torch.cuda.get_device_properties(0).total_memory,

@@ -1,0 +1,99 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 6,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'team subcontractor' peaks at 86 against 12 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'mason' peaks at 22 against 16 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'carpenter' peaks at 31 against 8 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'painter' peaks at 16 against 3 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'plumber' peaks at 24 against 7 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'electrician' peaks at 24 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 6,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'team subcontractor' peaks at 86 against 12 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'mason' peaks at 22 against 16 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'carpenter' peaks at 31 against 8 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'painter' peaks at 16 against 3 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'plumber' peaks at 24 against 7 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      },
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'electrician' peaks at 24 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 14.0
+  },
+  "rounds": 2,
+  "patch_notes": []
+}

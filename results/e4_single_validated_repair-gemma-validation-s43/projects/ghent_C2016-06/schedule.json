@@ -1,0 +1,1105 @@
+{
+  "project_id": "ghent_C2016-06",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Prepare system validation reports IQ/OQ/PQ",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Install window sills",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Lining wall structure",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Setting out of the site",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Start validation",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Install door leaves",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Pull lines + flush-mounted boxes",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Install accessories (soap dispensers, towel dispensers,…)",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Wall covering inside of facade",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Install switches, sockets",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Plasterboard walls 2nd side, incl. filling",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Plastering",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Testing part 4",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Cabling",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Install circuits",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Final cleaning",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Plasterboard walls 1st side",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Building services above suspended ceilings",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Clad cleanroom walls",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Glazed internal windows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Install supply pipe from floor -1 to floor +1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Install tapware, appliances",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Make penetrations level +1 -> ground floor",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Complete data connections",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Laufer floor",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "Install metal door frames",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Inspections and testing installation",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "Demolition and/or rerouting existing panel",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "Install furniture bases",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "Synthetic vinyl floor covering, incl. baseboards",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "Install sirens, panel, fire detectors, …",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Site setup / dust walls",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Install steel joists for strengthening",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "Building services in gypsum walls",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "Prepare system validation templates IQ/OQ/PQ protocol",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Painting",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Resin-bound industrial floor",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Install fire detection lines",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "Checking of tests carried out by contractors",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "Furniture",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "Condition report",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Install drains",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "Validation Master Plan",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Install pipes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "First walkthrough of the works",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "Aluminum external windows / grilles",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "Close up lining walls",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "Roof modification works",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "Screed",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A050",
+      "name": "Prepare URS",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A051",
+      "name": "Signage",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A052",
+      "name": "External sun shading",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A053",
+      "name": "Connect electrical panel",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A054",
+      "name": "Suspended ceilings",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A055",
+      "name": "Testing part 3",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A056",
+      "name": "Building services preparation",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A057",
+      "name": "Install electrical panels",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A058",
+      "name": "Resolve any remarks",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A059",
+      "name": "General finishes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A060",
+      "name": "Finished cleanroom walls",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A061",
+      "name": "Install appliances",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A062",
+      "name": "Certification tests Cleanroom & HVAC",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A063",
+      "name": "Finishing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A064",
+      "name": "Support for development of SOPs",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A065",
+      "name": "Close up ceiling level 0",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A066",
+      "name": "Electronic panels",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A067",
+      "name": "Dismantle ceilings level 0",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A068",
+      "name": "Remove site setup",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A069",
+      "name": "Make penetrations roof -> level +1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A070",
+      "name": "Install filters + finishing",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A071",
+      "name": "Supply to site zone",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A072",
+      "name": "Install water installation in Technical Room",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A073",
+      "name": "Install drains and connect at level 0",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A074",
+      "name": "Hygienic coating Technical Room",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A075",
+      "name": "Data and telephony connection",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A076",
+      "name": "Wall and corner protection",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A077",
+      "name": "Walkable suspended ceiling Cleanroom",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A078",
+      "name": "Install new central unit at level -2",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A079",
+      "name": "Piping",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A080",
+      "name": "Install pipes",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A081",
+      "name": "Connect data rack",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A082",
+      "name": "Connect appliances",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A083",
+      "name": "Review of IQ/OQ execution + report Cleanroom & HVAC",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A084",
+      "name": "Finish window reveals",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A085",
+      "name": "Cable trays",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A086",
+      "name": "Testing part 1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A087",
+      "name": "Risk Assessment",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A088",
+      "name": "Cables to panel floor -2",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A089",
+      "name": "Install light fixtures",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A090",
+      "name": "Install supply pipes + insulation",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A091",
+      "name": "Mirror",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A092",
+      "name": "Data rack",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A093",
+      "name": "Masonry / Concrete works",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A094",
+      "name": "Testing part 2",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A095",
+      "name": "Remove site offices",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A096",
+      "name": "Prepare system validation IQ/OQ protocol templates Cleanroom & HVAC",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A097",
+      "name": "Ducts",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A098",
+      "name": "Install fire pipe + couplings",
+      "duration_days": 8.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A041",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A093",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A093",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A067",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A067",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A034",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A047",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A059",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A046",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A084",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A084",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A052",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A048",
+      "successor": "A069",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A069",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A079",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A079",
+      "successor": "A090",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A090",
+      "successor": "A072",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A072",
+      "successor": "A074",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A074",
+      "successor": "A073",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A073",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A049",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A049",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A030",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A030",
+      "successor": "A076",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A076",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A051",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A065",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A065",
+      "successor": "A054",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A054",
+      "successor": "A089",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A089",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A082",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A082",
+      "successor": "A061",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A061",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A091",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A085",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A088",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A088",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A057",
+      "successor": "A053",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A053",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A081",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A081",
+      "successor": "A092",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A092",
+      "successor": "A075",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A097",
+      "successor": "A070",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A070",
+      "successor": "A077",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A077",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A060",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A060",
+      "successor": "A063",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A063",
+      "successor": "A059",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A098",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A086",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A086",
+      "successor": "A094",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A094",
+      "successor": "A055",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A055",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A039",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A045",
+      "successor": "A058",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A058",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A068",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A068",
+      "successor": "A095",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A050",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A043",
+      "successor": "A087",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A087",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A096",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A096",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A062",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A062",
+      "successor": "A083",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A083",
+      "successor": "A064",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

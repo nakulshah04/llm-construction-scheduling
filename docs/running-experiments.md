@@ -99,7 +99,7 @@ Fill in the owner column so nobody duplicates a run. Order: smoke on train, then
 | Config | Command value `CONFIG=` | Model | Seeds | Owner  |
 |---|---|---|---|--------|
 | a single | `a_single` | gemma | 42, 43, 44 |        |
-| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both` | gemma | 42 |        |
+| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both`, `b4_rag_hybrid` | gemma | 42 | Kamyar |
 | c | `c1_multiagent_sequential`, `c2_multiagent_orchestrator`, `c3_multiagent_hierarchical` | gemma | 42 | Julien |
 | d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | gemma | 42 | Julien |
 | e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair` | gemma | 42 |        |

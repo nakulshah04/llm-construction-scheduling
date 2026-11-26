@@ -1,0 +1,300 @@
+{
+  "project_id": "ghent_C2011-12",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "v0 electricity",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "kitchen and bar",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "techniques",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "v2 electricity",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "v0 heating",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "v2 screed",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "v1screed",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "furniture",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "v0 floors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "v1flooring",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "entrance doors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "vI masonry",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "suspended ceiling",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "roof",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "steelframe I",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "preparation contractor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "v2 sanitary",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "concrete volt II",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "placing sewerage",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "vI electricity",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "v1 drying screed",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "concrete vaults I",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "soil analyses",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "drywall",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "vI sanitary",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "v2 drying screed",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "v2 masonry",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "construction leave",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "v2 flooring",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "excavation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "facades",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "stucco",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "elevator",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "demolition",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "temporary offices",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "hire contractor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "building permit",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "v2 heating",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "temporary facilities",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "outside windows",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "foundation plate",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "v0 -masonry",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "v0 sanitary",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "v0 polished concrete",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "painting",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "foundation beam",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "v1 heating",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "steelframe II",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "stairs",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": []
+}

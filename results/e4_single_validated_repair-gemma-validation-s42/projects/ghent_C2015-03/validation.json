@@ -1,0 +1,45 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 2,
+    "soft": 0,
+    "kinds": [
+      "cycle",
+      "temporal_infeasible"
+    ],
+    "violations": [
+      {
+        "kind": "cycle",
+        "hard": true,
+        "message": "directed cycle A058 -> A075 -> A058; remove or retype at least one of these links",
+        "ids": [
+          "A058",
+          "A075"
+        ]
+      },
+      {
+        "kind": "temporal_infeasible",
+        "hard": true,
+        "message": "the links form a loop of positive length, so no start times satisfy all of them (durations/lags around the loop add up to more than zero)",
+        "ids": [
+          "A058",
+          "A075"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 0,
+    "kinds": [],
+    "violations": []
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 150.0
+  },
+  "rounds": 1,
+  "patch_notes": [
+    "repair removed dependency ['A075', 'A058', 'FS']"
+  ]
+}

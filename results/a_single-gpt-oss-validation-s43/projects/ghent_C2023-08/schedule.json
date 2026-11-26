@@ -1,0 +1,294 @@
+{
+  "project_id": "ghent_C2023-08",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "concrete pour cover 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "sanitary phase 1",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "ventilation phase 1",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "concrete columns/shafts ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "roof carpentry",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "reinforcement cages/joists 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "start floor heating",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "electrical phase 1",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "hollow-core slabs/precast floor planks cover ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "measure sills",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "final connection Farys",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "start building services",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "rising walls + ring beam 2nd floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "interior doors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "final connection Fluvius",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Internal joinery",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "install sills",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "floor insulation PUR/EPS",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "ventilation phase 2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "measure garage door",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "watertight and windtight",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "installation of garage door",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "rising walls ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "installation of windows and doors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "rising walls 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "poured floor/tiles/parquet",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "plasterboard + plastering",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "flat roof EPDM",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "elevator measurement",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "installation Anohid door profiles",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "reinforcement+formwork cover ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "sanitary phase 2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "electrical phase 3 + lighting",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "installation of stair",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "facing brickwork",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "install trusses roof structure",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "measure stair",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "electrical phase 2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "elevator installation",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "roof covering & gutters",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "concrete pour cover ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "measure windows and doors",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "floor heating",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "reinforcement cages/joists ground floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "reinforcement+formwork cover 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "hollow-core slabs/precast floor planks cover 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "concrete columns/shafts 1st floor",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "screed works",
+      "duration_days": null,
+      "resources": null
+    }
+  ],
+  "dependencies": []
+}

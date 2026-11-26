@@ -84,33 +84,3 @@ activities); they are counted as completed but score F1 = 0. The earlier Colab s
 New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>` (for example `c3_multiagent_hierarchical-gemma-validation-s42`) and contain
 `trial.json`, `summary.json` and `project-results.json`; copy those three files into `results/<run>/` and add a row here. Compare with
 `python -m src.evaluation.compare`; see `docs/running-experiments.md`.
-
-## c (multi-agent) and d (multi-agent + RAG) (PACE H100, Gemma-4-31B-it, validation, prompt v3)
-
-Run by Julien Maurice on the experiment runner. Paired comparison against the a_single run with the same seed
-(`python -m src.evaluation.compare`); delta is mean per-project F1 with 95% bootstrap CI. d2 seeds 43 and 44 are still
-running and will be added.
-
-| Run | Completed | Failed | Empty | Macro F1 (failures = 0) | Micro F1* | Pred/ref edges* | LLM calls | Delta F1 vs a_single [95% CI] | W/T/L |
-|---|---:|---:|---:|---:|---:|---:|---:|---|---|
-| c1 sequential s42 | 18 | 5 | 0 | 0.148 | 0.178 | 741/863 | 62 | -0.015 [-0.048, +0.017] | 9/1/13 |
-| c2 orchestrator s42 | 22 | 1 | 0 | 0.182 | 0.178 | 964/1233 | 78 | +0.018 [-0.010, +0.045] | 13/1/9 |
-| c3 hierarchical s42 | 23 | 0 | 0 | 0.190 | 0.165 | 1295/1454 | 70 | +0.026 [-0.006, +0.060] | 14/1/8 |
-| c3 hierarchical s43 | 23 | 0 | 0 | 0.182 | 0.155 | 1279/1454 | 70 | +0.012 [-0.009, +0.033] | 10/2/11 |
-| c3 hierarchical s44 | 23 | 0 | 0 | 0.182 | 0.164 | 1325/1454 | 70 | +0.000 [-0.028, +0.028] | 11/1/11 |
-| d1 RAG sequential s42 | 17 | 6 | 0 | 0.288 | 0.333 | 580/724 | 57 | +0.125 [+0.015, +0.251] | 13/2/8 |
-| d2 RAG orchestrator s42 | 21 | 2** | 0 | 0.343** | 0.271 | 1014/1065 | 72 | +0.173 [+0.072, +0.292] | 17/0/5 |
-| d3 RAG hierarchical s42 | 21 | 2 | 0 | 0.281 | 0.209 | 1292/1402 | 70 | +0.118 [+0.024, +0.230] | 15/0/8 |
-
-*Successful projects only. **d2 s42: `ghent_C2015-09` (348 activities) failed once with "Input exceeds the 12000-token run limit";
-on resume the runner drops failed rows for retry and the retry never fit the session budget, so summary.json shows it as pending.
-Counted here as failed; macro F1 0.343 is over 22 projects (about 0.33 over 23).
-
-- c is within seed noise of the baseline on all three seeds (c3 delta +0.026, +0.012, +0.000); its gain is reliability:
-  c3 completes 69/69 project runs vs 66/69 for a_single. Mean pairwise typed-edge Jaccard across c3 seeds is 0.625 (a_single 0.61).
-- d is clearly above the baseline on seed 42 (CIs exclude 0). Whether the gain comes from retrieval or from the multi-agent
-  split needs the b (single LLM + RAG) runs.
-- Most c1/d1 failures are `Each dependency requires predecessor, successor, type, lag_days`: Gemma emits a corrupted key
-  `"prede서cessor"` in 1 edge out of 30 to 90, which fails the whole project under strict parsing (the baseline is hit too).
-  The orchestrator recovers through revision. `ghent_C2025-17` and `ghent_C2015-09` exceed the 12k token limit in several configs.
-- c and d cost about 3x the LLM calls of the baseline.

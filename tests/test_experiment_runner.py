@@ -80,6 +80,22 @@ class RunnerTests(unittest.TestCase):
             run_experiment(load_config(CONFIG), items, FakeLLM(chain_fake), tmp, model="fake", split="file", verbose=False)
         self.assertEqual(order, ["p2", "p3", "p1"])
 
+    def test_cuda_oom_is_a_failed_project_not_a_crash(self):
+        def oom(messages):
+            raise RuntimeError("CUDA out of memory. Tried to allocate 12.91 GiB")
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_a(tmp, oom)
+            row = read_json(Path(tmp) / "project-results.json")[0]
+            self.assertEqual(row["status"], "failed")
+            self.assertIn("OutOfMemoryError", row["error"])
+
+    def test_other_runtime_errors_still_propagate(self):
+        def broken(messages):
+            raise RuntimeError("driver crashed")
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(RuntimeError):
+                self.run_a(tmp, broken)
+
     def test_test_split_is_blocked_by_default(self):
         with self.assertRaisesRegex(ValueError, "frozen"):
             load_projects(ROOT, "test")
