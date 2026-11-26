@@ -1,15 +1,16 @@
 {
   "config": "a_single",
   "total_projects": 23,
-  "attempted": 21,
+  "attempted": 23,
   "completed": 21,
-  "failed_or_interrupted": 0,
-  "pending": 2,
+  "failed_or_interrupted": 2,
+  "pending": 0,
   "status_counts": {
-    "completed": 21
+    "completed": 21,
+    "failed": 2
   },
   "completion_rate": 0.9130434782608695,
-  "macro_dependency_f1_attempted_failures_zero": 0.1633050146317404,
+  "macro_dependency_f1_attempted_failures_zero": 0.14910457857680645,
   "successful_only": {
     "project_count": 21,
     "micro_dependency_f1": 0.15615305067218202,
@@ -18,10 +19,10 @@
   },
   "empty_predictions": 2,
   "cost": {
-    "llm_calls": 21,
-    "input_tokens": 62075,
-    "output_tokens": 78034,
-    "generation_latency_seconds": 7097.983954099473
+    "llm_calls": 23,
+    "input_tokens": 79157,
+    "output_tokens": 116866,
+    "generation_latency_seconds": 12176.676135908114
   },
   "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
 }

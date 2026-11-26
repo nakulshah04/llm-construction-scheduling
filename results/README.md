@@ -140,16 +140,16 @@ new runner on PACE ICE (H100/H200/A100-80GB allowed), seeds 42 to 44, 23 validat
 | config / model | seed 42 | seed 43 | seed 44 | mean (sd) | completed per seed | empty per seed |
 |---|---|---|---|---|---|---|
 | a_single Gemma | 0.163 | 0.170 | 0.181 | 0.172 (0.009) | 21, 22, 23 | 0 |
-| a_single Qwen* | 0.161 | 0.152 | 0.149 | 0.154 (0.006) | 20, 21, 21 | 1, 1, 2 |
+| a_single Qwen* | 0.171 | 0.159 | 0.149 | 0.160 (0.011) | 21, 22, 21 | 1, 1, 2 |
 | a_single gpt-oss | 0.053 | 0.047 | 0.039 | 0.047 (0.007) | 21, 20, 21 | 9, 9, 10 |
 | e4 Gemma (format re-ask + hard repair) | 0.176 | 0.172 | 0.169 | 0.172 (0.004) | 23, 23, 23 | 0 |
 | e5 Gemma (e4 + soft repair) | 0.165 | 0.174 | 0.181 | 0.173 (0.008) | 23, 23, 23 | 0 |
 
-\*Qwen ran on torch fallback kernels (`kernel_policy=fallback_allowed`, no causal-conv1d on PACE) and is unfinished: it attempted 21, 22 and 21
-of 23 projects (the 348-activity project and a few others are missing and count as 0), so its F1 is a lower bound.
+\*Qwen ran on torch fallback kernels (`kernel_policy=fallback_allowed`, no causal-conv1d on PACE). After a second resume it attempted 22, 23 and 23 of 23 projects
+(seed 42 still lacks one project, which counts as 0); the failures are JSON/schema errors (C2015-03 unterminated string in seeds 42 and 44, C2015-09 unknown dependency endpoint in seeds 43 and 44).
 gpt-oss seed 43 attempted 22. gpt-oss ran the v3 prompt on the new runner, so it is not comparable with the older v4 snapshot below.
 
-- Gemma and Qwen are within noise of each other (Qwen's gap is partly unattempted projects). gpt-oss is clearly worse: about 9 of 23 projects
+- Gemma and Qwen are within noise of each other (Qwen is 0.01 to 0.02 lower, from up to two format failures per seed). gpt-oss is clearly worse: about 9 of 23 projects
   complete with zero edges in every seed, and the 348-activity project runs out of GPU memory (recorded as a failed project).
 - e4 and e5 complete 23 of 23 projects on every seed, but mean F1 equals the baseline (0.172, 0.173 vs 0.172). Per-seed paired deltas of e4 are
   +0.013, +0.002 and -0.012 (the 95% intervals straddle zero or flip sign), so there is no F1 effect beyond run-to-run noise (about 0.02).

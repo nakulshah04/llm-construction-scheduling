@@ -143,7 +143,7 @@
         "huggingface_hub": "1.33.0"
       },
       "kernel_policy": "fallback_allowed",
-      "shared_model_load_seconds": 49.81868133996613
+      "shared_model_load_seconds": 66.40029201400466
     },
     "git": {
       "commit": "51284bfceb68b3f6735ca21aab4123e5624d93e2",
@@ -697,6 +697,34 @@
       "n_violations": 0,
       "repair_rounds": 0,
       "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-09",
+      "status": "failed",
+      "error": "ValueError: Unknown dependency endpoint: A0294",
+      "input_tokens": 11556,
+      "output_tokens": 25579,
+      "generation_latency_seconds": 3633.708283919841,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s44/projects/ghent_C2015-09",
+      "llm_calls": 1,
+      "n_violations": null,
+      "repair_rounds": null,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-03",
+      "status": "failed",
+      "error": "JSONDecodeError: Unterminated string starting at: line 367 column 42 (char 30566)",
+      "input_tokens": 5526,
+      "output_tokens": 13253,
+      "generation_latency_seconds": 1444.9838978888001,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s44/projects/ghent_C2015-03",
+      "llm_calls": 1,
+      "n_violations": null,
+      "repair_rounds": null,
+      "retrieved_count": 0
     }
   ],
   "sessions": [
@@ -748,6 +776,21 @@
         "ghent_C2025-17"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-03"
+      ],
+      "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09",
+        "ghent_C2015-03"
+      ],
+      "status": "finished"
     }
   ]
 }
