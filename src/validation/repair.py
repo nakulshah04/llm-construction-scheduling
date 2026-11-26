@@ -59,7 +59,7 @@ REPAIR = AgentSpec("repair", REPAIR_PROMPT, parse_patch)
 
 
 def apply_patch(schedule, patch):
-    """Deterministic patch application. Returns (new_schedule, notes); never silently ignores a bad operation."""
+    """Apply a patch. Returns (new_schedule, notes); operations that change nothing are noted."""
     new, notes = copy.deepcopy(schedule), []
     existing = {(e["predecessor"], e["successor"], e["type"]) for e in new["dependencies"]}
     for e in patch["remove_dependencies"]:

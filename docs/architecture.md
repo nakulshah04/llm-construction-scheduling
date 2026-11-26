@@ -24,7 +24,7 @@ Only the toggled component differs: retrieval, agent decomposition, or constrain
 | c | `c2_multiagent_orchestrator` | same specialists, an orchestrator sends targeted revision requests | 3 + revisions (default max 2 rounds) |
 | c | `c3_multiagent_hierarchical` | split by WBS group, one group agent per bin, one cross-group linker | bins + 1 |
 | d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | each c variant with per-agent retrieval | as c |
-| e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair` | base plus validation, detect-only or validate-and-repair | base + at most `max_rounds` repair calls |
+| e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair`, `e5_single_validated_repair_soft` | base plus validation (detect only, or repair; e4 and e5 also re-ask on format errors, e5 also repairs soft violations) | base + at most `max_rounds` repair calls + `format_retries` |
 
 ## Code map
 
@@ -37,29 +37,32 @@ Only the toggled component differs: retrieval, agent decomposition, or constrain
 | `src/validation/` | hard and soft constraint checks, optional OR-Tools CP-SAT resource-constrained makespan, repair loop. |
 | `src/evaluation/` | metrics (`metrics.py`, `temporal.py`), `compare.py` (paired comparison with bootstrap CI), `consistency.py` (repeat-run similarity), `plot_baseline.py`. |
 
-## Design decisions and why
+## Design decisions
 
-- **One interface, one runner.** Every approach is `run(project, ctx) -> PipelineResult`; `runner.py` does data loading,
-  artifacts, scoring and resume. Approaches only differ in how they call the LLM. This keeps costs (calls, tokens, latency)
-  comparable and lets different people run different configs with the same command.
-- **Matched comparison.** Same split, model revision, sampling settings (temp 0.7, top_p 0.8, top_k 20) and v3 domain
-  instructions across configs. Role prompts reuse the v3 guidance split by responsibility, so multi-agent differs in
-  decomposition, not in domain knowledge.
-- **No silent repair.** Output that does not parse or validate fails the project, as in the baseline. Where a pipeline
-  normalizes anything (nulling a missing duration, dropping a duplicate edge proposed by two agents) the action is written
-  to `notes` in `run.json`. The one repair in configs a and b (`repair_dependency_keys` in `pipeline.py`) renames a
-  dependency key garbled by a stray token, which Gemma-4-31B NF4 sometimes writes as `prede서`, `prede서cessor` or
-  `predezecessor` (`garbled_key`: the key's ASCII characters begin the missing key, or it is the missing key with one
-  run of 1 or 2 characters inserted after the fourth). One such edge used to fail the whole project (6 of 22 in the first
-  b1 run; the A Gemma run's C2025-17 and b3's C2025-08 failed with the same error). Values are never changed, and a saved raw response rescored this way gives the same result as a rerun.
-- **Multi-agent is not assumed better.** Published comparisons show single agents can win at equal token budgets, while task
-  isolation helps heavy workloads. The baseline's failures concentrate on large projects (on the PACE gpt-oss run, 7 of 20
-  completed projects returned an empty edge list, six of them with 48 or more activities), which is where decomposition is tested.
-- **Validation uses an external signal.** Self-critique without one is weak in the literature. Config e uses programmatic
-  checks (cycles, lag loops, resource capacity) and feeds the violations to a repair agent as a small patch (LLM-Modulo style).
-- **LangGraph for orchestration, our own LLM interface for calls.** Graphs give conditional edges and map-reduce
-  (`Send`) for the orchestrator and hierarchical variants; LLM calls bypass LangChain model wrappers so the local
-  transformers engines and call accounting stay unchanged. Hierarchical map calls run with `max_concurrency=1`.
+Every approach is a function `run(project, ctx) -> PipelineResult`. `runner.py` handles data loading, artifacts, scoring
+and resume, so approaches only differ in how they call the LLM, and calls, tokens and latency are counted the same way
+everywhere. All configs use the same split, model revision, sampling settings (temperature 0.7, top_p 0.8, top_k 20) and
+the v3 domain instructions. The role prompts split the v3 guidance by responsibility, so multi-agent runs differ from the
+baseline in decomposition and not in domain knowledge.
+
+Output that does not parse or validate fails the project, as in the baseline. Whenever a pipeline changes something
+(setting a missing duration to null, dropping a duplicate edge proposed by two agents) it adds a line to `notes` in
+`run.json`. Two repairs exist for single-call configs. `repair_dependency_keys` in `pipeline.py` renames a dependency key
+that Gemma-4-31B NF4 sometimes writes with a stray token (`prede서`, `prede서cessor`, `predezecessor`). It only fires when
+exactly one key is missing and exactly one unknown key looks like it, and values are never touched. One such edge used to
+fail a whole project (6 of 22 in the first b1 run). The second repair is the format re-ask in config e (`format_retries`,
+default 2): if the answer does not parse, the model sees its own output and the error and tries again. Rescoring a saved
+raw response with the key repair gives the same result as rerunning it.
+
+Multi-agent configs are not assumed to be better. Published comparisons find single agents winning at equal token
+budgets, and task isolation helping on heavy workloads. The baseline's failures concentrate on large projects (on the
+PACE gpt-oss run, 7 of 20 completed projects returned no edges, six of them with 48 or more activities), so that is where
+decomposition is tested. Config e uses programmatic checks (cycles, lag loops, resource capacity) and feeds the violations
+to a repair agent as a small patch, since self-critique without an external signal is weak in the literature.
+
+The multi-agent variants are LangGraph graphs (conditional edges, and `Send` for the orchestrator and hierarchical
+variants). LLM calls go through our own interface and not LangChain model wrappers, so the local transformers engines and
+call accounting stay as they were. Hierarchical map calls run with `max_concurrency=1`.
 
 ## Retrieval details
 
@@ -93,10 +96,9 @@ Capacity checks only apply when a project supplies a resource pool (9 of 23 vali
 those names with quantities. `src/validation/cpsat.py` solves the resource-constrained makespan with generalized
 precedence; it reproduces the optimal makespans of PSPLIB j30 instances and is enabled with `params.cpsat`.
 
-## Known limits (read before interpreting results)
+## Known limits
 
-- Configs b to e have been exercised only with `FakeLLM`. Role prompts and parsers have not been run against a real model
-  yet; expect prompt-format failures on the first runs and iterate on **training** projects, not validation.
+- Gemma validation runs exist for configs a to e (see `results/README.md`). Qwen and gpt-oss have only been run for config a.
 - Engines reject inputs above 12,000 tokens. The largest validation project (348 activities) is near that limit even for the baseline;
   that failure is recorded as `failed`, never truncated.
 - `retrieval_queries.jsonl` has candidate lists but no relevance labels, so Recall@k, MRR and nDCG need a labels file
