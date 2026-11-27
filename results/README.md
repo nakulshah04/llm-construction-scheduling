@@ -104,7 +104,7 @@ C2015-04), which retrieval configs can copy, and averages over the remaining 18.
 | c2 | multi-agent, orchestrator | 22 | 0.182 | | | | 0.204 |
 | c3 | multi-agent, hierarchical | 23 | 0.190 | 0.182 | 0.182 | 0.184 | 0.215 |
 | d1 | RAG + sequential | 17 | 0.288 | | | | 0.227 |
-| d2 | RAG + orchestrator | 21 | 0.329 | | | | 0.277 |
+| d2 | RAG + orchestrator | 21 | 0.329 | 0.328 | 0.336 | 0.331 | 0.277 |
 | d3 | RAG + hierarchical | 21 | 0.281 | | | | 0.241 |
 
 - Only retrieval separates from the baseline: b and d are 0.12 to 0.17 above a_single on all projects, and still 0.04 to 0.09 above it without the
@@ -112,5 +112,7 @@ C2015-04), which retrieval configs can copy, and averages over the remaining 18.
   (+0.080, +0.016 to +0.164) and d2 (+0.096, +0.021 to +0.188); c3, d1 and d3 cross zero.
 - Multi-agent without retrieval (c) and validation (e) stay within about 0.03 of a_single, which is inside the seed noise of roughly 0.02. c3 and e4
   are the only rows with repeat seeds besides a_single, and neither moves.
-- Putting agents on top of retrieval (d) does not beat plain few-shot retrieval (b2); d2 is the highest row but is a single seed.
-- Not yet run: validation (e) on a retrieval base, and seeds 43 and 44 for b and d.
+- Putting agents on top of retrieval (d) does not beat plain few-shot retrieval (b2) on seed 42 (0.329 vs 0.319). d2 is the highest row and is stable
+  across seeds (0.329, 0.328, 0.336; typed-edge Jaccard 0.642 over 22 projects vs 0.61 for a_single). Without twins its paired delta vs a_single
+  excludes zero on all three seeds: +0.096 (+0.020 to +0.190), +0.082 (+0.012 to +0.166), +0.079 (+0.008 to +0.163).
+- Not yet run: validation (e) on a retrieval base, seeds 43 and 44 for b, and for d1 and d3.

@@ -1,0 +1,834 @@
+{
+  "project_id": "ghent_C2011-12",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "v0 electricity",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name": "kitchen and bar",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name": "techniques",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "v2 electricity",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A005",
+      "name": "v0 heating",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "heating",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name": "v2 screed",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "screed",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name": "v1screed",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "screed",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name": "furniture",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "furniture",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name": "v0 floors",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "flooring",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name": "v1flooring",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "flooring",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name": "entrance doors",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name": "vI masonry",
+      "duration_days": 20.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A013",
+      "name": "suspended ceiling",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name": "roof",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "roofing",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name": "steelframe I",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name": "preparation contractor",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "v2 sanitary",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A018",
+      "name": "concrete volt II",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name": "placing sewerage",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name": "vI electricity",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "electrician",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A021",
+      "name": "v1 drying screed",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "screed",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A022",
+      "name": "concrete vaults I",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A023",
+      "name": "soil analyses",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "drywall",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "stucco",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A025",
+      "name": "vI sanitary",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A026",
+      "name": "v2 drying screed",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "screed",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A027",
+      "name": "v2 masonry",
+      "duration_days": 20.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A028",
+      "name": "construction leave",
+      "duration_days": null,
+      "resources": []
+    },
+    {
+      "id": "A029",
+      "name": "v2 flooring",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "flooring",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A030",
+      "name": "excavation",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A031",
+      "name": "facades",
+      "duration_days": 20.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A032",
+      "name": "stucco",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "stucco",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A033",
+      "name": "elevator",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A034",
+      "name": "demolition",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A035",
+      "name": "temporary offices",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A036",
+      "name": "hire contractor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "building permit",
+      "duration_days": 30.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "v2 heating",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "heating",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A039",
+      "name": "temporary facilities",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A040",
+      "name": "outside windows",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "windows",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A041",
+      "name": "foundation plate",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A042",
+      "name": "v0 -masonry",
+      "duration_days": 20.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A043",
+      "name": "v0 sanitary",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A044",
+      "name": "v0 polished concrete",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "flooring",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A045",
+      "name": "painting",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A046",
+      "name": "foundation beam",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A047",
+      "name": "v1 heating",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "heating",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A048",
+      "name": "steelframe II",
+      "duration_days": 15.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A049",
+      "name": "stairs",
+      "duration_days": 10.0,
+      "resources": [
+        {
+          "name": "team VDW",
+          "qty": 1.0
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A037",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A034",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A030",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A030",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A046",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A048",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A048",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A043",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A047",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A045",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A045",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A049",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

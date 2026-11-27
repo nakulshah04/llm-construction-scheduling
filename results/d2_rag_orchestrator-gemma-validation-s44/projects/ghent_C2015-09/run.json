@@ -1,0 +1,25 @@
+{
+  "project_id": "ghent_C2015-09",
+  "config": "d2_rag_orchestrator",
+  "approach": "multiagent_rag",
+  "prompt_version": "v3",
+  "seed": 44,
+  "generation": {
+    "max_new_tokens": 56192,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 9426
+  },
+  "input_sha256": "d6b8191234bf3602ab0993e1ffeeb57e2c5c249134d0b90213ef2c49339c3a4d",
+  "status": "failed",
+  "error": "ValueError: Input exceeds the 12000-token run limit; no truncation performed",
+  "llm_calls": 3,
+  "input_tokens": 35236,
+  "output_tokens": 17108,
+  "generation_latency_seconds": 1211.9456264330074,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 1232.8337983060628
+}

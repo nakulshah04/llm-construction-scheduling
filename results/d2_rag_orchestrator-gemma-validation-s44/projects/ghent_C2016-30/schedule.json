@@ -1,0 +1,253 @@
+{
+  "project_id": "ghent_C2016-30",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Ground floor cover block B hollow-core slabs + cast-on structural topping",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "Load-bearing hollow clay block masonry +2 block B",
+      "duration_days": 18.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "Walls ground floor block B",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Beams/girders above +3 block B",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Columns +2 block B",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Slabs cast-in-place d=15 above +3",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Core walls +2 block B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Floor cover +2 block B hollow-core slabs + cast-on structural topping",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Beams/girders above ground floor block B",
+      "duration_days": 25.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Load-bearing hollow clay block masonry ground floor block B",
+      "duration_days": 18.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Columns ground floor block B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Core walls +3 block B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Slabs cast-in-place d=17 and d=21 above +2",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "Load-bearing hollow clay block masonry +1 block B",
+      "duration_days": 18.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Floor cover +3 block B hollow-core slabs + cast-on structural topping",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Load-bearing hollow clay block masonry +3 block B",
+      "duration_days": 18.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Columns +1 block B",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Floor cover +1 block B hollow-core slabs + cast-on structural topping",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Slabs cast-in-place d=17 and d=21 above +1",
+      "duration_days": null,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Core walls +1 block B",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Beams/girders above +1 block B",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Beams/girders above +2 block B",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Columns +3 block B",
+      "duration_days": 5.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A011",
+      "successor": "A003",
+      "type": "SS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": -10.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A020",
+      "type": "SS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": -5.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 10.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A007",
+      "type": "SS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A002",
+      "type": "SS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": -5.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A012",
+      "type": "SS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": -4.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
