@@ -1,0 +1,25 @@
+{
+  "project_id": "ghent_C2011-12",
+  "config": "c1_multiagent_sequential",
+  "approach": "multiagent_sequential",
+  "prompt_version": "v3",
+  "seed": 43,
+  "generation": {
+    "max_new_tokens": 8352,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 1452
+  },
+  "input_sha256": "5ff2bfcc05c96d2e6274f593c3a014745945387465a2fb1bd35ccdc225832072",
+  "status": "failed",
+  "error": "ValueError: resource agent: ValueError: Resource objects require name and qty",
+  "llm_calls": 3,
+  "input_tokens": 8912,
+  "output_tokens": 3997,
+  "generation_latency_seconds": 292.4598814402707,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 296.3274377482012
+}

@@ -1,0 +1,49 @@
+{
+  "project_id": "ghent_C2016-41",
+  "config": "d3_rag_hierarchical",
+  "approach": "multiagent_rag",
+  "prompt_version": "v3",
+  "seed": 43,
+  "generation": {
+    "max_new_tokens": 16512,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 2812
+  },
+  "input_sha256": "6d5353985b550e5fd6e40f2699c92cd97ca819fea9a464519261c3cc2743cc61",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [
+    "01-10a_0282",
+    "01-10a_0377",
+    "01-10b_0068",
+    "01-10b_0161",
+    "01-10b_0291",
+    "hist_C2016-40_001"
+  ],
+  "n_violations": 1,
+  "repair_rounds": 0,
+  "notes": [
+    "group G01 (100 activities) split into 3 slices by list order"
+  ],
+  "reference_sha256": "84375dba489c3c0e8d43d624715ac34e15cc7cf9519e09a7fb3ae433c48d9b09",
+  "reference_normalizations": [
+    {
+      "kind": "identical_dependency_duplicate",
+      "edge": [
+        "A090",
+        "A027",
+        "FS"
+      ]
+    }
+  ],
+  "llm_calls": 4,
+  "input_tokens": 14489,
+  "output_tokens": 7371,
+  "generation_latency_seconds": 508.77665694011375,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 509.59275001101196
+}

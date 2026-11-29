@@ -1,0 +1,628 @@
+{
+  "project_id": "ghent_C2025-01",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Metal sluice gate 1.45 m x 0.60 m",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name": "Concrete in stilling basin f'c=210 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name": "Steel FY= 4200 KG/CM2",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A004",
+      "name": "Final cleaning",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A005",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name": "Cyclopean concrete in fixed weir f'c=175 kg/cm2 + 30 of medium stone",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name": "Disposal of surplus material",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name": "Steel FY= 4200 KG/CM2",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name": "Project identification sign (2.50mx1.80m)",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name": "Disposal of surplus material",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name": "Commemorative plaque",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name": "Freight by land transport",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A013",
+      "name": "Excavation in solid rock",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 4.0
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name": "Health and safety training",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name": "Setting out, leveling and layout",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A017",
+      "name": "Rental of premises for the works",
+      "duration_days": 1.0,
+      "resources": []
+    },
+    {
+      "id": "A018",
+      "name": "Metal grate 0.30m x 0.25m",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name": "Manual excavation for structure in normal soil",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A021",
+      "name": "Asphalt joint",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A022",
+      "name": "Manual excavation for structure in normal soil",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 3.0
+        }
+      ]
+    },
+    {
+      "id": "A023",
+      "name": "Setting out, leveling and layout",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A024",
+      "name": "Setting out, leveling and layout",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A025",
+      "name": "Plastering with waterproofing agents",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A026",
+      "name": "Disposal of surplus material",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A027",
+      "name": "Concrete curing",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A028",
+      "name": "Waterstop joints 6\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A029",
+      "name": "Formwork and stripping",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A030",
+      "name": "Metal sluice gate 0.50m x 0.50m,h=0.95 m",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A031",
+      "name": "Formwork and stripping",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A032",
+      "name": "Cyclopean concrete FS=175KG/CM2 + 30 % medium stone",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A033",
+      "name": "Clearing and brush removal of the ground",
+      "duration_days": 8.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A034",
+      "name": "Rural freight (transport by pack mules)",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A035",
+      "name": "Trench excavation in loose material",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 4.0
+        }
+      ]
+    },
+    {
+      "id": "A036",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A037",
+      "name": "Concrete in walls f'c=175 kg/cm2",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A038",
+      "name": "Formwork and stripping",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A039",
+      "name": "Concrete curing",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A040",
+      "name": "Interior leveling and manual tamping",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A041",
+      "name": "Interior leveling and manual tamping",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A042",
+      "name": "Waterstop joints 6\"",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A043",
+      "name": "Trimming and compaction in trenches",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 2.0
+        }
+      ]
+    },
+    {
+      "id": "A044",
+      "name": "Individual safety equipment",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A045",
+      "name": "Concrete curing",
+      "duration_days": 7.0,
+      "resources": []
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A009",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A043",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A016",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A020",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A020",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

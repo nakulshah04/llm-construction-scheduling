@@ -89,23 +89,24 @@ New runs written by `src.experiments.run` use `<config>-<model>-<split>-s<seed>`
 
 Macro F1 over all 23 validation projects; a failed or unattempted project counts as 0 (so this differs slightly from `compare` for runs that
 attempted 22, i.e. b1 and d2). "No twins" drops the five validation projects that have a train twin (C2016-21, C2016-41, C2014-05, C2016-14,
-C2015-04), which retrieval configs can copy, and averages over the remaining 18. Seeds 43 and 44 exist only where listed; every other row is one seed.
+C2015-04), which retrieval configs can copy, and averages over the remaining 18. Blank seed cells were not run. Several seed 43 runs stopped on the session time budget before reaching every project (attempted of 23: b3 22,
+b4 22, c2 22, d3 20), so their seed 43 value is a lower bound; b1 seed 44 attempted 22. The mean is over the seeds present.
 
 | config | what it is | completed (seed 42) | seed 42 | seed 43 | seed 44 | mean | seed 42, no twins |
 |---|---|---|---|---|---|---|---|
 | a_single | single LLM | 21 | 0.163 | 0.170 | 0.181 | 0.172 | 0.186 |
 | e4 | single + format re-ask + hard repair | 23 | 0.176 | 0.172 | 0.169 | 0.172 | 0.196 |
 | e5 | e4 + soft repair | 23 | 0.165 | 0.174 | 0.181 | 0.173 | 0.188 |
-| b1 | RAG, BM25 | 16 | 0.239 | | | | 0.199 |
-| b2 | RAG, few-shot | 23 | 0.319 | | | | 0.266 |
-| b3 | RAG, BM25 + few-shot | 21 | 0.297 | | | | 0.228 |
-| b4 | RAG, hybrid | 23 | 0.300 | | | | 0.243 |
-| c1 | multi-agent, sequential | 18 | 0.148 | | | | 0.169 |
-| c2 | multi-agent, orchestrator | 22 | 0.182 | | | | 0.204 |
+| b1 | RAG, BM25 | 16 | 0.239 | 0.294 | 0.308 | 0.280 | 0.199 |
+| b2 | RAG, few-shot | 23 | 0.319 | 0.319 | | 0.319 | 0.266 |
+| b3 | RAG, BM25 + few-shot | 21 | 0.297 | 0.309 | | 0.303 | 0.228 |
+| b4 | RAG, hybrid | 23 | 0.300 | 0.308 | | 0.304 | 0.243 |
+| c1 | multi-agent, sequential | 18 | 0.148 | 0.149 | | 0.149 | 0.169 |
+| c2 | multi-agent, orchestrator | 22 | 0.182 | 0.181 | | 0.181 | 0.204 |
 | c3 | multi-agent, hierarchical | 23 | 0.190 | 0.182 | 0.182 | 0.184 | 0.215 |
-| d1 | RAG + sequential | 17 | 0.288 | | | | 0.227 |
+| d1 | RAG + sequential | 17 | 0.288 | 0.302 | | 0.295 | 0.227 |
 | d2 | RAG + orchestrator | 21 | 0.329 | 0.328 | 0.336 | 0.331 | 0.277 |
-| d3 | RAG + hierarchical | 21 | 0.281 | | | | 0.241 |
+| d3 | RAG + hierarchical | 21 | 0.281 | 0.275 | | 0.278 | 0.241 |
 
 - Only retrieval separates from the baseline: b and d are 0.12 to 0.17 above a_single on all projects, and still 0.04 to 0.09 above it without the
   twin projects (a_single 0.186; b2 0.266, d2 0.277). The paired intervals without twins (compare with `--exclude` on the five ids) exclude zero only for b2
@@ -115,4 +116,6 @@ C2015-04), which retrieval configs can copy, and averages over the remaining 18.
 - Putting agents on top of retrieval (d) does not beat plain few-shot retrieval (b2) on seed 42 (0.329 vs 0.319). d2 is the highest row and is stable
   across seeds (0.329, 0.328, 0.336; typed-edge Jaccard 0.642 over 22 projects vs 0.61 for a_single). Without twins its paired delta vs a_single
   excludes zero on all three seeds: +0.096 (+0.020 to +0.190), +0.082 (+0.012 to +0.166), +0.079 (+0.008 to +0.163).
-- Not yet run: validation (e) on a retrieval base, seeds 43 and 44 for b, and for d1 and d3.
+- Seed 43 now exists for every config. With two or three seeds the ranking holds: b and d about 0.28 to 0.33, a, c and e about 0.15 to 0.18, and the
+  seed-to-seed spread inside a config (up to 0.02) is smaller than the gap between those groups.
+- Not yet run: validation (e) on a retrieval base, seed 44 for b2 to b4, c1, c2, d1 and d3, and resumes for the unfinished seed 43 runs.

@@ -1,0 +1,775 @@
+{
+  "project_id": "ghent_C2016-41",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Concrete walls",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "External works",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "BA phase 3",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Walls",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Earthworks concrete",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "Building services",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Sewerage",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "Beams +1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "Columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "Reinforcement",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "Vaults ground floor + floors cast in place",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "cover small bath",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "Phase 3",
+      "duration_days": 25.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Phase 1",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "Foundations TK",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "walls small bath",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Reinforcement",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Gluing works",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Vaults ground floor + floors cast in place",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "Masonry ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Masonry +1 (non-load-bearing)",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "grandstand",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "Cover ground floor (filters etc. inside!)",
+      "duration_days": 20.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "Beams +1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "Columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "Vaults ground floor + floor cast in place",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "O&s Phase 2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Vaults +2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Laminated girders +1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "Phase 3",
+      "duration_days": 25.0,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "Screed work",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Beams +1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Walls",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "Phase 2",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "Demolition of existing building",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "Masonry ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Laminated girders +2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "Sewerage",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Dry finishing",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "O&s Phase 1",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "Timber hollow-core slabs",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "Laminated girders +1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "Masonry +1 (non-load-bearing)",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A050",
+      "name": "Timber hollow-core slabs",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A051",
+      "name": "PUR",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A052",
+      "name": "BA Phase 2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A053",
+      "name": "Buffer",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A054",
+      "name": "Handover",
+      "duration_days": 1.0,
+      "resources": null
+    },
+    {
+      "id": "A055",
+      "name": "Water treatment",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A056",
+      "name": "Masonry +2 (non-load-bearing)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A057",
+      "name": "Beams ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A058",
+      "name": "Masonry +1 (non-load-bearing)",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A059",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A060",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A061",
+      "name": "Masonry ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A062",
+      "name": "BA Phase 1",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A063",
+      "name": "Beams +2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A064",
+      "name": "Phase 1",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A065",
+      "name": "Earthworks concrete",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A066",
+      "name": "Laminated girders +1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A067",
+      "name": "Beams +2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A068",
+      "name": "Phase 4",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A069",
+      "name": "Earthworks concrete",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A070",
+      "name": "Timber hollow-core slabs",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A071",
+      "name": "Tiling",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A072",
+      "name": "Roof waterproofing cover +1",
+      "duration_days": 25.0,
+      "resources": null
+    },
+    {
+      "id": "A073",
+      "name": "Beams +1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A074",
+      "name": "Beams ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A075",
+      "name": "Reinforcement",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A076",
+      "name": "Assembly TK",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A077",
+      "name": "O&s Phase 4",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A078",
+      "name": "Timber hollow-core slabs",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A079",
+      "name": "Sewerage",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A080",
+      "name": "Reinforcement",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A081",
+      "name": "Beams ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A082",
+      "name": "Waterproofing works",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A083",
+      "name": "Masonry +2 (non-load-bearing)",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A084",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A085",
+      "name": "Columns",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A086",
+      "name": "Sewerage in superstructure",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A087",
+      "name": "Preparatory works demolition of existing building",
+      "duration_days": 18.0,
+      "resources": null
+    },
+    {
+      "id": "A088",
+      "name": "Earthworks concrete",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A089",
+      "name": "Laminated girders +2",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A090",
+      "name": "Masonry ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A091",
+      "name": "O&s Phase 3",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A092",
+      "name": "Masonry +1 (non-load-bearing)",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A093",
+      "name": "Phase 2",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A094",
+      "name": "BA phase 4",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A095",
+      "name": "Roof waterproofing cover +2",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A096",
+      "name": "Vapor barrier",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A097",
+      "name": "Timber hollow-core slabs",
+      "duration_days": 2.0,
+      "resources": null
+    },
+    {
+      "id": "A098",
+      "name": "walls large bath",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A099",
+      "name": "Laminated girders +1",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A100",
+      "name": "Beams ground floor",
+      "duration_days": 10.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A087",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A009",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A009",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A057",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A027",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A047",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A021",
+      "type": "SS",
+      "lag_days": 1.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A063",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A063",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A050",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A050",
+      "successor": "A037",
+      "type": "SS",
+      "lag_days": 1.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A062",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A062",
+      "successor": "A052",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A052",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A094",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A094",
+      "successor": "A068",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A068",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A071",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A071",
+      "successor": "A054",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A076",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A072",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A095",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
