@@ -1,0 +1,18 @@
+{
+ "name": "e6_rag_fewshot_validated_repair",
+ "approach": "validated",
+ "prompt_version": "v3",
+ "retrieval": {
+  "method": "fewshot",
+  "fewshot_n": 2,
+  "max_evidence_chars": 15000,
+  "data_root": "data/raw/collected-input/07_test-train"
+ },
+ "params": {
+  "base_approach": "rag",
+  "mode": "repair",
+  "max_rounds": 2,
+  "format_retries": 2
+ },
+ "description": "Config (e): b2 (few-shot retrieval) plus format re-ask and validate-and-repair; compare with b2 to see what validation adds on top of retrieval."
+}
