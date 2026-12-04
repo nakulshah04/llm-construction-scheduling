@@ -1,0 +1,28 @@
+{
+  "config": "d3_rag_hierarchical",
+  "total_projects": 23,
+  "attempted": 20,
+  "completed": 19,
+  "failed_or_interrupted": 1,
+  "pending": 3,
+  "status_counts": {
+    "completed": 19,
+    "failed": 1
+  },
+  "completion_rate": 0.8260869565217391,
+  "macro_dependency_f1_attempted_failures_zero": 0.30132614305856886,
+  "successful_only": {
+    "project_count": 19,
+    "micro_dependency_f1": 0.22903225806451613,
+    "mean_project_duration_mae_days": 4.888243088869255,
+    "mean_duration_prediction_coverage": 0.954076858813701
+  },
+  "empty_predictions": 0,
+  "cost": {
+    "llm_calls": 52,
+    "input_tokens": 202898,
+    "output_tokens": 91998,
+    "generation_latency_seconds": 6402.846966462443
+  },
+  "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
+}

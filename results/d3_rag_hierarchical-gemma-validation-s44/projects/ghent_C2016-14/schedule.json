@@ -1,0 +1,565 @@
+{
+  "project_id": "ghent_C2016-14",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Air sealing",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A002",
+      "name": "Screeds/leveling layers",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A003",
+      "name": "Finish central heating/heat pump",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A004",
+      "name": "Roof covering",
+      "duration_days": 10.0,
+      "resources": []
+    },
+    {
+      "id": "A005",
+      "name": "Facing",
+      "duration_days": 34.0,
+      "resources": []
+    },
+    {
+      "id": "A006",
+      "name": "Odd jobs",
+      "duration_days": 1.0,
+      "resources": []
+    },
+    {
+      "id": "A007",
+      "name": "Transport costs",
+      "duration_days": 6.0,
+      "resources": []
+    },
+    {
+      "id": "A008",
+      "name": "Sills",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A009",
+      "name": "Remainder",
+      "duration_days": null,
+      "resources": []
+    },
+    {
+      "id": "A010",
+      "name": "Solar water heater",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A011",
+      "name": "Concrete plywood panels",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A012",
+      "name": "Chasing building services/Drilling",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A013",
+      "name": "Burning out GEWA",
+      "duration_days": 1.0,
+      "resources": []
+    },
+    {
+      "id": "A014",
+      "name": "Electrical lines",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A015",
+      "name": "Gutters & Downspouts",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A016",
+      "name": "PV panels",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A017",
+      "name": "Internal doors/Casing",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A018",
+      "name": "Finish electrical",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A019",
+      "name": "Roof timberwork traditional/prefabricated roof",
+      "duration_days": 12.0,
+      "resources": []
+    },
+    {
+      "id": "A020",
+      "name": "Pipe casing/Attic hatch/Attic boards/Post",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A021",
+      "name": "Sanitary/heat pump/central heating pipes",
+      "duration_days": 8.0,
+      "resources": []
+    },
+    {
+      "id": "A022",
+      "name": "Vaults/Structure",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A023",
+      "name": "Finish sanitary",
+      "duration_days": 4.0,
+      "resources": []
+    },
+    {
+      "id": "A024",
+      "name": "Pointing",
+      "duration_days": 8.0,
+      "resources": []
+    },
+    {
+      "id": "A025",
+      "name": "Install external joinery",
+      "duration_days": 8.0,
+      "resources": []
+    },
+    {
+      "id": "A026",
+      "name": "Stair",
+      "duration_days": 6.0,
+      "resources": []
+    },
+    {
+      "id": "A027",
+      "name": "Lighting",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A028",
+      "name": "Foundations",
+      "duration_days": 30.0,
+      "resources": []
+    },
+    {
+      "id": "A029",
+      "name": "Finish ventilation",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A030",
+      "name": "Gluing works",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A031",
+      "name": "Insulation",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A032",
+      "name": "Preparation+Gyplat",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A033",
+      "name": "Floor insulation",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A034",
+      "name": "Site setup",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A035",
+      "name": "Gewa/masonry",
+      "duration_days": 22.0,
+      "resources": []
+    },
+    {
+      "id": "A036",
+      "name": "Render+Insulation",
+      "duration_days": null,
+      "resources": []
+    },
+    {
+      "id": "A037",
+      "name": "Study costs",
+      "duration_days": 27.0,
+      "resources": []
+    },
+    {
+      "id": "A038",
+      "name": "Overhangs/Facade cladding",
+      "duration_days": 7.0,
+      "resources": []
+    },
+    {
+      "id": "A039",
+      "name": "UZL",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A040",
+      "name": "Scaffolding",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A041",
+      "name": "Crew travel times",
+      "duration_days": null,
+      "resources": []
+    },
+    {
+      "id": "A042",
+      "name": "Roof windows",
+      "duration_days": 2.0,
+      "resources": []
+    },
+    {
+      "id": "A043",
+      "name": "Odd jobs",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A044",
+      "name": "Ytong",
+      "duration_days": 3.0,
+      "resources": []
+    },
+    {
+      "id": "A045",
+      "name": "Ventilation ducts",
+      "duration_days": 6.0,
+      "resources": []
+    },
+    {
+      "id": "A046",
+      "name": "Bath & shower",
+      "duration_days": 5.0,
+      "resources": []
+    },
+    {
+      "id": "A047",
+      "name": "Site cleaning (removal of debris & waste)",
+      "duration_days": null,
+      "resources": []
+    },
+    {
+      "id": "A048",
+      "name": "Tiling",
+      "duration_days": 8.0,
+      "resources": []
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A019",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A016",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A012",
+      "successor": "A045",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A027",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A045",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A033",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A033",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A048",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A048",
+      "successor": "A030",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A043",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A028",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A028",
+      "successor": "A035",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A035",
+      "successor": "A022",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A022",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A031",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A008",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A024",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A008",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A024",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A006",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A006",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A047",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A012",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A019",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

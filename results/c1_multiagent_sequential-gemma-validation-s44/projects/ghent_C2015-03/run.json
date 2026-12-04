@@ -1,0 +1,31 @@
+{
+  "project_id": "ghent_C2015-03",
+  "config": "c1_multiagent_sequential",
+  "approach": "multiagent_sequential",
+  "prompt_version": "v3",
+  "seed": 44,
+  "generation": {
+    "max_new_tokens": 22112,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 3746
+  },
+  "input_sha256": "c01a54c1fe14c9dfae6697c80863e1bf277ba482ecfcfdebe0f19e3b5c15e642",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [],
+  "n_violations": 0,
+  "repair_rounds": 0,
+  "notes": [],
+  "reference_sha256": "b5f0e9ce7321b9afcc934cd50b39dc9afd7c651aab5b00028b214ff3c30c89bd",
+  "reference_normalizations": [],
+  "llm_calls": 3,
+  "input_tokens": 17936,
+  "output_tokens": 7427,
+  "generation_latency_seconds": 507.9168164061848,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 508.6316368030384
+}

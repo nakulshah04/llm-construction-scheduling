@@ -1,0 +1,37 @@
+{
+  "project_id": "ghent_C2016-06",
+  "config": "b3_rag_both",
+  "approach": "rag",
+  "prompt_version": "v3",
+  "seed": 44,
+  "generation": {
+    "max_new_tokens": 16192,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 2759
+  },
+  "input_sha256": "4481d7840d70973f85e6ba3983fdac5d57f0f7e19f2319ffbb45ba94b573721d",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [
+    "01-03_0147",
+    "01-10a_0265",
+    "01-10a_0341",
+    "hist_C2013-11_003",
+    "hist_C2025-13_002"
+  ],
+  "n_violations": 0,
+  "repair_rounds": 0,
+  "notes": [],
+  "reference_sha256": "0416fef1d40d7139cf2020aed68de1da565d4eacfd9b2920fc1526ad4acbbe57",
+  "reference_normalizations": [],
+  "llm_calls": 1,
+  "input_tokens": 8162,
+  "output_tokens": 6447,
+  "generation_latency_seconds": 450.7176269958727,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 451.432923306711
+}

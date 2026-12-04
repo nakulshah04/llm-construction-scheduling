@@ -1,0 +1,1066 @@
+{
+  "project_id": "ghent_C2025-08",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "Metal beam galvanized iron square tube 0.15X0.15X1/4\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name": "Metal purlin VT-2",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name": "Erection of metal columns VM (.30X.30)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A004",
+      "name": "Metal grate over gutter as per design",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A005",
+      "name": "Concrete F´C=100 KG/CM2 for blinding in foundations E=0.10M",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name": "Structural steel F'Y=4200 KG/CM2 fabricated for low wall",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name": "Outlet for light points",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name": "Land freight and transfer of tools",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name": "Metal angle of 3/4\"X3/4\"X1/8\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name": "Excavation for drainage gutters",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name": "Preliminary setting out, levels and layout",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name": "Painting with anticorrosive protection on metal structures, slab lines, goals and boards",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A013",
+      "name": "PVC SAL elbow 4\" x 90º",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name": "Metal frame for grandstand of galvanized iron square tube 0.15X0.15X1/4\"",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name": "Roofing of corrugated metal sheet CU-6 of 1024MM width of 0.4MM.",
+      "duration_days": 7.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name": "Power outlet double 2P+T, 220 V",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A017",
+      "name": "Erection of tensioners for metal roof",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A018",
+      "name": "Supply and installation of incandescent luminaire for multi-purpose court",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name": "Galvanized iron square tube 40X80X2MM",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name": "Tensioners for cross bracing of 5/8\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A021",
+      "name": "Concrete for footings F'C=210 KG/CM2",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A022",
+      "name": "Electrical panel for circuit distribution TD/includes switches",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A023",
+      "name": "PVC SEL bend 20MM",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A024",
+      "name": "Painting on concrete structure- blocks for riser",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A025",
+      "name": "Normal formwork and stripping in gutters",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A026",
+      "name": "Concrete F'c=210 KG/CM2 in columns and shear walls",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A027",
+      "name": "PVC-SEL pipe 20MM for receptacle",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A028",
+      "name": "Project identification sign 3.60X2.40M",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A029",
+      "name": "Concrete F´C=175 KG/CM2 for gutters of drainage system",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A030",
+      "name": "Final site cleaning",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A031",
+      "name": "Hauling of surplus material for disposal, Dmax=50 m.",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A032",
+      "name": "Erection of metal purlin VT-2",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A033",
+      "name": "Metal purlin VT-1",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A034",
+      "name": "Collar beam (.15X.30)",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A035",
+      "name": "PVC-SEL pipe 20MM for lighting",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A036",
+      "name": "Structural steel F'Y= 4200KG/CM2 fabricated for columns and shear walls",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A037",
+      "name": "Erection of metal purlin VT-1",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A038",
+      "name": "Compacted backfill with site material",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A039",
+      "name": "Metal columns CM (.30X.30) include bases",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A040",
+      "name": "Base plate of 0.5MX0.5M E=1/4\" includes anchor bolts Ø 3/4\"",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A041",
+      "name": "Normal formwork and stripping in concrete blocks for risers",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A042",
+      "name": "Temporary perimeter fence",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A043",
+      "name": "Bracing D=3/8\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A044",
+      "name": "Formwork and stripping in grade beams",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A045",
+      "name": "Hangers for tensioners in VM (.25X.50) of 1/2\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A046",
+      "name": "Structural steel F'Y= 4200KG/CM2 fabricated for grade beams",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A047",
+      "name": "Galvanized iron rectangular tube 1\"X2\"X2MM",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A048",
+      "name": "Electrical cable NH-80; 2-1X2.5 MM2 + 1x2.5MM2 (T), (Lighting)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A049",
+      "name": "Concrete F'c=210 KG/CM2 in grade beams",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A050",
+      "name": "Formwork and stripping in columns and shear walls",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A051",
+      "name": "Metal gutter",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A052",
+      "name": "Painting of low wall",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "painter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A053",
+      "name": "Risers of PVC SAL pipe 4\"",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A054",
+      "name": "Plastering of blocks for riser",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A055",
+      "name": "Galvanized iron square tube 2\"X2\"X2MM",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A056",
+      "name": "Galvanized iron square tube 0.10X0.10X1/4\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A057",
+      "name": "Plastering on surfaces of drainage gutters",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A058",
+      "name": "Plastering of low wall",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A059",
+      "name": "Erection of collar beam (.15X.30)",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A060",
+      "name": "Disposal of excavation with heavy equipment",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A061",
+      "name": "Metal railing galvanized iron round tube D=2\"X2MM",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A062",
+      "name": "Tensioners in VM (.25X.50) of 5/8\"",
+      "duration_days": 2.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A063",
+      "name": "Fiber cement board EP 20MM",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A064",
+      "name": "General land clearing",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A065",
+      "name": "Concrete F'C = 175 KG/CM2 for low wall",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A066",
+      "name": "Structural steel F'Y= 4200KG/CM2 fabricated for footings",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A067",
+      "name": "Manual excavation for footings normal soil",
+      "duration_days": 6.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A068",
+      "name": "PVC SAL elbow 4\" x 45º",
+      "duration_days": 1.0,
+      "resources": [
+        {
+          "name": "plumber",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A069",
+      "name": "Erection of metal beam VM (.25X.50)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A070",
+      "name": "Structural steel F'Y= 4200KG/CM2 fabricated for riser protection blocks",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A071",
+      "name": "Concrete F'c=175 KG/CM2 for riser protection blocks",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "mason",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A072",
+      "name": "Normal formwork and stripping for low wall",
+      "duration_days": 4.0,
+      "resources": [
+        {
+          "name": "carpenter",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A073",
+      "name": "Metal beam VM (.25X.50)",
+      "duration_days": 3.0,
+      "resources": [
+        {
+          "name": "steel worker",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A074",
+      "name": "Electrical cable NH-80; 2X4.0 MM2 + 1X2.5 MM2 (T) (Receptacle)",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    },
+    {
+      "id": "A075",
+      "name": "Excavation for grade beams normal soil",
+      "duration_days": 5.0,
+      "resources": [
+        {
+          "name": "team subcontractor",
+          "qty": 1.0
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A008",
+      "successor": "A064",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A064",
+      "successor": "A042",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A042",
+      "successor": "A011",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A067",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A075",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A011",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A067",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A066",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A066",
+      "successor": "A021",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A075",
+      "successor": "A046",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A046",
+      "successor": "A044",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A044",
+      "successor": "A049",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A025",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A025",
+      "successor": "A029",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A029",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A040",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A040",
+      "successor": "A039",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A039",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A036",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A036",
+      "successor": "A050",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A050",
+      "successor": "A026",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A049",
+      "successor": "A038",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A038",
+      "successor": "A060",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A060",
+      "successor": "A031",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A003",
+      "successor": "A069",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A069",
+      "successor": "A059",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A059",
+      "successor": "A037",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A059",
+      "successor": "A032",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A037",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A032",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A069",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A026",
+      "successor": "A070",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A070",
+      "successor": "A072",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A072",
+      "successor": "A065",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A065",
+      "successor": "A058",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A058",
+      "successor": "A052",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A070",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A071",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}

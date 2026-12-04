@@ -1,0 +1,31 @@
+{
+  "project_id": "ghent_C2011-12",
+  "config": "c2_multiagent_orchestrator",
+  "approach": "multiagent_orchestrator",
+  "prompt_version": "v3",
+  "seed": 44,
+  "generation": {
+    "max_new_tokens": 8352,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "max_time": 1452
+  },
+  "input_sha256": "5ff2bfcc05c96d2e6274f593c3a014745945387465a2fb1bd35ccdc225832072",
+  "status": "completed",
+  "error": null,
+  "retrieved_ids": [],
+  "n_violations": 0,
+  "repair_rounds": 1,
+  "notes": [],
+  "reference_sha256": "90d01269856bca13ac5e8edda93152986b1df64210a3bbe56453dde6e06a7956",
+  "reference_normalizations": [],
+  "llm_calls": 4,
+  "input_tokens": 14106,
+  "output_tokens": 5448,
+  "generation_latency_seconds": 392.43630001461133,
+  "ended_with_eos": true,
+  "total_elapsed_seconds": 393.4431477729231
+}
