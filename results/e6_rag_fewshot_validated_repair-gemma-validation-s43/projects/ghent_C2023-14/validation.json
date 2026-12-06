@@ -1,0 +1,21 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 0,
+    "kinds": [],
+    "violations": []
+  },
+  "final": {
+    "hard": 0,
+    "soft": 0,
+    "kinds": [],
+    "violations": []
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 109.0
+  },
+  "rounds": 0,
+  "patch_notes": []
+}

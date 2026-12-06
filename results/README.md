@@ -97,6 +97,7 @@ b3 seed 43 at 22, b4 seed 43 at 22, c2 seeds 43 and 44 at 22, d2 seed 42 and 44 
 | a_single | single LLM | 21 | 0.163 | 0.170 | 0.181 | 0.172 | 0.186 |
 | e4 | single + format re-ask + hard repair | 23 | 0.176 | 0.172 | 0.169 | 0.172 | 0.196 |
 | e5 | e4 + soft repair | 23 | 0.165 | 0.174 | 0.181 | 0.173 | 0.188 |
+| e6 | b2 (few-shot retrieval) + format re-ask + hard repair | 23 | 0.327 | 0.321 | 0.318 | 0.322 | 0.275 |
 | b1 | RAG, BM25 | 16 | 0.239 | 0.294 | 0.308 | 0.280 | 0.199 |
 | b2 | RAG, few-shot | 23 | 0.319 | 0.319 | 0.317 | 0.318 | 0.266 |
 | b3 | RAG, BM25 + few-shot | 21 | 0.297 | 0.309 | 0.313 | 0.306 | 0.228 |
@@ -119,4 +120,8 @@ b3 seed 43 at 22, b4 seed 43 at 22, c2 seeds 43 and 44 at 22, d2 seed 42 and 44 
 - With three seeds the grouping holds: b and d are 0.27 to 0.33, a, c and e are 0.15 to 0.19. The spread across seeds inside a config is mostly under
   0.01 (b1 is the exception because seed 42 missed projects), well below the gap between the groups.
 - Best single config by mean is d2 (0.331), then b2 (0.318); adding agents to retrieval gives no clear gain over b2.
-- Not yet run: validation (e) on a retrieval base, and resumes for the runs above that did not reach every project.
+- e6 (validation on top of b2) completes 23 of 23 on all three seeds, and its mean is 0.322 against 0.318 for b2. Paired per-seed gains over b2 are
+  +0.008 (-0.005 to +0.025), +0.002 (-0.004 to +0.010) and +0.000 (-0.010 to +0.011), so there is no measurable effect. The repair loop never ran
+  (no hard violations in any of the 69 outputs, 0 format re-asks). The small differences come from the garbled-key repair (3 to 5 projects per seed),
+  which b2 seeds 42 to 44 do not have in their saved runs.
+- Not yet run: resumes for the runs above that did not reach every project.

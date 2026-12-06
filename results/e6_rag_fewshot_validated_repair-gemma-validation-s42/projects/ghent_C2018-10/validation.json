@@ -1,0 +1,39 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'people' peaks at 17 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'people' peaks at 17 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 69.0
+  },
+  "rounds": 0,
+  "patch_notes": []
+}

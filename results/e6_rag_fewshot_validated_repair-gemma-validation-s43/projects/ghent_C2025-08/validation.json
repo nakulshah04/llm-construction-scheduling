@@ -1,0 +1,39 @@
+{
+  "mode": "repair",
+  "initial": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'steel worker' peaks at 27 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "final": {
+    "hard": 0,
+    "soft": 1,
+    "kinds": [
+      "peak_over_capacity"
+    ],
+    "violations": [
+      {
+        "kind": "peak_over_capacity",
+        "hard": false,
+        "message": "'steel worker' peaks at 27 against 6 when every activity starts as early as possible (leveling needed)",
+        "ids": []
+      }
+    ]
+  },
+  "timing_final": {
+    "status": "ok",
+    "makespan_days": 85.0
+  },
+  "rounds": 0,
+  "patch_notes": []
+}

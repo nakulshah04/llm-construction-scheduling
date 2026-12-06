@@ -1,0 +1,1009 @@
+{
+  "project_id": "ghent_C2015-03",
+  "activities": [
+    {
+      "id": "A001",
+      "name": "hollow-core slabs",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A002",
+      "name": "suspended ceiling structure",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A003",
+      "name": "painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A004",
+      "name": "Raised floor",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A005",
+      "name": "Pile foundation",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A006",
+      "name": "Earthworks",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A007",
+      "name": "floor electrical",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A008",
+      "name": "Tie-in to existing situation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A009",
+      "name": "Carpet",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A010",
+      "name": "HVAC ceiling units",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A011",
+      "name": "suspended ceiling structure",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A012",
+      "name": "SW panels",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A013",
+      "name": "tiling",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A014",
+      "name": "ceiling tiles",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A015",
+      "name": "PUR and screed",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A016",
+      "name": "Wall painting",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A017",
+      "name": "sewerage works",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A018",
+      "name": "Masonry",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A019",
+      "name": "Aluminum windows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A020",
+      "name": "Hollow-core slabs",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A021",
+      "name": "Rainwater part 1",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A022",
+      "name": "Electrical ceiling fixtures",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A023",
+      "name": "beams",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A024",
+      "name": "Painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A025",
+      "name": "Floor electrical",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A026",
+      "name": "HVAC ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A027",
+      "name": "HVAC ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A028",
+      "name": "ceiling tiles",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A029",
+      "name": "HVAC",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A030",
+      "name": "kitchen",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A031",
+      "name": "floor electrical",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A032",
+      "name": "Wall painting",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A033",
+      "name": "Painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A034",
+      "name": "rendering works (cement rendering)",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A035",
+      "name": "HVAC ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A036",
+      "name": "Topping concrete preparation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A037",
+      "name": "Internal joinery",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A038",
+      "name": "Electrical ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A039",
+      "name": "SW panels",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A040",
+      "name": "wall-hung toilet installation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A041",
+      "name": "install floor insulation",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A042",
+      "name": "Internal joinery",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A043",
+      "name": "Tie-in to existing situation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A044",
+      "name": "Painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A045",
+      "name": "wall-hung toilet installation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A046",
+      "name": "painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A047",
+      "name": "supply and drain pipes",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A048",
+      "name": "folding assembly",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A049",
+      "name": "tiling",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A050",
+      "name": "PUR and screed",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A051",
+      "name": "Electrical ceiling fixtures",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A052",
+      "name": "HVAC ceiling units",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A053",
+      "name": "Electrical ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A054",
+      "name": "Floor electrical",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A055",
+      "name": "Hollow-core slabs",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A056",
+      "name": "rendering works (cement rendering)",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A057",
+      "name": "Foundation beams",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A058",
+      "name": "raised floor",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A059",
+      "name": "Slope concrete",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A060",
+      "name": "ceiling tiles",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A061",
+      "name": "HVAC ceiling units",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A062",
+      "name": "topping concrete preparation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A063",
+      "name": "PUR and screed",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A064",
+      "name": "Topping pour level 1 and 2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A065",
+      "name": "Carpet",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A066",
+      "name": "Gyproc works",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A067",
+      "name": "Wall painting",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A068",
+      "name": "central core",
+      "duration_days": 15.0,
+      "resources": null
+    },
+    {
+      "id": "A069",
+      "name": "Columns",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A070",
+      "name": "Internal joinery",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A071",
+      "name": "Gyproc",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A072",
+      "name": "Electrical ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A073",
+      "name": "rendering works (cement rendering)",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A074",
+      "name": "ceiling",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A075",
+      "name": "Carpet",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A076",
+      "name": "Gyproc",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A077",
+      "name": "supply and drain pipes",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A078",
+      "name": "columns",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A079",
+      "name": "suspended ceiling structure",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A080",
+      "name": "ceiling tiles",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A081",
+      "name": "tiling",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A082",
+      "name": "beams",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A083",
+      "name": "supply and drain pipes",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A084",
+      "name": "ceiling",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A085",
+      "name": "stabilized sand backfill",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A086",
+      "name": "Masonry",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A087",
+      "name": "Masonry",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A088",
+      "name": "place reinforcement",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A089",
+      "name": "floor slab center",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A090",
+      "name": "SW panels",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A091",
+      "name": "Cutting the piles",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A092",
+      "name": "Gyproc",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A093",
+      "name": "HVAC ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A094",
+      "name": "topping concrete preparation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A095",
+      "name": "Masonry",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A096",
+      "name": "Beams",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A097",
+      "name": "Electrical ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A098",
+      "name": "Painting",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A099",
+      "name": "Electrical ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A100",
+      "name": "Aluminum windows",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A101",
+      "name": "Electrical ceiling fixtures",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A102",
+      "name": "automatic doors",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A103",
+      "name": "Electrical",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A104",
+      "name": "toilet installation",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A105",
+      "name": "curtain wall elements",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A106",
+      "name": "sectional doors",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A107",
+      "name": "raised floor",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A108",
+      "name": "formwork works",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A109",
+      "name": "Columns",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A110",
+      "name": "Gyproc",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A111",
+      "name": "Foundation beams and adjustments",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A112",
+      "name": "ceiling",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A113",
+      "name": "Electrical ceiling fixtures",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A114",
+      "name": "Install sanitary on a drain pipe in shaft",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A115",
+      "name": "Carpet",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A116",
+      "name": "Internal joinery",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A117",
+      "name": "wall-hung toilet installation",
+      "duration_days": 3.0,
+      "resources": null
+    },
+    {
+      "id": "A118",
+      "name": "topping pour level 1 and 2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A119",
+      "name": "Wall painting",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A120",
+      "name": "Suspended ceiling structure",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A121",
+      "name": "supply and drain pipes",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A122",
+      "name": "Rainwater part 2",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A123",
+      "name": "HVAC ceiling",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A124",
+      "name": "topping pour level 1, 2 and 3",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A125",
+      "name": "vapor barrier + insulation + finishing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A126",
+      "name": "Structural wall",
+      "duration_days": 12.0,
+      "resources": null
+    },
+    {
+      "id": "A127",
+      "name": "vapor barrier + insulation + finishing",
+      "duration_days": 10.0,
+      "resources": null
+    },
+    {
+      "id": "A128",
+      "name": "Internal joinery",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A129",
+      "name": "pour ground floor slab",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A130",
+      "name": "raised floor",
+      "duration_days": 5.0,
+      "resources": null
+    },
+    {
+      "id": "A131",
+      "name": "tiling",
+      "duration_days": 7.0,
+      "resources": null
+    },
+    {
+      "id": "A132",
+      "name": "rendering works (cement rendering)",
+      "duration_days": 8.0,
+      "resources": null
+    },
+    {
+      "id": "A133",
+      "name": "ceiling",
+      "duration_days": 6.0,
+      "resources": null
+    },
+    {
+      "id": "A134",
+      "name": "HVAC ceiling units",
+      "duration_days": 4.0,
+      "resources": null
+    },
+    {
+      "id": "A135",
+      "name": "Slope concrete",
+      "duration_days": 4.0,
+      "resources": null
+    }
+  ],
+  "dependencies": [
+    {
+      "predecessor": "A006",
+      "successor": "A005",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A005",
+      "successor": "A091",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A091",
+      "successor": "A111",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A111",
+      "successor": "A057",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A057",
+      "successor": "A108",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A108",
+      "successor": "A088",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A088",
+      "successor": "A129",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A129",
+      "successor": "A017",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A017",
+      "successor": "A041",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A041",
+      "successor": "A015",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A015",
+      "successor": "A007",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A007",
+      "successor": "A004",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A004",
+      "successor": "A065",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A068",
+      "successor": "A078",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A078",
+      "successor": "A023",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A023",
+      "successor": "A001",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A001",
+      "successor": "A018",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A018",
+      "successor": "A034",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A034",
+      "successor": "A066",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A066",
+      "successor": "A002",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A002",
+      "successor": "A010",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A010",
+      "successor": "A014",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A014",
+      "successor": "A003",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A019",
+      "successor": "A105",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A105",
+      "successor": "A100",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A021",
+      "successor": "A122",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A122",
+      "successor": "A125",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A125",
+      "successor": "A127",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A047",
+      "successor": "A104",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A104",
+      "successor": "A013",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A013",
+      "successor": "A030",
+      "type": "FS",
+      "lag_days": 0.0
+    },
+    {
+      "predecessor": "A030",
+      "successor": "A116",
+      "type": "FS",
+      "lag_days": 0.0
+    }
+  ]
+}
