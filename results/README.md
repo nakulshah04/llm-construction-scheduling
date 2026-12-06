@@ -122,6 +122,6 @@ b3 seed 43 at 22, b4 seed 43 at 22, c2 seeds 43 and 44 at 22, d2 seed 42 and 44 
 - Best single config by mean is d2 (0.331), then b2 (0.318); adding agents to retrieval gives no clear gain over b2.
 - e6 (validation on top of b2) completes 23 of 23 on all three seeds, and its mean is 0.322 against 0.318 for b2. Paired per-seed gains over b2 are
   +0.008 (-0.005 to +0.025), +0.002 (-0.004 to +0.010) and +0.000 (-0.010 to +0.011), so there is no measurable effect. The repair loop never ran
-  (no hard violations in any of the 69 outputs, 0 format re-asks). The small differences come from the garbled-key repair (3 to 5 projects per seed),
-  which b2 seeds 42 to 44 do not have in their saved runs.
+  (no hard violations in any of the 69 outputs, 0 format re-asks). Both b2 and e6 used the garbled-key repair (2 to 5 projects per seed each), so the
+  remaining differences are sampling noise.
 - Not yet run: resumes for the runs above that did not reach every project.
