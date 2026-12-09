@@ -8,7 +8,7 @@ need `langgraph`, validation uses `ortools`; both are optional for the single-LL
 ```bash
 python -m unittest discover -s tests -v
 ```
-Runs about 157 tests; tests that need `langgraph` or `ortools` are skipped (not failed) when those are not installed. Every config
+Runs about 180 tests; tests that need `langgraph` or `ortools` are skipped (not failed) when those are not installed. Every config
 also has an offline smoke run using a fake model:
 
 ```bash
@@ -50,7 +50,7 @@ Install the extra packages once in the PACE env: `pip install langgraph==1.2.19 
 ## 4. Compare runs
 
 ```bash
-python -m src.evaluation.compare results/gemma-validation-v3-seed42 runs/b2_rag_fewshot-gemma-validation-s42 runs/c3_multiagent_hierarchical-gemma-validation-s42
+python -m src.evaluation.compare results/a_single-gemma-validation-s42 runs/b2_rag_fewshot-gemma-validation-s42 runs/c3_multiagent_hierarchical-gemma-validation-s42
 ```
 The first directory is the baseline. The table gives per run: projects, completed, failed, completed-but-empty (zero predicted edges where the
 reference has some), cycles, macro F1 (failures count as 0), micro F1 on completed projects, edge counts, mean duration MAE, LLM calls, output tokens,
@@ -92,20 +92,19 @@ rsync -av nshah466@login-ice.pace.gatech.edu:'~/scratch/llm-construction-schedul
 and add a row to `results/README.md`; raw per-project artifacts stay on scratch and should be archived to the team Drive before the semester ends
 (scratch is wiped afterwards).
 
-## 9. Suggested run matrix
+## 9. Run matrix and status
 
-Fill in the owner column so nobody duplicates a run. Order: smoke on train, then validation seed 42, then seeds 43 and 44 for the configs worth repeating.
+All runs use Gemma-4-31B-it on the 23 validation projects. Seeds 42, 43 and 44 exist for every row; `results/README.md` has the scores and which runs are incomplete.
 
-| Config | Command value `CONFIG=` | Model | Seeds | Owner  |
-|---|---|---|---|--------|
-| a single | `a_single` | gemma | 42, 43, 44 |        |
-| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both`, `b4_rag_hybrid` | gemma | 42 | Kamyar |
-| c | `c1_multiagent_sequential`, `c2_multiagent_orchestrator`, `c3_multiagent_hierarchical` | gemma | 42 | Julien |
-| d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | gemma | 42 | Julien |
-| e | `e1_validated_detect`, `e2_validated_repair`, `e3_validated_repair_hierarchical`, `e4_single_validated_repair` | gemma | 42 |        |
+| Config | `CONFIG=` values | Run by |
+|---|---|---|
+| a single | `a_single` (also run on Qwen and gpt-oss) | Nakul |
+| b | `b1_rag_bm25`, `b2_rag_fewshot`, `b3_rag_both`, `b4_rag_hybrid` | Kamyar (seed 42), Nakul (seeds 43, 44) |
+| c | `c1_multiagent_sequential`, `c2_multiagent_orchestrator`, `c3_multiagent_hierarchical` | Julien (seed 42, `c3` all seeds), Nakul (rest) |
+| d | `d1_rag_sequential`, `d2_rag_orchestrator`, `d3_rag_hierarchical` | Julien (seed 42, `d2` all seeds), Nakul (rest) |
+| e | `e4_single_validated_repair`, `e5_single_validated_repair_soft`, `e6_rag_fewshot_validated_repair` (`e1` to `e3` exist but were not run) | Nakul |
 
-Gemma is used as the shared model because it completed the most validation projects with the strongest F1 so far (0.165 micro, 21 of 22 completed); repeat the best configs on a
-second model afterwards.
+For a new experiment, smoke-test on train projects first, then validation seed 42, then seeds 43 and 44.
 
 ## 10. Reproducibility checklist
 
