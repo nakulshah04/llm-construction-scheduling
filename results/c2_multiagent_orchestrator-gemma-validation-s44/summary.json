@@ -1,15 +1,16 @@
 {
   "config": "c2_multiagent_orchestrator",
   "total_projects": 23,
-  "attempted": 22,
+  "attempted": 23,
   "completed": 22,
-  "failed_or_interrupted": 0,
-  "pending": 1,
+  "failed_or_interrupted": 1,
+  "pending": 0,
   "status_counts": {
-    "completed": 22
+    "completed": 22,
+    "failed": 1
   },
   "completion_rate": 0.9565217391304348,
-  "macro_dependency_f1_attempted_failures_zero": 0.20422792148043606,
+  "macro_dependency_f1_attempted_failures_zero": 0.19534844663346057,
   "successful_only": {
     "project_count": 22,
     "micro_dependency_f1": 0.18570102135561745,
@@ -18,10 +19,10 @@
   },
   "empty_predictions": 0,
   "cost": {
-    "llm_calls": 73,
-    "input_tokens": 230280,
-    "output_tokens": 92827,
-    "generation_latency_seconds": 6723.892043295316
+    "llm_calls": 74,
+    "input_tokens": 241101,
+    "output_tokens": 100072,
+    "generation_latency_seconds": 7226.817307696212
   },
   "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
 }

@@ -152,7 +152,7 @@
       "model_id": "google/gemma-4-31B-it",
       "template_sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
       "non_thinking_prefix_verified": true,
-      "shared_model_load_seconds": 65.13564114412293
+      "shared_model_load_seconds": 66.33273930288851
     },
     "git": {
       "commit": "5fdbf668c0bfd65ae7765508127178fb3bd30e64",
@@ -732,6 +732,20 @@
       "n_violations": 0,
       "repair_rounds": 1,
       "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2015-09",
+      "status": "failed",
+      "error": "ValueError: Input exceeds the 12000-token run limit; no truncation performed",
+      "input_tokens": 10821,
+      "output_tokens": 7245,
+      "generation_latency_seconds": 502.9252644008957,
+      "ended_with_eos": true,
+      "run_directory": "runs/c2_multiagent_orchestrator-gemma-validation-s44/projects/ghent_C2015-09",
+      "llm_calls": 1,
+      "n_violations": null,
+      "repair_rounds": null,
+      "retrieved_count": 0
     }
   ],
   "sessions": [
@@ -768,6 +782,20 @@
         "ghent_C2025-17"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09"
+      ],
+      "status": "finished"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09"
+      ],
+      "status": "finished"
     }
   ]
 }

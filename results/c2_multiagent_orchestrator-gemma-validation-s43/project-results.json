@@ -570,5 +570,19 @@
     "n_violations": 0,
     "repair_rounds": 2,
     "retrieved_count": 0
+  },
+  {
+    "project_id": "ghent_C2015-09",
+    "status": "failed",
+    "error": "ValueError: Input exceeds the 12000-token run limit; no truncation performed",
+    "input_tokens": 10821,
+    "output_tokens": 8793,
+    "generation_latency_seconds": 607.370222749887,
+    "ended_with_eos": true,
+    "run_directory": "runs/c2_multiagent_orchestrator-gemma-validation-s43/projects/ghent_C2015-09",
+    "llm_calls": 1,
+    "n_violations": null,
+    "repair_rounds": null,
+    "retrieved_count": 0
   }
 ]

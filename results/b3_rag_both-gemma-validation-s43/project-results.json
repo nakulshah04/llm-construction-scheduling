@@ -548,17 +548,55 @@
     "retrieved_count": 6
   },
   {
+    "project_id": "ghent_C2015-09",
+    "status": "completed",
+    "error": null,
+    "input_tokens": 11581,
+    "output_tokens": 14884,
+    "generation_latency_seconds": 1133.666998772882,
+    "ended_with_eos": true,
+    "run_directory": "runs/b3_rag_both-gemma-validation-s43/projects/ghent_C2015-09",
+    "input_activity_coverage": {
+      "missing_ids": [],
+      "extra_ids": [],
+      "renamed_ids": []
+    },
+    "has_directed_cycle": false,
+    "dependency_f1": 0.028571428571428574,
+    "predicted_dependencies": 59,
+    "reference_dependencies": 221,
+    "duration_mae_days": 10.637931034482758,
+    "duration_prediction_coverage": 1.0,
+    "resource_quantity_coverage": null,
+    "llm_calls": 1,
+    "n_violations": 0,
+    "repair_rounds": 0,
+    "retrieved_count": 1
+  },
+  {
     "project_id": "ghent_C2025-17",
-    "status": "failed",
-    "error": "ValueError: Each dependency requires predecessor, successor, type, lag_days",
+    "status": "completed",
+    "error": null,
     "input_tokens": 9838,
-    "output_tokens": 10466,
-    "generation_latency_seconds": 1107.183106934186,
+    "output_tokens": 10655,
+    "generation_latency_seconds": 747.0352025795728,
     "ended_with_eos": true,
     "run_directory": "runs/b3_rag_both-gemma-validation-s43/projects/ghent_C2025-17",
+    "input_activity_coverage": {
+      "missing_ids": [],
+      "extra_ids": [],
+      "renamed_ids": []
+    },
+    "has_directed_cycle": false,
+    "dependency_f1": 0.13526570048309178,
+    "predicted_dependencies": 39,
+    "reference_dependencies": 168,
+    "duration_mae_days": 2.2294117647058824,
+    "duration_prediction_coverage": 1.0,
+    "resource_quantity_coverage": null,
     "llm_calls": 1,
-    "n_violations": null,
-    "repair_rounds": null,
-    "retrieved_count": 0
+    "n_violations": 0,
+    "repair_rounds": 0,
+    "retrieved_count": 3
   }
 ]

@@ -1,27 +1,28 @@
 {
   "config": "d3_rag_hierarchical",
   "total_projects": 23,
-  "attempted": 20,
-  "completed": 20,
-  "failed_or_interrupted": 0,
-  "pending": 3,
+  "attempted": 23,
+  "completed": 21,
+  "failed_or_interrupted": 2,
+  "pending": 0,
   "status_counts": {
-    "completed": 20
+    "completed": 21,
+    "failed": 2
   },
-  "completion_rate": 0.8695652173913043,
-  "macro_dependency_f1_attempted_failures_zero": 0.3161563400923882,
+  "completion_rate": 0.9130434782608695,
+  "macro_dependency_f1_attempted_failures_zero": 0.2786769917263613,
   "successful_only": {
-    "project_count": 20,
-    "micro_dependency_f1": 0.23899953682260305,
-    "mean_project_duration_mae_days": 4.791846812563062,
-    "mean_duration_prediction_coverage": 0.9642414965986393
+    "project_count": 21,
+    "micro_dependency_f1": 0.2098950524737631,
+    "mean_project_duration_mae_days": 5.111966860350152,
+    "mean_duration_prediction_coverage": 0.9659442824748946
   },
   "empty_predictions": 0,
   "cost": {
-    "llm_calls": 52,
-    "input_tokens": 202988,
-    "output_tokens": 104847,
-    "generation_latency_seconds": 7330.269112117123
+    "llm_calls": 70,
+    "input_tokens": 284674,
+    "output_tokens": 136409,
+    "generation_latency_seconds": 9661.650387721602
   },
   "note": "Partial until pending=0. Successful-only metrics exclude failed projects; always report completion, failure and empty-prediction counts. One seed does not measure repeated-run reliability."
 }

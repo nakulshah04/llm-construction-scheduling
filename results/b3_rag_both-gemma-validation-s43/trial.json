@@ -139,8 +139,8 @@
       }
     ],
     "engine": {
-      "gpu": "NVIDIA H200",
-      "gpu_memory_bytes": 150156607488,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "gpu_memory_bytes": 85064286208,
       "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
       "model_class": "Gemma4ForConditionalGeneration",
       "attention_implementation": "sdpa",
@@ -155,14 +155,14 @@
       "model_id": "google/gemma-4-31B-it",
       "template_sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
       "non_thinking_prefix_verified": true,
-      "shared_model_load_seconds": 62.47838359698653
+      "shared_model_load_seconds": 62.33356706099585
     },
     "git": {
       "commit": "5fdbf668c0bfd65ae7765508127178fb3bd30e64",
       "dirty": false
     }
   },
-  "status": "partial",
+  "status": "complete",
   "results": [
     {
       "project_id": "ghent_C2016-15",
@@ -713,18 +713,56 @@
       "retrieved_count": 6
     },
     {
+      "project_id": "ghent_C2015-09",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 11581,
+      "output_tokens": 14884,
+      "generation_latency_seconds": 1133.666998772882,
+      "ended_with_eos": true,
+      "run_directory": "runs/b3_rag_both-gemma-validation-s43/projects/ghent_C2015-09",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.028571428571428574,
+      "predicted_dependencies": 59,
+      "reference_dependencies": 221,
+      "duration_mae_days": 10.637931034482758,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 1
+    },
+    {
       "project_id": "ghent_C2025-17",
-      "status": "failed",
-      "error": "ValueError: Each dependency requires predecessor, successor, type, lag_days",
+      "status": "completed",
+      "error": null,
       "input_tokens": 9838,
-      "output_tokens": 10466,
-      "generation_latency_seconds": 1107.183106934186,
+      "output_tokens": 10655,
+      "generation_latency_seconds": 747.0352025795728,
       "ended_with_eos": true,
       "run_directory": "runs/b3_rag_both-gemma-validation-s43/projects/ghent_C2025-17",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.13526570048309178,
+      "predicted_dependencies": 39,
+      "reference_dependencies": 168,
+      "duration_mae_days": 2.2294117647058824,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
       "llm_calls": 1,
-      "n_violations": null,
-      "repair_rounds": null,
-      "retrieved_count": 0
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 3
     }
   ],
   "sessions": [
@@ -761,6 +799,19 @@
         "ghent_C2025-17"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09",
+        "ghent_C2025-17"
+      ],
+      "status": "finished"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [],
+      "status": "finished"
     }
   ]
 }

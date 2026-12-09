@@ -19,7 +19,7 @@
   "llm_calls": 1,
   "input_tokens": 4109,
   "output_tokens": 1315,
-  "generation_latency_seconds": 91.59673712402582,
+  "generation_latency_seconds": 87.51575390691869,
   "ended_with_eos": true,
-  "total_elapsed_seconds": 92.05447506485507
+  "total_elapsed_seconds": 88.05143958888948
 }

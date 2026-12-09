@@ -15,11 +15,11 @@
   },
   "input_sha256": "d6b8191234bf3602ab0993e1ffeeb57e2c5c249134d0b90213ef2c49339c3a4d",
   "status": "failed",
-  "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 12.91 GiB. GPU 0 has a total capacity of 79.22 GiB of which 5.84 GiB is free. Including non-PyTorch memory, this process has 73.37 GiB memory in use. Of the alloc",
-  "llm_calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "generation_latency_seconds": 0,
+  "error": "JSONDecodeError: Expecting ':' delimiter: line 1 column 19483 (char 19482)",
+  "llm_calls": 1,
+  "input_tokens": 10405,
+  "output_tokens": 4970,
+  "generation_latency_seconds": 251.2467822479084,
   "ended_with_eos": true,
-  "total_elapsed_seconds": 10.762352494057268
+  "total_elapsed_seconds": 251.35447371704504
 }

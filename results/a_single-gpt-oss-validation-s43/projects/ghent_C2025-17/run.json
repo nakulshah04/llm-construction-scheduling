@@ -15,11 +15,11 @@
   },
   "input_sha256": "83ba2625997d64181dcd3a8c286bfcc77aa4cfb4c92994bf895df016289c7365",
   "status": "failed",
-  "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 12757 (char 12756)",
+  "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 13007 (char 13006)",
   "llm_calls": 1,
   "input_tokens": 7568,
-  "output_tokens": 4609,
-  "generation_latency_seconds": 236.38511684001423,
+  "output_tokens": 4579,
+  "generation_latency_seconds": 234.34381580795161,
   "ended_with_eos": true,
-  "total_elapsed_seconds": 236.50570157403126
+  "total_elapsed_seconds": 234.3788789929822
 }

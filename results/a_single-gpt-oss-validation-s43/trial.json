@@ -134,7 +134,7 @@
     "engine": {
       "model_id": "openai/gpt-oss-20b",
       "model_revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
-      "gpu": "NVIDIA H100 80GB HBM3",
+      "gpu": "NVIDIA H200",
       "quantization": "Published MXFP4 checkpoint dequantized to bfloat16; no NF4 requantization",
       "attention_implementation": "eager",
       "experts_implementation": "eager",
@@ -159,9 +159,9 @@
         "pad_token_id": 199999
       },
       "template_sha256": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146",
-      "shared_model_load_seconds": 7.205135290976614,
-      "loaded_gpu_memory_bytes": 41838791680,
-      "free_gpu_memory_bytes": 31938379776
+      "shared_model_load_seconds": 9.700755822006613,
+      "loaded_gpu_memory_bytes": 41835531264,
+      "free_gpu_memory_bytes": 99157213184
     },
     "git": {
       "commit": "5bec5517861b2128bbe82e10e0a5919c1d37be36",
@@ -692,27 +692,53 @@
     },
     {
       "project_id": "ghent_C2016-14",
-      "status": "failed",
-      "error": "ValueError: Duplicate typed dependency",
+      "status": "completed",
+      "error": null,
       "input_tokens": 2599,
-      "output_tokens": 1915,
-      "generation_latency_seconds": 98.85228533903137,
+      "output_tokens": 4537,
+      "generation_latency_seconds": 229.33387073804624,
       "ended_with_eos": true,
       "run_directory": "runs/a_single-gpt-oss-validation-s43/projects/ghent_C2016-14",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": true,
+      "dependency_f1": 0.04597701149425288,
+      "predicted_dependencies": 121,
+      "reference_dependencies": 53,
+      "duration_mae_days": null,
+      "duration_prediction_coverage": 0.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2025-17",
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 13007 (char 13006)",
+      "input_tokens": 7568,
+      "output_tokens": 4579,
+      "generation_latency_seconds": 234.34381580795161,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-gpt-oss-validation-s43/projects/ghent_C2025-17",
       "llm_calls": 1,
       "n_violations": null,
       "repair_rounds": null,
       "retrieved_count": 0
     },
     {
-      "project_id": "ghent_C2025-17",
+      "project_id": "ghent_C2015-09",
       "status": "failed",
-      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 12757 (char 12756)",
-      "input_tokens": 7568,
-      "output_tokens": 4609,
-      "generation_latency_seconds": 236.38511684001423,
+      "error": "JSONDecodeError: Expecting ':' delimiter: line 1 column 19483 (char 19482)",
+      "input_tokens": 10405,
+      "output_tokens": 4970,
+      "generation_latency_seconds": 251.2467822479084,
       "ended_with_eos": true,
-      "run_directory": "runs/a_single-gpt-oss-validation-s43/projects/ghent_C2025-17",
+      "run_directory": "runs/a_single-gpt-oss-validation-s43/projects/ghent_C2015-09",
       "llm_calls": 1,
       "n_violations": null,
       "repair_rounds": null,
@@ -781,6 +807,23 @@
         "ghent_C2025-17"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09",
+        "ghent_C2016-14",
+        "ghent_C2025-17"
+      ],
+      "status": "finished"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2025-17",
+        "ghent_C2015-09"
+      ],
+      "status": "finished"
     }
   ]
 }

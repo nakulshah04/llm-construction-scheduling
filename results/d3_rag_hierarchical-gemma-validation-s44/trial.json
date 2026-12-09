@@ -144,8 +144,8 @@
       }
     ],
     "engine": {
-      "gpu": "NVIDIA H100 80GB HBM3",
-      "gpu_memory_bytes": 85064286208,
+      "gpu": "NVIDIA H200",
+      "gpu_memory_bytes": 150156607488,
       "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
       "model_class": "Gemma4ForConditionalGeneration",
       "attention_implementation": "sdpa",
@@ -160,7 +160,7 @@
       "model_id": "google/gemma-4-31B-it",
       "template_sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
       "non_thinking_prefix_verified": true,
-      "shared_model_load_seconds": 62.46500409813598
+      "shared_model_load_seconds": 71.4094866081141
     },
     "git": {
       "commit": "5fdbf668c0bfd65ae7765508127178fb3bd30e64",
@@ -664,15 +664,81 @@
       "retrieved_count": 12
     },
     {
+      "project_id": "ghent_C2015-09",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 74267,
+      "output_tokens": 26807,
+      "generation_latency_seconds": 1807.1004620082676,
+      "ended_with_eos": true,
+      "run_directory": "runs/d3_rag_hierarchical-gemma-validation-s44/projects/ghent_C2015-09",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.07364341085271317,
+      "predicted_dependencies": 295,
+      "reference_dependencies": 221,
+      "duration_mae_days": 11.50287356321839,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
+      "llm_calls": 16,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 38
+    },
+    {
       "project_id": "ghent_C2025-17",
-      "status": "failed",
-      "error": "ValueError: link agent: JSONDecodeError: Extra data: line 2 column 1 (char 707)",
-      "input_tokens": 38504,
-      "output_tokens": 19224,
-      "generation_latency_seconds": 1336.613556397846,
+      "status": "completed",
+      "error": null,
+      "input_tokens": 38456,
+      "output_tokens": 17870,
+      "generation_latency_seconds": 1182.4225443180185,
       "ended_with_eos": true,
       "run_directory": "runs/d3_rag_hierarchical-gemma-validation-s44/projects/ghent_C2025-17",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.28859060402684567,
+      "predicted_dependencies": 130,
+      "reference_dependencies": 168,
+      "duration_mae_days": 2.0470588235294116,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
       "llm_calls": 7,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 17
+    },
+    {
+      "project_id": "ghent_C2013-15",
+      "status": "failed",
+      "error": "ValueError: group agent: ValueError: Each dependency requires predecessor, successor, type, lag_days",
+      "input_tokens": 3202,
+      "output_tokens": 875,
+      "generation_latency_seconds": 62.861963028786704,
+      "ended_with_eos": true,
+      "run_directory": "runs/d3_rag_hierarchical-gemma-validation-s44/projects/ghent_C2013-15",
+      "llm_calls": 1,
+      "n_violations": null,
+      "repair_rounds": null,
+      "retrieved_count": 0
+    },
+    {
+      "project_id": "ghent_C2016-30",
+      "status": "failed",
+      "error": "ValueError: group agent: ValueError: Each dependency requires predecessor, successor, type, lag_days",
+      "input_tokens": 4109,
+      "output_tokens": 1315,
+      "generation_latency_seconds": 87.51575390691869,
+      "ended_with_eos": true,
+      "run_directory": "runs/d3_rag_hierarchical-gemma-validation-s44/projects/ghent_C2016-30",
+      "llm_calls": 1,
       "n_violations": null,
       "repair_rounds": null,
       "retrieved_count": 0
@@ -712,6 +778,24 @@
         "ghent_C2025-17"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2013-15",
+        "ghent_C2016-30",
+        "ghent_C2015-09",
+        "ghent_C2025-17"
+      ],
+      "status": "finished"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2013-15",
+        "ghent_C2016-30"
+      ],
+      "status": "finished"
     }
   ]
 }

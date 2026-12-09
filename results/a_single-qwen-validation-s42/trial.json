@@ -143,14 +143,14 @@
         "huggingface_hub": "1.33.0"
       },
       "kernel_policy": "fallback_allowed",
-      "shared_model_load_seconds": 62.994219376007095
+      "shared_model_load_seconds": 72.99223262816668
     },
     "git": {
       "commit": "aab4782821843f80e8d458404710a0a31198dd27",
       "dirty": false
     }
   },
-  "status": "partial",
+  "status": "complete",
   "results": [
     {
       "project_id": "ghent_C2016-15",
@@ -699,17 +699,57 @@
       "retrieved_count": 0
     },
     {
+      "project_id": "ghent_C2015-09",
+      "status": "completed",
+      "error": null,
+      "input_tokens": 11556,
+      "output_tokens": 18058,
+      "generation_latency_seconds": 2285.253763149027,
+      "ended_with_eos": true,
+      "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-09",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": [
+          "A075"
+        ]
+      },
+      "has_directed_cycle": false,
+      "dependency_f1": 0.005390835579514825,
+      "predicted_dependencies": 150,
+      "reference_dependencies": 221,
+      "duration_mae_days": 11.340361445783133,
+      "duration_prediction_coverage": 0.9540229885057471,
+      "resource_quantity_coverage": null,
+      "llm_calls": 1,
+      "n_violations": 0,
+      "repair_rounds": 0,
+      "retrieved_count": 0
+    },
+    {
       "project_id": "ghent_C2015-03",
-      "status": "failed",
-      "error": "JSONDecodeError: Unterminated string starting at: line 306 column 21 (char 25500)",
+      "status": "completed",
+      "error": null,
       "input_tokens": 5526,
-      "output_tokens": 10822,
-      "generation_latency_seconds": 1456.624797229888,
+      "output_tokens": 9561,
+      "generation_latency_seconds": 1029.9169684909284,
       "ended_with_eos": true,
       "run_directory": "runs/a_single-qwen-validation-s42/projects/ghent_C2015-03",
+      "input_activity_coverage": {
+        "missing_ids": [],
+        "extra_ids": [],
+        "renamed_ids": []
+      },
+      "has_directed_cycle": true,
+      "dependency_f1": 0.14901960784313725,
+      "predicted_dependencies": 132,
+      "reference_dependencies": 123,
+      "duration_mae_days": 4.7481481481481485,
+      "duration_prediction_coverage": 1.0,
+      "resource_quantity_coverage": null,
       "llm_calls": 1,
-      "n_violations": null,
-      "repair_rounds": null,
+      "n_violations": 0,
+      "repair_rounds": 0,
       "retrieved_count": 0
     }
   ],
@@ -776,6 +816,19 @@
         "ghent_C2015-03"
       ],
       "status": "stopped_for_budget"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [
+        "ghent_C2015-09",
+        "ghent_C2015-03"
+      ],
+      "status": "finished"
+    },
+    {
+      "budget_seconds": 10000,
+      "attempted": [],
+      "status": "finished"
     }
   ]
 }

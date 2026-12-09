@@ -18,8 +18,8 @@
   "error": "ValueError: group agent: ValueError: Each dependency requires predecessor, successor, type, lag_days",
   "llm_calls": 1,
   "input_tokens": 4109,
-  "output_tokens": 1303,
-  "generation_latency_seconds": 88.40400597080588,
+  "output_tokens": 1315,
+  "generation_latency_seconds": 97.34099325723946,
   "ended_with_eos": true,
-  "total_elapsed_seconds": 88.84700132906437
+  "total_elapsed_seconds": 97.79615991422907
 }
