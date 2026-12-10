@@ -220,7 +220,7 @@ FEW = build_retriever({"method": "fewshot", "fewshot_n": 2}, load_corpus(str(D))
 VISIBLE = {}
 for p in (D / "validation/inputs").glob("*.json"):
     v_ = project_input(read(p)); VISIBLE[v_["project_id"]] = v_
-copy = {}
+copy = {}; UNION = {}
 for i in IDS:
     donors = [h.passage.project_id for h in FEW.retrieve(VISIBLE[i])]
     seen_by_llm = [e["project_id"] for e in read(R / RUN["b2"] / "projects" / i / "evidence.json")]
@@ -239,6 +239,7 @@ for i in IDS:
     first, share = transfer(donors[0])
     union = set(first)
     for d_ in donors[1:]: union |= transfer(d_)[0]
+    UNION[i] = union
     g = typed(REF[i])
     llm = typed(S["b2"][2][i]) if i in S["b2"][2] else set()
     base = typed(S["a"][2][i]) if i in S["a"][2] else None
@@ -417,5 +418,58 @@ for k in SEEDS:
     z["three_seed_vs_a_all"] = boot(mean_gain(IDS)); z["three_seed_vs_a_nodup"] = boot(mean_gain(keep))
     ms[k] = z
 OUT["multiseed_nodup"] = ms
+if A.json: A.json.write_text(json.dumps(OUT, indent=1, default=str), encoding="utf-8")
+
+# ---- three-seed tables: every number in Tables 2-3, Figure 2 and the related text ----
+F = {n: score(n) for names_ in SEEDS.values() for n in names_}
+f1s = lambda k: [F[n][3] for n in SEEDS[k]]
+A3 = f1s("a")
+def gain3(k, ids, base=A3, f=None):
+    xs = f or f1s(k)
+    return [statistics.mean(xs[j][i] - base[j][i] for j in range(3)) for i in ids]
+ND = sorted(nd)
+ts = {"rows": {}}
+for k in SEEDS:
+    per = OUT["seeds"][k]["per_seed"]
+    ts["rows"][k] = {"done": sum(p["completed"] for p in per), "tok_k": statistics.mean((p["in_tok"] + p["out_tok"]) / 1000 for p in per),
+        "f1": statistics.mean(p["macro_f1"] for p in per), "sd": statistics.stdev(p["macro_f1"] for p in per), "jac": OUT["seeds"][k]["jaccard"],
+        "f1_nodup": statistics.mean(statistics.mean(x[i] for i in keep) for x in f1s(k)),
+        "f1_dup": statistics.mean(statistics.mean(x[i] for i in ND) for x in f1s(k)),
+        "vs_a_all": boot(gain3(k, IDS)), "vs_a_nodup": boot(gain3(k, keep))}
+# strict scoring (repaired or re-asked projects count as failures)
+ts["strict"] = {}
+for k in ("b1", "b2", "b3", "b4", "e4", "e5", "e6"):
+    st = [strict_scores(n)[0] for n in SEEDS[k]]
+    ts["strict"][k] = {"f1": statistics.mean(statistics.mean(x.values()) for x in st),
+        "f1_nodup": statistics.mean(statistics.mean(x[i] for i in keep) for x in st), "vs_a_nodup": boot(gain3(k, keep, f=st)),
+        "repaired": [len(strict_scores(n)[1]) for n in SEEDS[k]]}
+# near-duplicate share of the total gain, d2 vs b2, token ratios
+for k in ("b2", "d2", "e6"):
+    g = gain3(k, IDS); ts["rows"][k]["dup_share_of_gain"] = sum(g[IDS.index(i)] for i in ND) / sum(g)
+ts["d2_vs_b2"] = {"all": boot(gain3("d2", IDS, base=f1s("b2"))), "nodup": boot(gain3("d2", keep, base=f1s("b2")))}
+tok = {k: ts["rows"][k]["tok_k"] for k in ts["rows"]}
+ts["tok_ratio"] = {"d2/b2": tok["d2"] / tok["b2"], **{f"{k}/a": tok[k] / tok["a"] for k in ("c1", "c2", "c3")},
+                   **{f"{k}/{b}": tok[k] / tok[b] for k, b in (("d1", "b2"), ("d3", "b2"))}}
+# copy control against three-seed means
+cp = {i: copy[i]["top1_f1"] for i in IDS}
+m3 = lambda k: {i: statistics.mean(x[i] for x in f1s(k)) for i in IDS}
+B2, D2, Am = m3("b2"), m3("d2"), m3("a")
+ts["copy"] = {grp: {"a": statistics.mean(Am[i] for i in ids), "copy": statistics.mean(cp[i] for i in ids),
+                    "b2": statistics.mean(B2[i] for i in ids), "d2": statistics.mean(D2[i] for i in ids),
+                    "b2_minus_copy": boot([B2[i] - cp[i] for i in ids])} for grp, ids in (("dup", ND), ("others", keep))}
+for grp, ids in (("dup", ND), ("others", keep)):
+    tp = inu = 0
+    for n in SEEDS["b2"]:
+        sch = F[n][2]
+        for i in ids:
+            if i in sch:
+                hit = typed(sch[i]) & typed(REF[i]); tp += len(hit); inu += len(hit & UNION[i])
+    ts["copy"][grp]["b2_correct_copyable"] = inu / tp
+ts["screens"] = {}
+for thr in (0.25, 0.1):
+    ids = [i for i in IDS if overlap[i][0] < thr]
+    ts["screens"][thr] = {"n": len(ids), **{k: boot(gain3(k, ids)) for k in ("b2", "d2")}}
+ts["fig2"] = [(round(100 * overlap[i][0]), round(B2[i] - Am[i], 3), round(cp[i] - Am[i], 3)) for i in IDS]
+OUT["three_seed"] = ts
 if A.json: A.json.write_text(json.dumps(OUT, indent=1, default=str), encoding="utf-8")
 
