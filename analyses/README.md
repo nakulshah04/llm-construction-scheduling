@@ -21,4 +21,5 @@ Dataset: `data/07_test-train` (`--data-root`). Comparisons use the project-seed 
 | `plot_results.py` | Four figures (PNG, 300 dpi) from the CSVs |
 | `structure.py` | Edge taxonomy, WBS scope and degree helpers |
 | `plot_f1_vs_size.py` | Original team script for the preliminary three-model figure |
+| `final_report_analysis.py` | Recomputes every number in the final report: `python analyses/final_report_analysis.py . --json out.json` (needs the Git-ignored split in `data/raw/collected-input/07_test-train`) |
 | `legacy/` | Earlier versions with their outputs (`analyze_runs.py`; `v2/` five-file version) |
